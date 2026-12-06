@@ -1,4 +1,4 @@
-﻿# E11 summary: verdict **A-SUCCESS**
+# E11 summary: verdict **A-SUCCESS**
 
 - Correctness: 0 failures (required 0) -> pass
 - Storage (>= 70% vs raw): 768_B1 85.7%, 768_B4 87.5%, 1024_B1 83.3%, 1024_B4 83.3%, 640_F_RPAD_m2 77.1%, 976_F_RPAD_m2 75.0%, 1344_F_RPAD_m2 81.8% -> pass

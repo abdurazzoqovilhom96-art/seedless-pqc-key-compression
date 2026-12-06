@@ -14,6 +14,7 @@ powershell -File 12_Optimized_Implementation/build.ps1     -Gcc <path to gcc.exe
 powershell -File 12_Optimized_Implementation/build_e8.ps1  -Gcc <path to gcc.exe>
 powershell -File 12_Optimized_Implementation/build_e9.ps1  -Gcc <path to gcc.exe>
 powershell -File 12_Optimized_Implementation/build_e10.ps1 -Gcc <path to gcc.exe>
+powershell -File 12_Optimized_Implementation/build_e11.ps1 -Gcc <path to gcc.exe>   # writes bin_e11_rebuild/ (see section 4, point 6)
 ```
 
 The build scripts write `BUILD_INFO.txt` and a static scan of the constant-time object code for `DIV`/`IDIV` instructions.
@@ -23,7 +24,7 @@ Compare them with the committed files and binary hashes.
 
 ```
 .venv\Scripts\python -I analysis/tools/extract_numbers.py        # -> analysis/build/numbers.json (+ numbers.tex)
-.venv\Scripts\python -I analysis/tools/make_figures.py <pdflatex>  # -> analysis/src/figs/Figure_1..4.pdf
+.venv\Scripts\python -I analysis/tools/make_figures.py <pdflatex>  # -> analysis/src/figs/Figure_1..9.pdf
 ```
 
 Every value carries the path of its source file in `numbers.json`.

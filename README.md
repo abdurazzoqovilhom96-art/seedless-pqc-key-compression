@@ -187,7 +187,7 @@ The post-hoc notes document every case.
 
 | You are… | What you can use |
 |---|---|
-| **HSM, key-vault or PKI developer** storing expanded ML-KEM/ML-DSA keys or FrodoKEM secret keys | The record formats and codecs: up to 5× more keys in the same secure storage, with a fixed-length (zero length leakage) or two-length option, and a constant-time ML-KEM decoder. |
+| **HSM, key-vault or PKI developer** storing expanded ML-KEM/ML-DSA keys or FrodoKEM secret keys | The record formats and codecs, with a fixed-length (zero length leakage) or two-length option and a constant-time ML-KEM decoder. In an SQLite key store (E11) they fit 6–8× more ML-KEM keys and 4–5.5× more FrodoKEM keys per MiB, and every loaded key decapsulated correctly. |
 | **Backup / escrow / migration** of many private keys | 74–84% smaller key archives; the break-even model (E7) tells when compression also shortens transfers. |
 | **Library implementer** | A transparent Python reference implementation (exact integers) for test-vector generation, a portable C implementation, and the correctness test suite with malformed-input cases. |
 | **Side-channel researcher** | A complete dudect methodology with positive controls, raw timing data for 12 build × core configurations, and a documented compiler-introduced leak. |

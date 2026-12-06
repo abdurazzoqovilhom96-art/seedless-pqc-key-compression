@@ -1,5 +1,5 @@
 # Python 3.13 (tested with 3.13.15). The codecs themselves need only the standard library.
-# Needed by the baselines (E2) and by the independent-implementation cross-checks (E1, test vectors):
+# Needed by the baselines (E2), by the independent-implementation cross-checks (E1, test vectors) and by the E11 gate (kyber-py):
 brotli==1.2.1
 zstandard==0.25.0
 lz4==4.4.5
