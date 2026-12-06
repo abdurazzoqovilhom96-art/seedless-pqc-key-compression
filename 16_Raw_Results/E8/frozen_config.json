@@ -1,0 +1,302 @@
+{
+ "campaign": "E8",
+ "frozen_at": "2026-12-05 15:22:11",
+ "rule": "per codec and m: compact body lengths on the grid minimising the mean record size on the tuning corpus (keys [0, 20000)); last length = full radix R for every codec; ties -> lexicographically smallest",
+ "protocol_sha256": "b787130a26fd45d0314e01b1d688ce97a99c1499ab932a6e20fb56a76bf83f8f",
+ "analysis_sha256": "50052728c96ed92771956693529e599566d19af81c024f68ecb98ae79ff0951a",
+ "e8_exe_sha256": "cef7de1ccadb538ebf723a6d05defb2eeede8a679f2f16db7504030479c7e79e",
+ "eval_range": [
+  1000000,
+  1100000
+ ],
+ "sets": {
+  "ML-KEM-768": {
+   "tuned": {
+    "B4_m2": {
+     "compact_body_lengths": [
+      396
+     ],
+     "tuning_mean_record_bytes": 462.7175
+    },
+    "RPAD_m2": {
+     "compact_body_lengths": [
+      400
+     ],
+     "tuning_mean_record_bytes": 466.5824
+    },
+    "RPAD_m3": {
+     "compact_body_lengths": [
+      395,
+      402
+     ],
+     "tuning_mean_record_bytes": 462.5512
+    },
+    "B4_m4": {
+     "compact_body_lengths": [
+      389,
+      393,
+      399
+     ],
+     "tuning_mean_record_bytes": 457.2031
+    },
+    "RPAD_m4": {
+     "compact_body_lengths": [
+      392,
+      397,
+      403
+     ],
+     "tuning_mean_record_bytes": 461.043
+    },
+    "B3R": {
+     "compact_body_lengths": [
+      429
+     ],
+     "tuning_mean_record_bytes": 494.0
+    },
+    "_tuning": {
+     "keys": 20000,
+     "escapes": 0,
+     "grid_m2": [
+      383,
+      445
+     ],
+     "grid_m3_m4": [
+      385,
+      418
+     ],
+     "R": 446
+    }
+   },
+   "codecs": [
+    [
+     "B4_m2",
+     "B4",
+     [
+      396
+     ]
+    ],
+    [
+     "RPAD_m2",
+     "RPAD",
+     [
+      400
+     ]
+    ],
+    [
+     "RPADonB4_m2",
+     "RPAD",
+     [
+      396
+     ]
+    ],
+    [
+     "B4onRPAD_m2",
+     "B4",
+     [
+      400
+     ]
+    ],
+    [
+     "B4_m4",
+     "B4",
+     [
+      389,
+      393,
+      399
+     ]
+    ],
+    [
+     "RPAD_m4",
+     "RPAD",
+     [
+      392,
+      397,
+      403
+     ]
+    ],
+    [
+     "RPADonB4_m4",
+     "RPAD",
+     [
+      389,
+      393,
+      399
+     ]
+    ],
+    [
+     "B4onRPAD_m4",
+     "B4",
+     [
+      392,
+      397,
+      403
+     ]
+    ],
+    [
+     "RPAD_m3",
+     "RPAD",
+     [
+      395,
+      402
+     ]
+    ],
+    [
+     "B3R",
+     "B4",
+     [
+      429
+     ]
+    ],
+    [
+     "B1",
+     "B1",
+     []
+    ]
+   ]
+  },
+  "ML-KEM-1024": {
+   "tuned": {
+    "B4_m2": {
+     "compact_body_lengths": [
+      527
+     ],
+     "tuning_mean_record_bytes": 594.2882
+    },
+    "RPAD_m2": {
+     "compact_body_lengths": [
+      531
+     ],
+     "tuning_mean_record_bytes": 598.192
+    },
+    "RPAD_m3": {
+     "compact_body_lengths": [
+      525,
+      534
+     ],
+     "tuning_mean_record_bytes": 593.1947
+    },
+    "B4_m4": {
+     "compact_body_lengths": [
+      518,
+      523,
+      530
+     ],
+     "tuning_mean_record_bytes": 587.5856
+    },
+    "RPAD_m4": {
+     "compact_body_lengths": [
+      522,
+      527,
+      534
+     ],
+     "tuning_mean_record_bytes": 591.4553
+    },
+    "B3R": {
+     "compact_body_lengths": [
+      567
+     ],
+     "tuning_mean_record_bytes": 632.0
+    },
+    "_tuning": {
+     "keys": 20000,
+     "escapes": 0,
+     "grid_m2": [
+      513,
+      594
+     ],
+     "grid_m3_m4": [
+      515,
+      548
+     ],
+     "R": 595
+    }
+   },
+   "codecs": [
+    [
+     "B4_m2",
+     "B4",
+     [
+      527
+     ]
+    ],
+    [
+     "RPAD_m2",
+     "RPAD",
+     [
+      531
+     ]
+    ],
+    [
+     "RPADonB4_m2",
+     "RPAD",
+     [
+      527
+     ]
+    ],
+    [
+     "B4onRPAD_m2",
+     "B4",
+     [
+      531
+     ]
+    ],
+    [
+     "B4_m4",
+     "B4",
+     [
+      518,
+      523,
+      530
+     ]
+    ],
+    [
+     "RPAD_m4",
+     "RPAD",
+     [
+      522,
+      527,
+      534
+     ]
+    ],
+    [
+     "RPADonB4_m4",
+     "RPAD",
+     [
+      518,
+      523,
+      530
+     ]
+    ],
+    [
+     "B4onRPAD_m4",
+     "B4",
+     [
+      522,
+      527,
+      534
+     ]
+    ],
+    [
+     "RPAD_m3",
+     "RPAD",
+     [
+      525,
+      534
+     ]
+    ],
+    [
+     "B3R",
+     "B4",
+     [
+      567
+     ]
+    ],
+    [
+     "B1",
+     "B1",
+     []
+    ]
+   ]
+  }
+ }
+}

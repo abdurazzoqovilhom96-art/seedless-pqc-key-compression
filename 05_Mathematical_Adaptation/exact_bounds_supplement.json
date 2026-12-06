@@ -1,0 +1,97 @@
+{
+ "ek_variants_bytes": {
+  "ML-KEM-512": {
+   "standard_12bit": 800,
+   "block_b4_u64": 784,
+   "block_b5_u64": 788,
+   "block_b7_u128": 782,
+   "block_b10_u128": 788,
+   "full_radix_bignum": 781
+  },
+  "ML-KEM-768": {
+   "standard_12bit": 1184,
+   "block_b4_u64": 1160,
+   "block_b5_u64": 1165,
+   "block_b7_u128": 1157,
+   "block_b10_u128": 1165,
+   "full_radix_bignum": 1156
+  },
+  "ML-KEM-1024": {
+   "standard_12bit": 1568,
+   "block_b4_u64": 1536,
+   "block_b5_u64": 1543,
+   "block_b7_u128": 1532,
+   "block_b10_u128": 1543,
+   "full_radix_bignum": 1530
+  }
+ },
+ "dk_ablation_bytes": {
+  "ML-KEM-512": {
+   "standard": 1632,
+   "hash_drop_only_M09": 1600,
+   "radix_only_M04": 1595,
+   "radix_plus_hash_drop": 1563,
+   "B0_structure_bitpack": 449,
+   "B1_joint_radix": 425,
+   "B1_u64_blocked_b21": 425
+  },
+  "ML-KEM-768": {
+   "standard": 2400,
+   "hash_drop_only_M09": 2368,
+   "radix_only_M04": 2344,
+   "radix_plus_hash_drop": 2312,
+   "B0_structure_bitpack": 641,
+   "B1_joint_radix": 511,
+   "B1_u64_blocked_b3": 513
+  },
+  "ML-KEM-1024": {
+   "standard": 3168,
+   "hash_drop_only_M09": 3136,
+   "radix_only_M04": 3093,
+   "radix_plus_hash_drop": 3061,
+   "B0_structure_bitpack": 833,
+   "B1_joint_radix": 660,
+   "B1_u64_blocked_b3": 663
+  }
+ },
+ "chernoff_check": {
+  "N1536_lam128": 3570,
+  "N2048_lam128": 4674,
+  "N1536_lam64": 3431
+ },
+ "small_alphabet_u64_blocked": {
+  "A7_N1024": {
+   "best_b": 21,
+   "bits": 2877,
+   "joint_bits": 2875
+  },
+  "A5_N1536": {
+   "best_b": 3,
+   "bits": 3584,
+   "joint_bits": 3567
+  },
+  "A5_N2048": {
+   "best_b": 3,
+   "bits": 4779,
+   "joint_bits": 4756
+  },
+  "ML-DSA-44_A5_N2048": {
+   "best_b": 3,
+   "bits": 4779,
+   "joint_bits": 4756,
+   "C1_u64_bytes": 663
+  },
+  "ML-DSA-65_A9_N2816": {
+   "best_b": 17,
+   "bits": 8945,
+   "joint_bits": 8927,
+   "C1_u64_bytes": 1184
+  },
+  "ML-DSA-87_A5_N3840": {
+   "best_b": 3,
+   "bits": 8960,
+   "joint_bits": 8917,
+   "C1_u64_bytes": 1185
+  }
+ }
+}

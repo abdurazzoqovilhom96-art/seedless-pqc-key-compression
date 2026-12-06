@@ -1,0 +1,62 @@
+{
+ "ML-KEM-512": {
+  "T_threshold_bits": 2830.0,
+  "T_source": "Chernoff upper bound",
+  "cap_bytes": 358,
+  "B2_fixed_size_bytes": 423,
+  "keys": 1000,
+  "roundtrip_ok": 1000,
+  "over_cap": 0,
+  "uncapped_rans_size_bytes": {
+   "mean": 366.99,
+   "min": 355,
+   "max": 378
+  },
+  "bits_minus_selfinfo": {
+   "min": 24.01,
+   "max": 32.0
+  },
+  "rans_encode_ms_median": 0.161,
+  "rans_decode_ms_median": 0.171
+ },
+ "ML-KEM-768": {
+  "T_threshold_bits": 3559.597,
+  "T_source": "exact type classes",
+  "cap_bytes": 449,
+  "B2_fixed_size_bytes": 514,
+  "keys": 1000,
+  "roundtrip_ok": 1000,
+  "over_cap": 0,
+  "uncapped_rans_size_bytes": {
+   "mean": 458.3,
+   "min": 445,
+   "max": 472
+  },
+  "bits_minus_selfinfo": {
+   "min": 24.01,
+   "max": 31.96
+  },
+  "rans_encode_ms_median": 0.238,
+  "rans_decode_ms_median": 0.224
+ },
+ "ML-KEM-1024": {
+  "T_threshold_bits": 4662.454,
+  "T_source": "exact type classes",
+  "cap_bytes": 587,
+  "B2_fixed_size_bytes": 652,
+  "keys": 1000,
+  "roundtrip_ok": 1000,
+  "over_cap": 0,
+  "uncapped_rans_size_bytes": {
+   "mean": 588.23,
+   "min": 576,
+   "max": 602
+  },
+  "bits_minus_selfinfo": {
+   "min": 24.03,
+   "max": 31.99
+  },
+  "rans_encode_ms_median": 0.313,
+  "rans_decode_ms_median": 0.293
+ }
+}

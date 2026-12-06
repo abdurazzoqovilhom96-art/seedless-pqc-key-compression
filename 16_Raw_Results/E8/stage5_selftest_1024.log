@@ -1,0 +1,32 @@
+selftest ML-KEM-1024: 83902 checks passed, 0 failed
+
+--- stderr ---
+  B4_m2 class counts (3000 test vectors): 2861 139
+  B4_m2 class 0: 991 of 1000 random bodies valid
+  RPAD_m2 class counts (3000 test vectors): 2867 133
+  RPAD_m2 class 0: 0 of 1000 random bodies valid
+  RPADonB4_m2 class counts (3000 test vectors): 2462 538
+  RPADonB4_m2 class 0: 0 of 1000 random bodies valid
+  B4onRPAD_m2 class counts (3000 test vectors): 2952 48
+  B4onRPAD_m2 class 0: 995 of 1000 random bodies valid
+  B4_m4 class counts (3000 test vectors): 1173 1228 535 64
+  B4_m4 class 0: 983 of 1000 random bodies valid
+  B4_m4 class 1: 987 of 1000 random bodies valid
+  B4_m4 class 2: 975 of 1000 random bodies valid
+  RPAD_m4 class counts (3000 test vectors): 1288 1163 511 38
+  RPAD_m4 class 0: 0 of 1000 random bodies valid
+  RPAD_m4 class 1: 0 of 1000 random bodies valid
+  RPAD_m4 class 2: 0 of 1000 random bodies valid
+  RPADonB4_m4 class counts (3000 test vectors): 395 1119 1297 189
+  RPADonB4_m4 class 0: 0 of 1000 random bodies valid
+  RPADonB4_m4 class 1: 0 of 1000 random bodies valid
+  RPADonB4_m4 class 2: 0 of 1000 random bodies valid
+  B4onRPAD_m4 class counts (3000 test vectors): 2176 677 109 38
+  B4onRPAD_m4 class 0: 990 of 1000 random bodies valid
+  B4onRPAD_m4 class 1: 993 of 1000 random bodies valid
+  B4onRPAD_m4 class 2: 993 of 1000 random bodies valid
+  RPAD_m3 class counts (3000 test vectors): 2083 877 40
+  RPAD_m3 class 0: 0 of 1000 random bodies valid
+  RPAD_m3 class 1: 0 of 1000 random bodies valid
+  B3R class counts (3000 test vectors): 2962 38
+  B3R class 0: 998 of 1000 random bodies valid

@@ -1,0 +1,273 @@
+{
+ "keys_per_set": 5,
+ "seconds": 11.8,
+ "total_checks": 875152,
+ "total_fail": 0,
+ "groups": {
+  "T1_radix_roundtrip_joint": {
+   "pass": 100568,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_vs_oracle_joint": {
+   "pass": 100568,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_roundtrip_blocked3": {
+   "pass": 100568,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_vs_oracle_blocked3": {
+   "pass": 100568,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_roundtrip_fixed": {
+   "pass": 100568,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_canonical_acceptance": {
+   "pass": 262400,
+   "fail": 0,
+   "failures": []
+  },
+  "T1_radix_canonical_reencode": {
+   "pass": 107231,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_honest_structured": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_digits_vs_sampler_oracle": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_digits_vs_kyberpy_inversion": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_oracle_rebuild": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_size_B0": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_roundtrip_B0": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_size_B1": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_roundtrip_B1": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_size_B1joint": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_roundtrip_B1joint": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_radix_vs_oracle": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T2_kem_radixjoint_vs_oracle": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T7_ek_size": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T7_ek_roundtrip": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T7_ek_vs_oracle": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T4_kem_boundary_structured": {
+   "pass": 144,
+   "fail": 0,
+   "failures": []
+  },
+  "T4_kem_boundary_roundtrip": {
+   "pass": 144,
+   "fail": 0,
+   "failures": []
+  },
+  "T5_kem_malformed_escaped": {
+   "pass": 54,
+   "fail": 0,
+   "failures": []
+  },
+  "T5_kem_malformed_roundtrip": {
+   "pass": 54,
+   "fail": 0,
+   "failures": []
+  },
+  "T5_ek_noncanonical_escaped": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_truncated": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_extended": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_wrong_set": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_unknown_variant": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_all_ones_body": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_empty": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_strict_escape_rejected": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_nonstrict_escape_accepted": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  },
+  "T6_reject_block_value_ge_A^b": {
+   "pass": 2,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_honest_structured": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_digits_vs_sampler_oracle": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_oracle_rebuild": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_size_B0": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_roundtrip_B0": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_size_B1": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_roundtrip_B1": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_size_B1joint": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_roundtrip_B1joint": {
+   "pass": 90,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_malformed_escaped": {
+   "pass": 12,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_malformed_roundtrip": {
+   "pass": 12,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_reject_truncated": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_reject_strict_escape": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_boundary_structured": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T8_dsa_boundary_roundtrip": {
+   "pass": 9,
+   "fail": 0,
+   "failures": []
+  },
+  "T9_kem_decaps_with_decompressed_key": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  },
+  "T9_dsa_sign_with_decompressed_key": {
+   "pass": 3,
+   "fail": 0,
+   "failures": []
+  }
+ }
+}

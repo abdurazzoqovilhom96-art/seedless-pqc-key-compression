@@ -1,0 +1,12 @@
+{"set": "ML-KEM-768", "codec": "none", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3846144, "peak_ws_after_load": 4022272, "peak_ws_end": 4063232, "peak_pagefile_end": 1024000}
+{"set": "ML-KEM-768", "codec": "B4_m2", "count": 1000, "failures": 0, "table_bytes": 1008272, "peak_ws_start": 3846144, "peak_ws_after_load": 5746688, "peak_ws_end": 5795840, "peak_pagefile_end": 2736128}
+{"set": "ML-KEM-768", "codec": "RPAD_m2", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3846144, "peak_ws_after_load": 4046848, "peak_ws_end": 4087808, "peak_pagefile_end": 1024000}
+{"set": "ML-KEM-768", "codec": "RPADonB4_m2", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3842048, "peak_ws_after_load": 4042752, "peak_ws_end": 4083712, "peak_pagefile_end": 1019904}
+{"set": "ML-KEM-768", "codec": "B4onRPAD_m2", "count": 1000, "failures": 0, "table_bytes": 1008272, "peak_ws_start": 3846144, "peak_ws_after_load": 5746688, "peak_ws_end": 5795840, "peak_pagefile_end": 2736128}
+{"set": "ML-KEM-768", "codec": "B4_m4", "count": 1000, "failures": 0, "table_bytes": 3024816, "peak_ws_start": 3837952, "peak_ws_after_load": 9154560, "peak_ws_end": 9154560, "peak_pagefile_end": 6135808}
+{"set": "ML-KEM-768", "codec": "RPAD_m4", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3842048, "peak_ws_after_load": 4042752, "peak_ws_end": 4083712, "peak_pagefile_end": 1019904}
+{"set": "ML-KEM-768", "codec": "RPADonB4_m4", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3846144, "peak_ws_after_load": 4046848, "peak_ws_end": 4087808, "peak_pagefile_end": 1019904}
+{"set": "ML-KEM-768", "codec": "B4onRPAD_m4", "count": 1000, "failures": 0, "table_bytes": 3024816, "peak_ws_start": 3846144, "peak_ws_after_load": 9162752, "peak_ws_end": 9162752, "peak_pagefile_end": 6156288}
+{"set": "ML-KEM-768", "codec": "RPAD_m3", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3837952, "peak_ws_after_load": 4038656, "peak_ws_end": 4079616, "peak_pagefile_end": 1011712}
+{"set": "ML-KEM-768", "codec": "B3R", "count": 1000, "failures": 0, "table_bytes": 1008272, "peak_ws_start": 3846144, "peak_ws_after_load": 5746688, "peak_ws_end": 5791744, "peak_pagefile_end": 2723840}
+{"set": "ML-KEM-768", "codec": "B1", "count": 1000, "failures": 0, "table_bytes": 0, "peak_ws_start": 3842048, "peak_ws_after_load": 4022272, "peak_ws_end": 4067328, "peak_pagefile_end": 1015808}

@@ -1,0 +1,2 @@
+﻿flags: -std=gnu11 -O2 -Wall -Wextra -Wno-unused-parameter -march=x86-64-v2
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0

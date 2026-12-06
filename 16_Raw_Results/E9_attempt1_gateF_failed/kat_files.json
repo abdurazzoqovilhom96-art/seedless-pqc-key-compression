@@ -1,0 +1,20 @@
+{
+ "PQCkemKAT_19888_shake.rsp": {
+  "bytes": 7868412,
+  "expected_bytes": 7868412,
+  "sha256": "712ed35063d8b8329f610c42d6e3037cd1c24346f85f21651e927d6cb7057b0d",
+  "url": "https://raw.githubusercontent.com/microsoft/PQCrypto-LWEKE/master/FrodoKEM/KAT/PQCkemKAT_19888_shake.rsp"
+ },
+ "PQCkemKAT_31296_shake.rsp": {
+  "bytes": 12562812,
+  "expected_bytes": 12562812,
+  "sha256": "e29858b32dbd88f926e2a45d3d464812642e1df7cd45fcf9c3db4b4c683f45f0",
+  "url": "https://raw.githubusercontent.com/microsoft/PQCrypto-LWEKE/master/FrodoKEM/KAT/PQCkemKAT_31296_shake.rsp"
+ },
+ "PQCkemKAT_43088_shake.rsp": {
+  "bytes": 17281213,
+  "expected_bytes": 17281213,
+  "sha256": "05cdb3dad681f448da3b86eaa8404e6555593199b4311b6738fcfabf79f288dd",
+  "url": "https://raw.githubusercontent.com/microsoft/PQCrypto-LWEKE/master/FrodoKEM/KAT/PQCkemKAT_43088_shake.rsp"
+ }
+}

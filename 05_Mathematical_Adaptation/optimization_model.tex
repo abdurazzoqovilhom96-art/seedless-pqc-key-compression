@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Preliminary Multi-Objective Optimisation Model}
+\author{PQC Hybrid Lossless Compression project --- pre-approval working document}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\section{Decision variables}
+$\theta=(a,b,w,\lambda,\sigma)$ where $a\in\{\mathrm{B0},\mathrm{B1}^{\mathrm{blk}},\mathrm{B1}^{\mathrm{joint}},\mathrm{B2},\mathrm{B3}\}$ is the
+architecture, $b$ the radix block length, $w\in\{8,32,64,128\}$ the machine word, $\lambda$ the escape exponent
+(escape probability $\le2^{-\lambda}$ under the ideal model, B2/B3 only) and $\sigma\in\{\text{joint},\text{per-polynomial}\}$ the
+coding granularity.
+
+\section{Objectives}
+\[
+F(\theta)=\bigl[S(\theta),\;T_{\mathrm{enc}}(\theta),\;T_{\mathrm{dec}}(\theta),\;M(\theta)\bigr].
+\]
+\begin{itemize}
+\item $S(\theta)$ --- total compressed size in bytes including header, seeds and padding. \textbf{Known exactly} for every
+$\theta$: e.g.\ $S(\mathrm{B1}^{\mathrm{blk}},b,w)=65+\bigl\lceil(\lfloor N/b\rfloor L_A(b)+L_A(N\bmod b))/8\bigr\rceil$ subject to $A^b\le 2^w$;
+$S(\mathrm{B3},\lambda)=65+\lceil L^\star(\lambda)/8\rceil$ with $L^\star$ the exact top-set length.
+\item $T_{\mathrm{enc}},T_{\mathrm{dec}}$ --- encoding/decoding latency. Before approval only operation-count models are available
+(Theorem~5 of the formal model); they will be \emph{measured} after approval (cycles, median and IQR).
+\item $M(\theta)$ --- peak working memory (bytes), modelled as $O(kn)$ coefficients $+\lceil L/w\rceil$ words (joint) or $O(1)$ words (blocked).
+\end{itemize}
+
+\section{Constraints}
+\begin{align*}
+&\text{(C1)}\quad D_\theta(E_\theta(x))=x\quad\forall x\in\mathbb{B}^{\ell_{dk}} &&\text{(losslessness, Theorem 1)}\\
+&\text{(C2)}\quad |E_\theta(x)|=S(\theta)\quad\forall x\in\mathcal K &&\text{(no length leakage on honest keys)}\\
+&\text{(C3)}\quad \text{no secret-dependent branch or memory index} &&\text{(constant-time obligation)}\\
+&\text{(C4)}\quad \text{integer arithmetic only} &&\text{(FIPS 203, Sec.~3.3)}\\
+&\text{(C5)}\quad \Pr_{\text{ideal}}[\text{escape}\mid\text{honest key}]\le 2^{-\lambda},\ \lambda\ge128 &&\text{(B2/B3 only)}
+\end{align*}
+B2 satisfies (C2) only with length capping and padding, and (C3) only if renormalisation and symbol lookup are made
+branch-free; whether this is achievable at acceptable cost is research question RQ3.
+
+\section{Solution concept}
+No weighted sum is used (objectives have incommensurable units). We report the Pareto set
+$\mathcal P=\{\theta:\nexists\theta'\ \text{with}\ F(\theta')\le F(\theta)\ \text{componentwise and}\ F(\theta')\ne F(\theta)\}$ under (C1)--(C5).
+If a single recommendation is required it follows the lexicographic rule: (i) satisfy (C1)--(C5); (ii) minimise $S$ up to a
+tolerance of 1\%; (iii) minimise median $T_{\mathrm{dec}}$; (iv) minimise $M$. The tolerance and the rule are fixed before
+measurements are taken.
+
+\section{Exact size coordinates (ML-KEM-768, bytes)}
+B0: 641; B1$^{\mathrm{blk}}$ ($b=3$, any $w\ge8$): 513; B1$^{\mathrm{joint}}$: 511; B3 ($\lambda=32,64,128$): 476, 485, 494
+(bits 3288, 3354, 3432 plus 65 bytes); entropy reference (variable length, not admissible under C2): 453.9.
+\end{document}

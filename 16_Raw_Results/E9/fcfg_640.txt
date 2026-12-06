@@ -1,0 +1,6 @@
+# E9 frozen FrodoKEM configuration (FrodoKEM-640)
+set FrodoKEM-640
+codec F_B0 FB0
+codec F_B1 FB1
+codec F_RPAD_m2 FRPAD 4566
+codec F_RANS FRANS

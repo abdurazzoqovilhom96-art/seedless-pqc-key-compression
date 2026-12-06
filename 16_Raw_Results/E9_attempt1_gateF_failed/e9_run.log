@@ -1,0 +1,15 @@
+[2026-12-05 19:57:27] E9 start (from stage 0)
+[2026-12-05 19:57:27] === stage 0: KAT download
+[2026-12-05 20:00:47] PQCkemKAT_19888_shake.rsp: 7868412 bytes, sha256 712ed35063d8b8329f610c42d6e3037cd1c24346f85f21651e927d6cb7057b0d
+[2026-12-05 20:06:56] PQCkemKAT_31296_shake.rsp: 12562812 bytes, sha256 e29858b32dbd88f926e2a45d3d464812642e1df7cd45fcf9c3db4b4c683f45f0
+[2026-12-05 20:14:59] PQCkemKAT_43088_shake.rsp: 17281213 bytes, sha256 05cdb3dad681f448da3b86eaa8404e6555593199b4311b6738fcfabf79f288dd
+[2026-12-05 20:14:59] === stage 1: synthetic self-tests
+[2026-12-05 20:14:59] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe fselftest
+[2026-12-05 20:14:59] === stage 2: gate C: constant-time B4 equals reference B4
+[2026-12-05 20:14:59] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_768_dump.bin 2000
+[2026-12-05 20:15:54] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_1024_dump.bin 2000
+[2026-12-05 20:17:35] === stage 3: gate F: official FrodoKEM KAT
+[2026-12-05 20:17:35] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe fkat 640 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\kat\PQCkemKAT_19888_shake.rsp
+[2026-12-05 20:17:37] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe fkat 976 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\kat\PQCkemKAT_31296_shake.rsp
+[2026-12-05 20:17:44] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e9\e9.exe fkat 1344 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\kat\PQCkemKAT_43088_shake.rsp
+[2026-12-05 20:17:55] VERIFICATION GATE FAILED - nothing further is run. See gate.json.

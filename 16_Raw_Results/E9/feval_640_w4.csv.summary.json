@@ -1,0 +1,6 @@
+{"set": "FrodoKEM-640", "start": 1010000, "count": 2500, "struct_fail": 0, "codecs": [
+  {"name": "F_B0", "class_counts": [2500, 0, 0], "sum_bytes": 16082500, "max_bytes": 6433, "reconstruction_failures": 0, "record_hash_chain": "d2ffc66e3de96b7c27a69394ff80d2823ec5f58c429bb239449e1d29ee6e41cf"},
+  {"name": "F_B1", "class_counts": [2500, 0, 0], "sum_bytes": 15100000, "max_bytes": 6040, "reconstruction_failures": 0, "record_hash_chain": "fc7ab2b6497e88a89c6c9bb2e60afbe06ff5baa9583b05521d11b87bd11b7f71"},
+  {"name": "F_RPAD_m2", "class_counts": [2478, 22, 0], "sum_bytes": 11529202, "max_bytes": 6040, "reconstruction_failures": 0, "record_hash_chain": "0dd6bafce1137b7c3f3d6a5cb696c820cc9c7dfa2b4f8deea2edf13f1a8f85f4"},
+  {"name": "F_RANS", "class_counts": [2500, 0, 0], "sum_bytes": 11418836, "max_bytes": 4612, "reconstruction_failures": 0, "record_hash_chain": "3e3e4371527fb255cb341b01cd5e0c61c694b19b64c846b4b1649233e4be133d"}
+]}

@@ -1,0 +1,28 @@
+{
+ "ML-KEM-768": {
+  "precompute_s": 41.0,
+  "classes_in_table": 535159,
+  "keys": 200,
+  "escaped": 0,
+  "size_ok": 200,
+  "roundtrip_ok": 200,
+  "t_rank_ms": 1.88,
+  "t_unrank_ms": 2.027,
+  "t_B1_radix_pack_ms": 0.423,
+  "t_B1_radix_unpack_ms": 0.494,
+  "bytes": 494
+ },
+ "ML-KEM-1024": {
+  "precompute_s": 120.3,
+  "classes_in_table": 894830,
+  "keys": 200,
+  "escaped": 0,
+  "size_ok": 200,
+  "roundtrip_ok": 200,
+  "t_rank_ms": 2.879,
+  "t_unrank_ms": 3.061,
+  "t_B1_radix_pack_ms": 0.6,
+  "t_B1_radix_unpack_ms": 0.678,
+  "bytes": 632
+ }
+}

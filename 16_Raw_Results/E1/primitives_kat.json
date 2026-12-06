@@ -1,0 +1,18 @@
+{
+ "acvp_kem": {
+  "pass": 75,
+  "fail": 0
+ },
+ "acvp_dsa": {
+  "pass": 75,
+  "fail": 0
+ },
+ "indep_kem": {
+  "pass": 90,
+  "fail": 0
+ },
+ "indep_dsa": {
+  "pass": 90,
+  "fail": 0
+ }
+}

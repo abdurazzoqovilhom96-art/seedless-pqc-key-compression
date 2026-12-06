@@ -1,0 +1,245 @@
+{
+ "ML-KEM-512": {
+  "std": {
+   "bytes": [
+    1632
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M09": {
+   "bytes": [
+    1601
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04": {
+   "bytes": [
+    1601
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04+M09": {
+   "bytes": [
+    1569
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B0": {
+   "bytes": [
+    449
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    425
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    425
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ },
+ "ML-KEM-768": {
+  "std": {
+   "bytes": [
+    2400
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M09": {
+   "bytes": [
+    2369
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04": {
+   "bytes": [
+    2353
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04+M09": {
+   "bytes": [
+    2321
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B0": {
+   "bytes": [
+    641
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    513
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    511
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ },
+ "ML-KEM-1024": {
+  "std": {
+   "bytes": [
+    3168
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M09": {
+   "bytes": [
+    3137
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04": {
+   "bytes": [
+    3105
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "M04+M09": {
+   "bytes": [
+    3073
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B0": {
+   "bytes": [
+    833
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    663
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    660
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ },
+ "ML-DSA-44": {
+  "std": {
+   "bytes": [
+    2560
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "C0(M09+FIPS BitPack)": {
+   "bytes": [
+    833
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    663
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    660
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ },
+ "ML-DSA-65": {
+  "std": {
+   "bytes": [
+    4032
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "C0(M09+FIPS BitPack)": {
+   "bytes": [
+    1473
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    1184
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    1181
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ },
+ "ML-DSA-87": {
+  "std": {
+   "bytes": [
+    4896
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "C0(M09+FIPS BitPack)": {
+   "bytes": [
+    1505
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1": {
+   "bytes": [
+    1185
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  },
+  "B1joint": {
+   "bytes": [
+    1180
+   ],
+   "roundtrip_ok": 200,
+   "n": 200
+  }
+ }
+}

@@ -1,0 +1,8 @@
+vectors: KEM 600, ENC 150, DSA 600, malformed 360
+C campaign ML-KEM-512  keys 1000 structured 1000 roundtrip 1000
+C campaign ML-KEM-768  keys 1000 structured 1000 roundtrip 1000
+C campaign ML-KEM-1024 keys 1000 structured 1000 roundtrip 1000
+C campaign ML-DSA-44   keys 1000 structured 1000 roundtrip 1000
+C campaign ML-DSA-65   keys 1000 structured 1000 roundtrip 1000
+C campaign ML-DSA-87   keys 1000 structured 1000 roundtrip 1000
+checks 7026, failures 0

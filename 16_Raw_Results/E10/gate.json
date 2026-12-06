@@ -1,0 +1,39 @@
+{
+ "fselftest_O2": {
+  "exit": 0,
+  "summary": "fselftest: 3712 checks passed, 0 failed"
+ },
+ "ctcheck_O2_768": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-768: 39250 checks passed, 0 failed"
+ },
+ "ctcheck_O2_1024": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-1024: 39250 checks passed, 0 failed"
+ },
+ "fselftest_O3": {
+  "exit": 0,
+  "summary": "fselftest: 3712 checks passed, 0 failed"
+ },
+ "ctcheck_O3_768": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-768: 39250 checks passed, 0 failed"
+ },
+ "ctcheck_O3_1024": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-1024: 39250 checks passed, 0 failed"
+ },
+ "fselftest_Os": {
+  "exit": 0,
+  "summary": "fselftest: 3712 checks passed, 0 failed"
+ },
+ "ctcheck_Os_768": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-768: 39250 checks passed, 0 failed"
+ },
+ "ctcheck_Os_1024": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-1024: 39250 checks passed, 0 failed"
+ },
+ "passed": true
+}

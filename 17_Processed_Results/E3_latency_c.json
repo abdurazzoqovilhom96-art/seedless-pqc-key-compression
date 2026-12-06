@@ -1,0 +1,453 @@
+{
+ "E3": {
+  "tsc_hz": 2495995082.0,
+  "ops": {
+   "ML-KEM-512|keygen": {
+    "keys": 1000,
+    "median_ticks": 118528.5,
+    "p25": 116192,
+    "p75": 118765,
+    "p99": 130435,
+    "ci95_median": [
+     118487.0,
+     118560.0
+    ],
+    "median_us": 47.49
+   },
+   "ML-KEM-512|encode_dk": {
+    "keys": 1000,
+    "median_ticks": 95572.0,
+    "p25": 93679,
+    "p75": 95727,
+    "p99": 105200,
+    "ci95_median": [
+     95542.0,
+     95598.5
+    ],
+    "median_us": 38.29
+   },
+   "ML-KEM-512|decode_dk": {
+    "keys": 1000,
+    "median_ticks": 95268.5,
+    "p25": 93405,
+    "p75": 95453,
+    "p99": 104857,
+    "ci95_median": [
+     95229.0,
+     95298.0
+    ],
+    "median_us": 38.17
+   },
+   "ML-KEM-512|encaps": {
+    "keys": 1000,
+    "median_ticks": 129232.0,
+    "p25": 126671,
+    "p75": 129454,
+    "p99": 142165,
+    "ci95_median": [
+     129198.0,
+     129257.0
+    ],
+    "median_us": 51.78
+   },
+   "ML-KEM-512|encode_ek": {
+    "keys": 1000,
+    "median_ticks": 2206.0,
+    "p25": 2182,
+    "p75": 2240,
+    "p99": 2501,
+    "ci95_median": [
+     2204.0,
+     2210.0
+    ],
+    "median_us": 0.88
+   },
+   "ML-KEM-512|decode_ek": {
+    "keys": 1000,
+    "median_ticks": 3423.5,
+    "p25": 3374,
+    "p75": 3451,
+    "p99": 3804,
+    "ci95_median": [
+     3420.0,
+     3427.0
+    ],
+    "median_us": 1.37
+   },
+   "ML-KEM-768|keygen": {
+    "keys": 1000,
+    "median_ticks": 197032.5,
+    "p25": 196584,
+    "p75": 200939,
+    "p99": 221445,
+    "ci95_median": [
+     196920.0,
+     197178.0
+    ],
+    "median_us": 78.94
+   },
+   "ML-KEM-768|encode_dk": {
+    "keys": 1000,
+    "median_ticks": 181662.0,
+    "p25": 181243,
+    "p75": 185262,
+    "p99": 203980,
+    "ci95_median": [
+     181581.0,
+     181799.0
+    ],
+    "median_us": 72.78
+   },
+   "ML-KEM-768|decode_dk": {
+    "keys": 1000,
+    "median_ticks": 179979.0,
+    "p25": 179492,
+    "p75": 183426,
+    "p99": 202044,
+    "ci95_median": [
+     179859.0,
+     180136.0
+    ],
+    "median_us": 72.11
+   },
+   "ML-KEM-768|encaps": {
+    "keys": 1000,
+    "median_ticks": 215414.0,
+    "p25": 214911,
+    "p75": 219661,
+    "p99": 242624,
+    "ci95_median": [
+     215310.5,
+     215573.0
+    ],
+    "median_us": 86.3
+   },
+   "ML-KEM-768|encode_ek": {
+    "keys": 1000,
+    "median_ticks": 3350.0,
+    "p25": 3298,
+    "p75": 3431,
+    "p99": 3912,
+    "ci95_median": [
+     3343.0,
+     3356.0
+    ],
+    "median_us": 1.34
+   },
+   "ML-KEM-768|decode_ek": {
+    "keys": 1000,
+    "median_ticks": 5040.0,
+    "p25": 4991,
+    "p75": 5105,
+    "p99": 5705,
+    "ci95_median": [
+     5031.0,
+     5052.0
+    ],
+    "median_us": 2.02
+   },
+   "ML-KEM-1024|keygen": {
+    "keys": 1000,
+    "median_ticks": 314366.5,
+    "p25": 313989,
+    "p75": 319481,
+    "p99": 335652,
+    "ci95_median": [
+     314323.5,
+     314460.5
+    ],
+    "median_us": 125.95
+   },
+   "ML-KEM-1024|encode_dk": {
+    "keys": 1000,
+    "median_ticks": 294730.5,
+    "p25": 294314,
+    "p75": 299146,
+    "p99": 317460,
+    "ci95_median": [
+     294674.5,
+     294804.0
+    ],
+    "median_us": 118.08
+   },
+   "ML-KEM-1024|decode_dk": {
+    "keys": 1000,
+    "median_ticks": 292436.0,
+    "p25": 292017,
+    "p75": 297077,
+    "p99": 315593,
+    "ci95_median": [
+     292391.0,
+     292510.0
+    ],
+    "median_us": 117.16
+   },
+   "ML-KEM-1024|encaps": {
+    "keys": 1000,
+    "median_ticks": 335457.0,
+    "p25": 334980,
+    "p75": 340321,
+    "p99": 360017,
+    "ci95_median": [
+     335393.0,
+     335544.0
+    ],
+    "median_us": 134.4
+   },
+   "ML-KEM-1024|encode_ek": {
+    "keys": 1000,
+    "median_ticks": 4365.0,
+    "p25": 4313,
+    "p75": 4426,
+    "p99": 4705,
+    "ci95_median": [
+     4359.0,
+     4371.5
+    ],
+    "median_us": 1.75
+   },
+   "ML-KEM-1024|decode_ek": {
+    "keys": 1000,
+    "median_ticks": 6654.0,
+    "p25": 6614,
+    "p75": 6711,
+    "p99": 6880,
+    "ci95_median": [
+     6650.0,
+     6659.5
+    ],
+    "median_us": 2.67
+   },
+   "ML-DSA-44|keygen": {
+    "keys": 1000,
+    "median_ticks": 424630.5,
+    "p25": 423690,
+    "p75": 432958,
+    "p99": 481160,
+    "ci95_median": [
+     424487.0,
+     424890.0
+    ],
+    "median_us": 170.12
+   },
+   "ML-DSA-44|encode_sk": {
+    "keys": 1000,
+    "median_ticks": 350034.0,
+    "p25": 349331,
+    "p75": 357033,
+    "p99": 393898,
+    "ci95_median": [
+     349921.5,
+     350139.0
+    ],
+    "median_us": 140.24
+   },
+   "ML-DSA-44|decode_sk": {
+    "keys": 1000,
+    "median_ticks": 348155.0,
+    "p25": 347612,
+    "p75": 355239,
+    "p99": 391873,
+    "ci95_median": [
+     348082.0,
+     348298.0
+    ],
+    "median_us": 139.49
+   },
+   "ML-DSA-65|keygen": {
+    "keys": 1000,
+    "median_ticks": 747293.0,
+    "p25": 738846,
+    "p75": 812821,
+    "p99": 847699,
+    "ci95_median": [
+     746236.0,
+     748189.0
+    ],
+    "median_us": 299.4
+   },
+   "ML-DSA-65|encode_sk": {
+    "keys": 1000,
+    "median_ticks": 621193.0,
+    "p25": 618299,
+    "p75": 678738,
+    "p99": 706495,
+    "ci95_median": [
+     620685.0,
+     621837.0
+    ],
+    "median_us": 248.88
+   },
+   "ML-DSA-65|decode_sk": {
+    "keys": 1000,
+    "median_ticks": 617380.5,
+    "p25": 614616,
+    "p75": 674544,
+    "p99": 702910,
+    "ci95_median": [
+     616832.0,
+     618096.5
+    ],
+    "median_us": 247.35
+   },
+   "ML-DSA-87|keygen": {
+    "keys": 1000,
+    "median_ticks": 1228388.5,
+    "p25": 1218925,
+    "p75": 1335526,
+    "p99": 1405145,
+    "ci95_median": [
+     1227235.5,
+     1230686.0
+    ],
+    "median_us": 492.14
+   },
+   "ML-DSA-87|encode_sk": {
+    "keys": 1000,
+    "median_ticks": 1084671.5,
+    "p25": 1077361,
+    "p75": 1180079,
+    "p99": 1241116,
+    "ci95_median": [
+     1083958.0,
+     1085510.5
+    ],
+    "median_us": 434.56
+   },
+   "ML-DSA-87|decode_sk": {
+    "keys": 1000,
+    "median_ticks": 1081820.0,
+    "p25": 1073402,
+    "p75": 1177024,
+    "p99": 1225082,
+    "ci95_median": [
+     1080944.0,
+     1082533.5
+    ],
+    "median_us": 433.42
+   }
+  },
+  "ratios": {
+   "ML-DSA-44": {
+    "decode_dk/keygen": null,
+    "encode_dk/keygen": null,
+    "decode_sk/keygen": {
+     "median": 0.8204,
+     "p99": 0.8318,
+     "max": 0.8593
+    },
+    "encode_sk/keygen": {
+     "median": 0.8244,
+     "p99": 0.8319,
+     "max": 0.8921
+    },
+    "decode_ek/encaps": null,
+    "encode_ek/encaps": null
+   },
+   "ML-DSA-65": {
+    "decode_dk/keygen": null,
+    "encode_dk/keygen": null,
+    "decode_sk/keygen": {
+     "median": 0.8286,
+     "p99": 0.8481,
+     "max": 0.8927
+    },
+    "encode_sk/keygen": {
+     "median": 0.8337,
+     "p99": 0.8522,
+     "max": 0.899
+    },
+    "decode_ek/encaps": null,
+    "encode_ek/encaps": null
+   },
+   "ML-DSA-87": {
+    "decode_dk/keygen": null,
+    "encode_dk/keygen": null,
+    "decode_sk/keygen": {
+     "median": 0.8809,
+     "p99": 0.9162,
+     "max": 0.9449
+    },
+    "encode_sk/keygen": {
+     "median": 0.8831,
+     "p99": 0.913,
+     "max": 0.9402
+    },
+    "decode_ek/encaps": null,
+    "encode_ek/encaps": null
+   },
+   "ML-KEM-768": {
+    "decode_dk/keygen": {
+     "median": 0.913,
+     "p99": 0.9227,
+     "max": 0.9979
+    },
+    "encode_dk/keygen": {
+     "median": 0.922,
+     "p99": 0.9287,
+     "max": 1.002
+    },
+    "decode_sk/keygen": null,
+    "encode_sk/keygen": null,
+    "decode_ek/encaps": {
+     "median": 0.0232,
+     "p99": 0.0237,
+     "max": 0.0238
+    },
+    "encode_ek/encaps": {
+     "median": 0.0154,
+     "p99": 0.0166,
+     "max": 0.0172
+    }
+   },
+   "ML-KEM-512": {
+    "decode_dk/keygen": {
+     "median": 0.8037,
+     "p99": 0.8071,
+     "max": 0.8679
+    },
+    "encode_dk/keygen": {
+     "median": 0.8063,
+     "p99": 0.8097,
+     "max": 0.8417
+    },
+    "decode_sk/keygen": null,
+    "encode_sk/keygen": null,
+    "decode_ek/encaps": {
+     "median": 0.0266,
+     "p99": 0.0272,
+     "max": 0.0281
+    },
+    "encode_ek/encaps": {
+     "median": 0.0172,
+     "p99": 0.018,
+     "max": 0.0185
+    }
+   },
+   "ML-KEM-1024": {
+    "decode_dk/keygen": {
+     "median": 0.9301,
+     "p99": 0.9445,
+     "max": 0.9802
+    },
+    "encode_dk/keygen": {
+     "median": 0.9373,
+     "p99": 0.9503,
+     "max": 0.9851
+    },
+    "decode_sk/keygen": null,
+    "encode_sk/keygen": null,
+    "decode_ek/encaps": {
+     "median": 0.0198,
+     "p99": 0.0201,
+     "max": 0.0202
+    },
+    "encode_ek/encaps": {
+     "median": 0.013,
+     "p99": 0.0137,
+     "max": 0.0141
+    }
+   }
+  }
+ }
+}

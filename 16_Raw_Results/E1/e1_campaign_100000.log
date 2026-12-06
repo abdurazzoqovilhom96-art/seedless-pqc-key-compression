@@ -1,0 +1,7 @@
+﻿ML-KEM-512 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+ML-KEM-768 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+ML-KEM-1024 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+ML-DSA-44 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+ML-DSA-65 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+ML-DSA-87 {'keys': 100000, 'structured': 100000, 'roundtrip_B1_ok': 100000, 'size_ok': 100000, 'extra_checked': 10000, 'extra_ok': 10000, 'oracle_checked': 10000, 'oracle_ok': 10000, 'failures': []}
+seconds 1453.5

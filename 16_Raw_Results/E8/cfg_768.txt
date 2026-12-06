@@ -1,0 +1,13 @@
+# E8 frozen codec configuration for ML-KEM-768
+set ML-KEM-768
+codec B4_m2 B4 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\tables\b4_768_396.bin
+codec RPAD_m2 RPAD 400
+codec RPADonB4_m2 RPAD 396
+codec B4onRPAD_m2 B4 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\tables\b4_768_400.bin
+codec B4_m4 B4 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\tables\b4_768_389_393_399.bin
+codec RPAD_m4 RPAD 392,397,403
+codec RPADonB4_m4 RPAD 389,393,399
+codec B4onRPAD_m4 B4 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\tables\b4_768_392_397_403.bin
+codec RPAD_m3 RPAD 395,402
+codec B3R B4 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\tables\b4_768_429.bin
+codec B1 B1

@@ -1,0 +1,1722 @@
+{
+ "N_eval": 1000,
+ "N_train": 2000,
+ "results": {
+  "ML-KEM-512": {
+   "pub": {
+    "standard_bytes": 800,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 805,
+      "sd": 0.0,
+      "min": 805,
+      "max": 805,
+      "savings_percent_mean": -0.625,
+      "CR_mean": 0.9938
+     },
+     "bzip2-9": {
+      "mean": 1040.84,
+      "sd": 17.77,
+      "min": 995,
+      "max": 1105,
+      "savings_percent_mean": -30.105,
+      "CR_mean": 0.7686
+     },
+     "lzma2-raw-9e": {
+      "mean": 804,
+      "sd": 0.0,
+      "min": 804,
+      "max": 804,
+      "savings_percent_mean": -0.5,
+      "CR_mean": 0.995
+     },
+     "zstd-3": {
+      "mean": 809,
+      "sd": 0.0,
+      "min": 809,
+      "max": 809,
+      "savings_percent_mean": -1.125,
+      "CR_mean": 0.9889
+     },
+     "zstd-19": {
+      "mean": 809,
+      "sd": 0.0,
+      "min": 809,
+      "max": 809,
+      "savings_percent_mean": -1.125,
+      "CR_mean": 0.9889
+     },
+     "zstd-22": {
+      "mean": 809,
+      "sd": 0.0,
+      "min": 809,
+      "max": 809,
+      "savings_percent_mean": -1.125,
+      "CR_mean": 0.9889
+     },
+     "brotli-11": {
+      "mean": 804,
+      "sd": 0.0,
+      "min": 804,
+      "max": 804,
+      "savings_percent_mean": -0.5,
+      "CR_mean": 0.995
+     },
+     "lz4hc-12": {
+      "mean": 805,
+      "sd": 0.0,
+      "min": 805,
+      "max": 805,
+      "savings_percent_mean": -0.625,
+      "CR_mean": 0.9938
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 821,
+      "sd": 0.0,
+      "min": 821,
+      "max": 821,
+      "savings_percent_mean": -2.625,
+      "CR_mean": 0.9744
+     },
+     "bitshuffle-lz4": {
+      "mean": 805,
+      "sd": 0.0,
+      "min": 805,
+      "max": 805,
+      "savings_percent_mean": -0.625,
+      "CR_mean": 0.9938
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 809,
+      "sd": 0.0,
+      "min": 809,
+      "max": 809,
+      "savings_percent_mean": -1.125,
+      "CR_mean": 0.9889
+     },
+     "RRC-A(b=4,u64)": {
+      "mean": 785,
+      "sd": 0.0,
+      "min": 785,
+      "max": 785,
+      "savings_percent_mean": 1.875,
+      "CR_mean": 1.0191
+     },
+     "RRC-A(b=7,u128)": {
+      "mean": 783,
+      "sd": 0.0,
+      "min": 783,
+      "max": 783,
+      "savings_percent_mean": 2.125,
+      "CR_mean": 1.0217
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 1632,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 1637,
+      "sd": 0.0,
+      "min": 1637,
+      "max": 1637,
+      "savings_percent_mean": -0.306,
+      "CR_mean": 0.9969
+     },
+     "bzip2-9": {
+      "mean": 2021.83,
+      "sd": 14.33,
+      "min": 1978,
+      "max": 2057,
+      "savings_percent_mean": -23.887,
+      "CR_mean": 0.8072
+     },
+     "lzma2-raw-9e": {
+      "mean": 1636,
+      "sd": 0.0,
+      "min": 1636,
+      "max": 1636,
+      "savings_percent_mean": -0.245,
+      "CR_mean": 0.9976
+     },
+     "zstd-3": {
+      "mean": 1641,
+      "sd": 0.0,
+      "min": 1641,
+      "max": 1641,
+      "savings_percent_mean": -0.551,
+      "CR_mean": 0.9945
+     },
+     "zstd-19": {
+      "mean": 1641,
+      "sd": 0.0,
+      "min": 1641,
+      "max": 1641,
+      "savings_percent_mean": -0.551,
+      "CR_mean": 0.9945
+     },
+     "zstd-22": {
+      "mean": 1641,
+      "sd": 0.0,
+      "min": 1641,
+      "max": 1641,
+      "savings_percent_mean": -0.551,
+      "CR_mean": 0.9945
+     },
+     "brotli-11": {
+      "mean": 1636,
+      "sd": 0.0,
+      "min": 1636,
+      "max": 1636,
+      "savings_percent_mean": -0.245,
+      "CR_mean": 0.9976
+     },
+     "lz4hc-12": {
+      "mean": 1640,
+      "sd": 0.0,
+      "min": 1640,
+      "max": 1640,
+      "savings_percent_mean": -0.49,
+      "CR_mean": 0.9951
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 1653,
+      "sd": 0.0,
+      "min": 1653,
+      "max": 1653,
+      "savings_percent_mean": -1.287,
+      "CR_mean": 0.9873
+     },
+     "bitshuffle-lz4": {
+      "mean": 1640,
+      "sd": 0.0,
+      "min": 1640,
+      "max": 1640,
+      "savings_percent_mean": -0.49,
+      "CR_mean": 0.9951
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 1641,
+      "sd": 0.0,
+      "min": 1641,
+      "max": 1641,
+      "savings_percent_mean": -0.551,
+      "CR_mean": 0.9945
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 395.39,
+      "sd": 3.34,
+      "min": 383,
+      "max": 407,
+      "savings_percent_mean": 75.773,
+      "CR_mean": 4.1276
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 449,
+      "sd": 0.0,
+      "min": 449,
+      "max": 449,
+      "savings_percent_mean": 72.488,
+      "CR_mean": 3.6347
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 529.23,
+      "sd": 6.2,
+      "min": 493,
+      "max": 551,
+      "savings_percent_mean": 67.572,
+      "CR_mean": 3.0837
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 449,
+      "sd": 0.0,
+      "min": 449,
+      "max": 449,
+      "savings_percent_mean": 72.488,
+      "CR_mean": 3.6347
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 381.29,
+      "sd": 3.22,
+      "min": 370,
+      "max": 395,
+      "savings_percent_mean": 76.637,
+      "CR_mean": 4.2802
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 449,
+      "sd": 0.0,
+      "min": 449,
+      "max": 449,
+      "savings_percent_mean": 72.488,
+      "CR_mean": 3.6347
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 385.83,
+      "sd": 3.25,
+      "min": 375,
+      "max": 396,
+      "savings_percent_mean": 76.358,
+      "CR_mean": 4.2298
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 449,
+      "sd": 0.0,
+      "min": 449,
+      "max": 449,
+      "savings_percent_mean": 72.488,
+      "CR_mean": 3.6347
+     },
+     "RRC-B0": {
+      "mean": 449,
+      "sd": 0.0,
+      "min": 449,
+      "max": 449,
+      "savings_percent_mean": 72.488,
+      "CR_mean": 3.6347
+     },
+     "RRC-B1": {
+      "mean": 425,
+      "sd": 0.0,
+      "min": 425,
+      "max": 425,
+      "savings_percent_mean": 73.958,
+      "CR_mean": 3.84
+     },
+     "RRC-B1joint": {
+      "mean": 425,
+      "sd": 0.0,
+      "min": 425,
+      "max": 425,
+      "savings_percent_mean": 73.958,
+      "CR_mean": 3.84
+     }
+    }
+   }
+  },
+  "ML-KEM-768": {
+   "pub": {
+    "standard_bytes": 1184,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 1189,
+      "sd": 0.0,
+      "min": 1189,
+      "max": 1189,
+      "savings_percent_mean": -0.422,
+      "CR_mean": 0.9958
+     },
+     "bzip2-9": {
+      "mean": 1493.37,
+      "sd": 12.77,
+      "min": 1450,
+      "max": 1535,
+      "savings_percent_mean": -26.129,
+      "CR_mean": 0.7928
+     },
+     "lzma2-raw-9e": {
+      "mean": 1188,
+      "sd": 0.0,
+      "min": 1188,
+      "max": 1188,
+      "savings_percent_mean": -0.338,
+      "CR_mean": 0.9966
+     },
+     "zstd-3": {
+      "mean": 1193,
+      "sd": 0.0,
+      "min": 1193,
+      "max": 1193,
+      "savings_percent_mean": -0.76,
+      "CR_mean": 0.9925
+     },
+     "zstd-19": {
+      "mean": 1193,
+      "sd": 0.0,
+      "min": 1193,
+      "max": 1193,
+      "savings_percent_mean": -0.76,
+      "CR_mean": 0.9925
+     },
+     "zstd-22": {
+      "mean": 1193,
+      "sd": 0.0,
+      "min": 1193,
+      "max": 1193,
+      "savings_percent_mean": -0.76,
+      "CR_mean": 0.9925
+     },
+     "brotli-11": {
+      "mean": 1188,
+      "sd": 0.0,
+      "min": 1188,
+      "max": 1188,
+      "savings_percent_mean": -0.338,
+      "CR_mean": 0.9966
+     },
+     "lz4hc-12": {
+      "mean": 1190,
+      "sd": 0.0,
+      "min": 1190,
+      "max": 1190,
+      "savings_percent_mean": -0.507,
+      "CR_mean": 0.995
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 1205,
+      "sd": 0.0,
+      "min": 1205,
+      "max": 1205,
+      "savings_percent_mean": -1.774,
+      "CR_mean": 0.9826
+     },
+     "bitshuffle-lz4": {
+      "mean": 1190,
+      "sd": 0.0,
+      "min": 1190,
+      "max": 1190,
+      "savings_percent_mean": -0.507,
+      "CR_mean": 0.995
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 1193,
+      "sd": 0.0,
+      "min": 1193,
+      "max": 1193,
+      "savings_percent_mean": -0.76,
+      "CR_mean": 0.9925
+     },
+     "RRC-A(b=4,u64)": {
+      "mean": 1161,
+      "sd": 0.0,
+      "min": 1161,
+      "max": 1161,
+      "savings_percent_mean": 1.943,
+      "CR_mean": 1.0198
+     },
+     "RRC-A(b=7,u128)": {
+      "mean": 1158,
+      "sd": 0.0,
+      "min": 1158,
+      "max": 1158,
+      "savings_percent_mean": 2.196,
+      "CR_mean": 1.0225
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 2400,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 2405,
+      "sd": 0.0,
+      "min": 2405,
+      "max": 2405,
+      "savings_percent_mean": -0.208,
+      "CR_mean": 0.9979
+     },
+     "bzip2-9": {
+      "mean": 2870.42,
+      "sd": 15.66,
+      "min": 2804,
+      "max": 2912,
+      "savings_percent_mean": -19.601,
+      "CR_mean": 0.8361
+     },
+     "lzma2-raw-9e": {
+      "mean": 2404,
+      "sd": 0.0,
+      "min": 2404,
+      "max": 2404,
+      "savings_percent_mean": -0.167,
+      "CR_mean": 0.9983
+     },
+     "zstd-3": {
+      "mean": 2409,
+      "sd": 0.0,
+      "min": 2409,
+      "max": 2409,
+      "savings_percent_mean": -0.375,
+      "CR_mean": 0.9963
+     },
+     "zstd-19": {
+      "mean": 2409,
+      "sd": 0.0,
+      "min": 2409,
+      "max": 2409,
+      "savings_percent_mean": -0.375,
+      "CR_mean": 0.9963
+     },
+     "zstd-22": {
+      "mean": 2409,
+      "sd": 0.0,
+      "min": 2409,
+      "max": 2409,
+      "savings_percent_mean": -0.375,
+      "CR_mean": 0.9963
+     },
+     "brotli-11": {
+      "mean": 2404,
+      "sd": 0.0,
+      "min": 2404,
+      "max": 2404,
+      "savings_percent_mean": -0.167,
+      "CR_mean": 0.9983
+     },
+     "lz4hc-12": {
+      "mean": 2411.0,
+      "sd": 0.03,
+      "min": 2410,
+      "max": 2411,
+      "savings_percent_mean": -0.458,
+      "CR_mean": 0.9954
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 2421,
+      "sd": 0.0,
+      "min": 2421,
+      "max": 2421,
+      "savings_percent_mean": -0.875,
+      "CR_mean": 0.9913
+     },
+     "bitshuffle-lz4": {
+      "mean": 2411,
+      "sd": 0.0,
+      "min": 2411,
+      "max": 2411,
+      "savings_percent_mean": -0.458,
+      "CR_mean": 0.9954
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 2409,
+      "sd": 0.0,
+      "min": 2409,
+      "max": 2409,
+      "savings_percent_mean": -0.375,
+      "CR_mean": 0.9963
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 496.81,
+      "sd": 4.23,
+      "min": 481,
+      "max": 509,
+      "savings_percent_mean": 79.3,
+      "CR_mean": 4.8308
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 620.03,
+      "sd": 4.34,
+      "min": 603,
+      "max": 635,
+      "savings_percent_mean": 74.165,
+      "CR_mean": 3.8708
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 653.3,
+      "sd": 7.27,
+      "min": 629,
+      "max": 675,
+      "savings_percent_mean": 72.779,
+      "CR_mean": 3.6737
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 640.62,
+      "sd": 1.04,
+      "min": 634,
+      "max": 641,
+      "savings_percent_mean": 73.308,
+      "CR_mean": 3.7464
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 482.59,
+      "sd": 3.8,
+      "min": 467,
+      "max": 499,
+      "savings_percent_mean": 79.892,
+      "CR_mean": 4.9732
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 614.88,
+      "sd": 4.14,
+      "min": 600,
+      "max": 630,
+      "savings_percent_mean": 74.38,
+      "CR_mean": 3.9032
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 496.48,
+      "sd": 4.31,
+      "min": 479,
+      "max": 507,
+      "savings_percent_mean": 79.313,
+      "CR_mean": 4.834
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 613.92,
+      "sd": 4.07,
+      "min": 599,
+      "max": 627,
+      "savings_percent_mean": 74.42,
+      "CR_mean": 3.9093
+     },
+     "RRC-B0": {
+      "mean": 641,
+      "sd": 0.0,
+      "min": 641,
+      "max": 641,
+      "savings_percent_mean": 73.292,
+      "CR_mean": 3.7441
+     },
+     "RRC-B1": {
+      "mean": 513,
+      "sd": 0.0,
+      "min": 513,
+      "max": 513,
+      "savings_percent_mean": 78.625,
+      "CR_mean": 4.6784
+     },
+     "RRC-B1joint": {
+      "mean": 511,
+      "sd": 0.0,
+      "min": 511,
+      "max": 511,
+      "savings_percent_mean": 78.708,
+      "CR_mean": 4.6967
+     }
+    }
+   }
+  },
+  "ML-KEM-1024": {
+   "pub": {
+    "standard_bytes": 1568,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 1573,
+      "sd": 0.0,
+      "min": 1573,
+      "max": 1573,
+      "savings_percent_mean": -0.319,
+      "CR_mean": 0.9968
+     },
+     "bzip2-9": {
+      "mean": 1953.44,
+      "sd": 13.82,
+      "min": 1898,
+      "max": 2003,
+      "savings_percent_mean": -24.582,
+      "CR_mean": 0.8027
+     },
+     "lzma2-raw-9e": {
+      "mean": 1572,
+      "sd": 0.0,
+      "min": 1572,
+      "max": 1572,
+      "savings_percent_mean": -0.255,
+      "CR_mean": 0.9975
+     },
+     "zstd-3": {
+      "mean": 1577,
+      "sd": 0.0,
+      "min": 1577,
+      "max": 1577,
+      "savings_percent_mean": -0.574,
+      "CR_mean": 0.9943
+     },
+     "zstd-19": {
+      "mean": 1577,
+      "sd": 0.0,
+      "min": 1577,
+      "max": 1577,
+      "savings_percent_mean": -0.574,
+      "CR_mean": 0.9943
+     },
+     "zstd-22": {
+      "mean": 1577,
+      "sd": 0.0,
+      "min": 1577,
+      "max": 1577,
+      "savings_percent_mean": -0.574,
+      "CR_mean": 0.9943
+     },
+     "brotli-11": {
+      "mean": 1572,
+      "sd": 0.0,
+      "min": 1572,
+      "max": 1572,
+      "savings_percent_mean": -0.255,
+      "CR_mean": 0.9975
+     },
+     "lz4hc-12": {
+      "mean": 1576,
+      "sd": 0.0,
+      "min": 1576,
+      "max": 1576,
+      "savings_percent_mean": -0.51,
+      "CR_mean": 0.9949
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 1589,
+      "sd": 0.0,
+      "min": 1589,
+      "max": 1589,
+      "savings_percent_mean": -1.339,
+      "CR_mean": 0.9868
+     },
+     "bitshuffle-lz4": {
+      "mean": 1576,
+      "sd": 0.0,
+      "min": 1576,
+      "max": 1576,
+      "savings_percent_mean": -0.51,
+      "CR_mean": 0.9949
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 1577,
+      "sd": 0.0,
+      "min": 1577,
+      "max": 1577,
+      "savings_percent_mean": -0.574,
+      "CR_mean": 0.9943
+     },
+     "RRC-A(b=4,u64)": {
+      "mean": 1537,
+      "sd": 0.0,
+      "min": 1537,
+      "max": 1537,
+      "savings_percent_mean": 1.977,
+      "CR_mean": 1.0202
+     },
+     "RRC-A(b=7,u128)": {
+      "mean": 1533,
+      "sd": 0.0,
+      "min": 1533,
+      "max": 1533,
+      "savings_percent_mean": 2.232,
+      "CR_mean": 1.0228
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 3168,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 3173,
+      "sd": 0.0,
+      "min": 3173,
+      "max": 3173,
+      "savings_percent_mean": -0.158,
+      "CR_mean": 0.9984
+     },
+     "bzip2-9": {
+      "mean": 3638.98,
+      "sd": 13.88,
+      "min": 3589,
+      "max": 3691,
+      "savings_percent_mean": -14.867,
+      "CR_mean": 0.8706
+     },
+     "lzma2-raw-9e": {
+      "mean": 3172,
+      "sd": 0.0,
+      "min": 3172,
+      "max": 3172,
+      "savings_percent_mean": -0.126,
+      "CR_mean": 0.9987
+     },
+     "zstd-3": {
+      "mean": 3177,
+      "sd": 0.0,
+      "min": 3177,
+      "max": 3177,
+      "savings_percent_mean": -0.284,
+      "CR_mean": 0.9972
+     },
+     "zstd-19": {
+      "mean": 3177,
+      "sd": 0.0,
+      "min": 3177,
+      "max": 3177,
+      "savings_percent_mean": -0.284,
+      "CR_mean": 0.9972
+     },
+     "zstd-22": {
+      "mean": 3177,
+      "sd": 0.0,
+      "min": 3177,
+      "max": 3177,
+      "savings_percent_mean": -0.284,
+      "CR_mean": 0.9972
+     },
+     "brotli-11": {
+      "mean": 3172,
+      "sd": 0.0,
+      "min": 3172,
+      "max": 3172,
+      "savings_percent_mean": -0.126,
+      "CR_mean": 0.9987
+     },
+     "lz4hc-12": {
+      "mean": 3182.0,
+      "sd": 0.03,
+      "min": 3181,
+      "max": 3182,
+      "savings_percent_mean": -0.442,
+      "CR_mean": 0.9956
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 3189.0,
+      "sd": 0.06,
+      "min": 3187,
+      "max": 3189,
+      "savings_percent_mean": -0.663,
+      "CR_mean": 0.9934
+     },
+     "bitshuffle-lz4": {
+      "mean": 3182.0,
+      "sd": 0.03,
+      "min": 3181,
+      "max": 3182,
+      "savings_percent_mean": -0.442,
+      "CR_mean": 0.9956
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 3177,
+      "sd": 0.0,
+      "min": 3177,
+      "max": 3177,
+      "savings_percent_mean": -0.284,
+      "CR_mean": 0.9972
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 633.41,
+      "sd": 5.21,
+      "min": 614,
+      "max": 648,
+      "savings_percent_mean": 80.006,
+      "CR_mean": 5.0015
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 786.16,
+      "sd": 4.85,
+      "min": 771,
+      "max": 804,
+      "savings_percent_mean": 75.184,
+      "CR_mean": 4.0297
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 818.25,
+      "sd": 7.9,
+      "min": 792,
+      "max": 847,
+      "savings_percent_mean": 74.171,
+      "CR_mean": 3.8717
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 820.78,
+      "sd": 4.01,
+      "min": 808,
+      "max": 831,
+      "savings_percent_mean": 74.092,
+      "CR_mean": 3.8597
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 618.28,
+      "sd": 4.47,
+      "min": 601,
+      "max": 640,
+      "savings_percent_mean": 80.484,
+      "CR_mean": 5.1239
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 783.62,
+      "sd": 5.07,
+      "min": 767,
+      "max": 798,
+      "savings_percent_mean": 75.265,
+      "CR_mean": 4.0428
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 636.05,
+      "sd": 5.08,
+      "min": 619,
+      "max": 648,
+      "savings_percent_mean": 79.923,
+      "CR_mean": 4.9807
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 781.18,
+      "sd": 5.17,
+      "min": 764,
+      "max": 800,
+      "savings_percent_mean": 75.342,
+      "CR_mean": 4.0554
+     },
+     "RRC-B0": {
+      "mean": 833,
+      "sd": 0.0,
+      "min": 833,
+      "max": 833,
+      "savings_percent_mean": 73.706,
+      "CR_mean": 3.8031
+     },
+     "RRC-B1": {
+      "mean": 663,
+      "sd": 0.0,
+      "min": 663,
+      "max": 663,
+      "savings_percent_mean": 79.072,
+      "CR_mean": 4.7783
+     },
+     "RRC-B1joint": {
+      "mean": 660,
+      "sd": 0.0,
+      "min": 660,
+      "max": 660,
+      "savings_percent_mean": 79.167,
+      "CR_mean": 4.8
+     }
+    }
+   }
+  },
+  "ML-DSA-44": {
+   "pub": {
+    "standard_bytes": 1312,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 1317,
+      "sd": 0.0,
+      "min": 1317,
+      "max": 1317,
+      "savings_percent_mean": -0.381,
+      "CR_mean": 0.9962
+     },
+     "bzip2-9": {
+      "mean": 1681.41,
+      "sd": 13.72,
+      "min": 1642,
+      "max": 1731,
+      "savings_percent_mean": -28.156,
+      "CR_mean": 0.7803
+     },
+     "lzma2-raw-9e": {
+      "mean": 1316,
+      "sd": 0.0,
+      "min": 1316,
+      "max": 1316,
+      "savings_percent_mean": -0.305,
+      "CR_mean": 0.997
+     },
+     "zstd-3": {
+      "mean": 1321,
+      "sd": 0.0,
+      "min": 1321,
+      "max": 1321,
+      "savings_percent_mean": -0.686,
+      "CR_mean": 0.9932
+     },
+     "zstd-19": {
+      "mean": 1321,
+      "sd": 0.0,
+      "min": 1321,
+      "max": 1321,
+      "savings_percent_mean": -0.686,
+      "CR_mean": 0.9932
+     },
+     "zstd-22": {
+      "mean": 1321,
+      "sd": 0.0,
+      "min": 1321,
+      "max": 1321,
+      "savings_percent_mean": -0.686,
+      "CR_mean": 0.9932
+     },
+     "brotli-11": {
+      "mean": 1316,
+      "sd": 0.0,
+      "min": 1316,
+      "max": 1316,
+      "savings_percent_mean": -0.305,
+      "CR_mean": 0.997
+     },
+     "lz4hc-12": {
+      "mean": 1319,
+      "sd": 0.0,
+      "min": 1319,
+      "max": 1319,
+      "savings_percent_mean": -0.534,
+      "CR_mean": 0.9947
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 1333,
+      "sd": 0.0,
+      "min": 1333,
+      "max": 1333,
+      "savings_percent_mean": -1.601,
+      "CR_mean": 0.9842
+     },
+     "bitshuffle-lz4": {
+      "mean": 1319,
+      "sd": 0.0,
+      "min": 1319,
+      "max": 1319,
+      "savings_percent_mean": -0.534,
+      "CR_mean": 0.9947
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 1321,
+      "sd": 0.0,
+      "min": 1321,
+      "max": 1321,
+      "savings_percent_mean": -0.686,
+      "CR_mean": 0.9932
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 2560,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 2565,
+      "sd": 0.0,
+      "min": 2565,
+      "max": 2565,
+      "savings_percent_mean": -0.195,
+      "CR_mean": 0.9981
+     },
+     "bzip2-9": {
+      "mean": 3030.11,
+      "sd": 13.77,
+      "min": 2978,
+      "max": 3070,
+      "savings_percent_mean": -18.364,
+      "CR_mean": 0.8449
+     },
+     "lzma2-raw-9e": {
+      "mean": 2564,
+      "sd": 0.0,
+      "min": 2564,
+      "max": 2564,
+      "savings_percent_mean": -0.156,
+      "CR_mean": 0.9984
+     },
+     "zstd-3": {
+      "mean": 2569,
+      "sd": 0.0,
+      "min": 2569,
+      "max": 2569,
+      "savings_percent_mean": -0.352,
+      "CR_mean": 0.9965
+     },
+     "zstd-19": {
+      "mean": 2569,
+      "sd": 0.0,
+      "min": 2569,
+      "max": 2569,
+      "savings_percent_mean": -0.352,
+      "CR_mean": 0.9965
+     },
+     "zstd-22": {
+      "mean": 2569,
+      "sd": 0.0,
+      "min": 2569,
+      "max": 2569,
+      "savings_percent_mean": -0.352,
+      "CR_mean": 0.9965
+     },
+     "brotli-11": {
+      "mean": 2563.97,
+      "sd": 0.42,
+      "min": 2554,
+      "max": 2564,
+      "savings_percent_mean": -0.155,
+      "CR_mean": 0.9985
+     },
+     "lz4hc-12": {
+      "mean": 2571.0,
+      "sd": 0.03,
+      "min": 2570,
+      "max": 2571,
+      "savings_percent_mean": -0.43,
+      "CR_mean": 0.9957
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 2581,
+      "sd": 0.0,
+      "min": 2581,
+      "max": 2581,
+      "savings_percent_mean": -0.82,
+      "CR_mean": 0.9919
+     },
+     "bitshuffle-lz4": {
+      "mean": 2571,
+      "sd": 0.0,
+      "min": 2571,
+      "max": 2571,
+      "savings_percent_mean": -0.43,
+      "CR_mean": 0.9957
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 2569,
+      "sd": 0.0,
+      "min": 2569,
+      "max": 2569,
+      "savings_percent_mean": -0.352,
+      "CR_mean": 0.9965
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 701.64,
+      "sd": 2.99,
+      "min": 694,
+      "max": 713,
+      "savings_percent_mean": 72.592,
+      "CR_mean": 3.6486
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 814.79,
+      "sd": 3.12,
+      "min": 802,
+      "max": 825,
+      "savings_percent_mean": 68.172,
+      "CR_mean": 3.1419
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 912.7,
+      "sd": 5.04,
+      "min": 894,
+      "max": 929,
+      "savings_percent_mean": 64.348,
+      "CR_mean": 2.8049
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 832.97,
+      "sd": 0.23,
+      "min": 829,
+      "max": 833,
+      "savings_percent_mean": 67.462,
+      "CR_mean": 3.0733
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 686.58,
+      "sd": 2.04,
+      "min": 680,
+      "max": 702,
+      "savings_percent_mean": 73.18,
+      "CR_mean": 3.7286
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 807.94,
+      "sd": 3.42,
+      "min": 796,
+      "max": 818,
+      "savings_percent_mean": 68.44,
+      "CR_mean": 3.1686
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 737.89,
+      "sd": 2.75,
+      "min": 728,
+      "max": 744,
+      "savings_percent_mean": 71.176,
+      "CR_mean": 3.4694
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 811.95,
+      "sd": 3.78,
+      "min": 798,
+      "max": 822,
+      "savings_percent_mean": 68.283,
+      "CR_mean": 3.1529
+     },
+     "RRC-B0": {
+      "mean": 833,
+      "sd": 0.0,
+      "min": 833,
+      "max": 833,
+      "savings_percent_mean": 67.461,
+      "CR_mean": 3.0732
+     },
+     "RRC-B1": {
+      "mean": 663,
+      "sd": 0.0,
+      "min": 663,
+      "max": 663,
+      "savings_percent_mean": 74.102,
+      "CR_mean": 3.8612
+     },
+     "RRC-B1joint": {
+      "mean": 660,
+      "sd": 0.0,
+      "min": 660,
+      "max": 660,
+      "savings_percent_mean": 74.219,
+      "CR_mean": 3.8788
+     }
+    }
+   }
+  },
+  "ML-DSA-65": {
+   "pub": {
+    "standard_bytes": 1952,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 1957,
+      "sd": 0.0,
+      "min": 1957,
+      "max": 1957,
+      "savings_percent_mean": -0.256,
+      "CR_mean": 0.9974
+     },
+     "bzip2-9": {
+      "mean": 2357.36,
+      "sd": 13.81,
+      "min": 2316,
+      "max": 2388,
+      "savings_percent_mean": -20.766,
+      "CR_mean": 0.828
+     },
+     "lzma2-raw-9e": {
+      "mean": 1956,
+      "sd": 0.0,
+      "min": 1956,
+      "max": 1956,
+      "savings_percent_mean": -0.205,
+      "CR_mean": 0.998
+     },
+     "zstd-3": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     },
+     "zstd-19": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     },
+     "zstd-22": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     },
+     "brotli-11": {
+      "mean": 1956,
+      "sd": 0.0,
+      "min": 1956,
+      "max": 1956,
+      "savings_percent_mean": -0.205,
+      "CR_mean": 0.998
+     },
+     "lz4hc-12": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 1973,
+      "sd": 0.0,
+      "min": 1973,
+      "max": 1973,
+      "savings_percent_mean": -1.076,
+      "CR_mean": 0.9894
+     },
+     "bitshuffle-lz4": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 1961,
+      "sd": 0.0,
+      "min": 1961,
+      "max": 1961,
+      "savings_percent_mean": -0.461,
+      "CR_mean": 0.9954
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 4032,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 4009.05,
+      "sd": 5.65,
+      "min": 3988,
+      "max": 4025,
+      "savings_percent_mean": 0.569,
+      "CR_mean": 1.0057
+     },
+     "bzip2-9": {
+      "mean": 4455.72,
+      "sd": 13.99,
+      "min": 4420,
+      "max": 4507,
+      "savings_percent_mean": -10.509,
+      "CR_mean": 0.9049
+     },
+     "lzma2-raw-9e": {
+      "mean": 3967.58,
+      "sd": 4.09,
+      "min": 3953,
+      "max": 3980,
+      "savings_percent_mean": 1.598,
+      "CR_mean": 1.0162
+     },
+     "zstd-3": {
+      "mean": 4041,
+      "sd": 0.0,
+      "min": 4041,
+      "max": 4041,
+      "savings_percent_mean": -0.223,
+      "CR_mean": 0.9978
+     },
+     "zstd-19": {
+      "mean": 4016.11,
+      "sd": 7.87,
+      "min": 3997,
+      "max": 4041,
+      "savings_percent_mean": 0.394,
+      "CR_mean": 1.004
+     },
+     "zstd-22": {
+      "mean": 4016.11,
+      "sd": 7.87,
+      "min": 3997,
+      "max": 4041,
+      "savings_percent_mean": 0.394,
+      "CR_mean": 1.004
+     },
+     "brotli-11": {
+      "mean": 3809.8,
+      "sd": 5.92,
+      "min": 3795,
+      "max": 3834,
+      "savings_percent_mean": 5.511,
+      "CR_mean": 1.0583
+     },
+     "lz4hc-12": {
+      "mean": 4048.99,
+      "sd": 0.09,
+      "min": 4048,
+      "max": 4049,
+      "savings_percent_mean": -0.421,
+      "CR_mean": 0.9958
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 4053,
+      "sd": 0.0,
+      "min": 4053,
+      "max": 4053,
+      "savings_percent_mean": -0.521,
+      "CR_mean": 0.9948
+     },
+     "bitshuffle-lz4": {
+      "mean": 4036.53,
+      "sd": 5.6,
+      "min": 4010,
+      "max": 4048,
+      "savings_percent_mean": -0.112,
+      "CR_mean": 0.9989
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 3982.77,
+      "sd": 6.65,
+      "min": 3957,
+      "max": 4041,
+      "savings_percent_mean": 1.221,
+      "CR_mean": 1.0124
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 1223.22,
+      "sd": 3.75,
+      "min": 1215,
+      "max": 1237,
+      "savings_percent_mean": 69.662,
+      "CR_mean": 3.2962
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 1233.15,
+      "sd": 1.58,
+      "min": 1228,
+      "max": 1242,
+      "savings_percent_mean": 69.416,
+      "CR_mean": 3.2697
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 1344.08,
+      "sd": 33.24,
+      "min": 1287,
+      "max": 1447,
+      "savings_percent_mean": 66.665,
+      "CR_mean": 2.9998
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 1355.86,
+      "sd": 2.81,
+      "min": 1346,
+      "max": 1364,
+      "savings_percent_mean": 66.373,
+      "CR_mean": 2.9738
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 1207.17,
+      "sd": 1.98,
+      "min": 1202,
+      "max": 1216,
+      "savings_percent_mean": 70.06,
+      "CR_mean": 3.34
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 1214.01,
+      "sd": 1.75,
+      "min": 1209,
+      "max": 1219,
+      "savings_percent_mean": 69.891,
+      "CR_mean": 3.3212
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 1245.17,
+      "sd": 2.54,
+      "min": 1234,
+      "max": 1252,
+      "savings_percent_mean": 69.118,
+      "CR_mean": 3.2381
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 1215.32,
+      "sd": 1.47,
+      "min": 1211,
+      "max": 1220,
+      "savings_percent_mean": 69.858,
+      "CR_mean": 3.3176
+     },
+     "RRC-B0": {
+      "mean": 1473,
+      "sd": 0.0,
+      "min": 1473,
+      "max": 1473,
+      "savings_percent_mean": 63.467,
+      "CR_mean": 2.7373
+     },
+     "RRC-B1": {
+      "mean": 1184,
+      "sd": 0.0,
+      "min": 1184,
+      "max": 1184,
+      "savings_percent_mean": 70.635,
+      "CR_mean": 3.4054
+     },
+     "RRC-B1joint": {
+      "mean": 1181,
+      "sd": 0.0,
+      "min": 1181,
+      "max": 1181,
+      "savings_percent_mean": 70.709,
+      "CR_mean": 3.4141
+     }
+    }
+   }
+  },
+  "ML-DSA-87": {
+   "pub": {
+    "standard_bytes": 2592,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 2597,
+      "sd": 0.0,
+      "min": 2597,
+      "max": 2597,
+      "savings_percent_mean": -0.193,
+      "CR_mean": 0.9981
+     },
+     "bzip2-9": {
+      "mean": 3066.71,
+      "sd": 14.81,
+      "min": 3008,
+      "max": 3108,
+      "savings_percent_mean": -18.314,
+      "CR_mean": 0.8452
+     },
+     "lzma2-raw-9e": {
+      "mean": 2596,
+      "sd": 0.0,
+      "min": 2596,
+      "max": 2596,
+      "savings_percent_mean": -0.154,
+      "CR_mean": 0.9985
+     },
+     "zstd-3": {
+      "mean": 2601,
+      "sd": 0.0,
+      "min": 2601,
+      "max": 2601,
+      "savings_percent_mean": -0.347,
+      "CR_mean": 0.9965
+     },
+     "zstd-19": {
+      "mean": 2601,
+      "sd": 0.0,
+      "min": 2601,
+      "max": 2601,
+      "savings_percent_mean": -0.347,
+      "CR_mean": 0.9965
+     },
+     "zstd-22": {
+      "mean": 2601,
+      "sd": 0.0,
+      "min": 2601,
+      "max": 2601,
+      "savings_percent_mean": -0.347,
+      "CR_mean": 0.9965
+     },
+     "brotli-11": {
+      "mean": 2596,
+      "sd": 0.0,
+      "min": 2596,
+      "max": 2596,
+      "savings_percent_mean": -0.154,
+      "CR_mean": 0.9985
+     },
+     "lz4hc-12": {
+      "mean": 2604.0,
+      "sd": 0.03,
+      "min": 2603,
+      "max": 2604,
+      "savings_percent_mean": -0.463,
+      "CR_mean": 0.9954
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 2613,
+      "sd": 0.0,
+      "min": 2613,
+      "max": 2613,
+      "savings_percent_mean": -0.81,
+      "CR_mean": 0.992
+     },
+     "bitshuffle-lz4": {
+      "mean": 2604.0,
+      "sd": 0.03,
+      "min": 2603,
+      "max": 2604,
+      "savings_percent_mean": -0.463,
+      "CR_mean": 0.9954
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 2601,
+      "sd": 0.0,
+      "min": 2601,
+      "max": 2601,
+      "savings_percent_mean": -0.347,
+      "CR_mean": 0.9965
+     }
+    }
+   },
+   "priv": {
+    "standard_bytes": 4896,
+    "dict_bytes": 16384,
+    "methods": {
+     "deflate-raw-9": {
+      "mean": 4900.99,
+      "sd": 0.11,
+      "min": 4898,
+      "max": 4901,
+      "savings_percent_mean": -0.102,
+      "CR_mean": 0.999
+     },
+     "bzip2-9": {
+      "mean": 5386.72,
+      "sd": 18.69,
+      "min": 5331,
+      "max": 5443,
+      "savings_percent_mean": -10.023,
+      "CR_mean": 0.9089
+     },
+     "lzma2-raw-9e": {
+      "mean": 4900,
+      "sd": 0.0,
+      "min": 4900,
+      "max": 4900,
+      "savings_percent_mean": -0.082,
+      "CR_mean": 0.9992
+     },
+     "zstd-3": {
+      "mean": 4905,
+      "sd": 0.0,
+      "min": 4905,
+      "max": 4905,
+      "savings_percent_mean": -0.184,
+      "CR_mean": 0.9982
+     },
+     "zstd-19": {
+      "mean": 4905,
+      "sd": 0.0,
+      "min": 4905,
+      "max": 4905,
+      "savings_percent_mean": -0.184,
+      "CR_mean": 0.9982
+     },
+     "zstd-22": {
+      "mean": 4905,
+      "sd": 0.0,
+      "min": 4905,
+      "max": 4905,
+      "savings_percent_mean": -0.184,
+      "CR_mean": 0.9982
+     },
+     "brotli-11": {
+      "mean": 4867.49,
+      "sd": 12.72,
+      "min": 4830,
+      "max": 4900,
+      "savings_percent_mean": 0.582,
+      "CR_mean": 1.0059
+     },
+     "lz4hc-12": {
+      "mean": 4916.98,
+      "sd": 0.13,
+      "min": 4916,
+      "max": 4917,
+      "savings_percent_mean": -0.429,
+      "CR_mean": 0.9957
+     },
+     "zipnn-style-bytegroup-huffman": {
+      "mean": 4917,
+      "sd": 0.0,
+      "min": 4917,
+      "max": 4917,
+      "savings_percent_mean": -0.429,
+      "CR_mean": 0.9957
+     },
+     "bitshuffle-lz4": {
+      "mean": 4916.98,
+      "sd": 0.13,
+      "min": 4916,
+      "max": 4917,
+      "savings_percent_mean": -0.429,
+      "CR_mean": 0.9957
+     },
+     "zstd-19+trained-dict16K(dict not charged)": {
+      "mean": 4905,
+      "sd": 0.0,
+      "min": 4905,
+      "max": 4905,
+      "savings_percent_mean": -0.184,
+      "CR_mean": 0.9982
+     },
+     "transform+digits-per-byte+zstd-22": {
+      "mean": 1241.91,
+      "sd": 5.06,
+      "min": 1229,
+      "max": 1254,
+      "savings_percent_mean": 74.634,
+      "CR_mean": 3.9423
+     },
+     "transform+B0-packed+zstd-22": {
+      "mean": 1419.75,
+      "sd": 4.04,
+      "min": 1406,
+      "max": 1432,
+      "savings_percent_mean": 71.002,
+      "CR_mean": 3.4485
+     },
+     "transform+digits-per-byte+lzma2-raw-9e": {
+      "mean": 1540.56,
+      "sd": 6.35,
+      "min": 1519,
+      "max": 1563,
+      "savings_percent_mean": 68.534,
+      "CR_mean": 3.1781
+     },
+     "transform+B0-packed+lzma2-raw-9e": {
+      "mean": 1476.59,
+      "sd": 3.62,
+      "min": 1464,
+      "max": 1490,
+      "savings_percent_mean": 69.841,
+      "CR_mean": 3.3157
+     },
+     "transform+digits-per-byte+brotli-11": {
+      "mean": 1222.87,
+      "sd": 2.67,
+      "min": 1215,
+      "max": 1239,
+      "savings_percent_mean": 75.023,
+      "CR_mean": 4.0037
+     },
+     "transform+B0-packed+brotli-11": {
+      "mean": 1415.18,
+      "sd": 4.63,
+      "min": 1401,
+      "max": 1428,
+      "savings_percent_mean": 71.095,
+      "CR_mean": 3.4596
+     },
+     "transform+digits-per-byte+huffman-only": {
+      "mean": 1317.6,
+      "sd": 3.8,
+      "min": 1305,
+      "max": 1325,
+      "savings_percent_mean": 73.088,
+      "CR_mean": 3.7158
+     },
+     "transform+B0-packed+huffman-only": {
+      "mean": 1409.56,
+      "sd": 3.9,
+      "min": 1397,
+      "max": 1421,
+      "savings_percent_mean": 71.21,
+      "CR_mean": 3.4734
+     },
+     "RRC-B0": {
+      "mean": 1505,
+      "sd": 0.0,
+      "min": 1505,
+      "max": 1505,
+      "savings_percent_mean": 69.261,
+      "CR_mean": 3.2532
+     },
+     "RRC-B1": {
+      "mean": 1185,
+      "sd": 0.0,
+      "min": 1185,
+      "max": 1185,
+      "savings_percent_mean": 75.797,
+      "CR_mean": 4.1316
+     },
+     "RRC-B1joint": {
+      "mean": 1180,
+      "sd": 0.0,
+      "min": 1180,
+      "max": 1180,
+      "savings_percent_mean": 75.899,
+      "CR_mean": 4.1492
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "c_selftest_768": true,
+ "python_unit_768": {},
+ "c_diff_eval_exit_768": 0,
+ "c_python_diff_768": {
+  "keys_checked": 200,
+  "codecs": 11,
+  "mismatches": {},
+  "total_mismatches": 0
+ },
+ "c_selftest_1024": true,
+ "python_unit_1024": {},
+ "c_diff_eval_exit_1024": 0,
+ "c_python_diff_1024": {
+  "keys_checked": 200,
+  "codecs": 11,
+  "mismatches": {},
+  "total_mismatches": 0
+ },
+ "passed": true
+}

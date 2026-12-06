@@ -1,0 +1,24 @@
+{
+ "ctcheck_768": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-768: 39250 checks passed, 0 failed"
+ },
+ "ctcheck_1024": {
+  "exit": 0,
+  "summary": "ctcheck ML-KEM-1024: 39250 checks passed, 0 failed"
+ },
+ "fkat_640": {
+  "exit": 3,
+  "summary": "fkat FrodoKEM-640: entries 100, pk_match 100, sk_match 100, structured 100, codec_roundtrip 0"
+ },
+ "fkat_976": {
+  "exit": 3,
+  "summary": "fkat FrodoKEM-976: entries 100, pk_match 100, sk_match 100, structured 100, codec_roundtrip 0"
+ },
+ "fkat_1344": {
+  "exit": 3,
+  "summary": "fkat FrodoKEM-1344: entries 100, pk_match 100, sk_match 100, structured 100, codec_roundtrip 0"
+ },
+ "passed_C": true,
+ "passed_F": false
+}

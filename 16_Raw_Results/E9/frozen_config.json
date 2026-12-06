@@ -1,0 +1,50 @@
+{
+ "campaign": "E9",
+ "frozen_at": "2026-12-05 22:37:04",
+ "protocol_sha256": "9de5190dc0a18ecba89d81e6e87852f2b65886c66c53fb731cd9156a22568220",
+ "analysis_sha256": "65edb05a9e516b13e5eed321a903dca2f0ced361a0300a37c0543d2492fff18f",
+ "e9_exe_sha256": "20c2924edc5ce0fb958a4c3fac3bdf3f7a00ecae3c96b36344ff2250327d05be",
+ "eval_range": [
+  1000000,
+  1020000
+ ],
+ "rule": "l1 = argmin of the mean record size on the tuning corpus over [min rans_len - 1, |F_B1| - 1]; ties -> smallest",
+ "sets": {
+  "640": {
+   "l1": 4566,
+   "tuning_mean_record_bytes": 4605.3404,
+   "tuning_keys": 5000,
+   "escapes": 0,
+   "grid": [
+    4493,
+    6006
+   ],
+   "F_B1_body": 6007,
+   "header_bytes": 33
+  },
+  "976": {
+   "l1": 6414,
+   "tuning_mean_record_bytes": 6459.9082,
+   "tuning_keys": 5000,
+   "escapes": 0,
+   "grid": [
+    6313,
+    8644
+   ],
+   "F_B1_body": 8645,
+   "header_bytes": 41
+  },
+  "1344": {
+   "l1": 6946,
+   "tuning_mean_record_bytes": 6999.2224,
+   "tuning_keys": 5000,
+   "escapes": 0,
+   "grid": [
+    6821,
+    9961
+   ],
+   "F_B1_body": 9962,
+   "header_bytes": 49
+  }
+ }
+}

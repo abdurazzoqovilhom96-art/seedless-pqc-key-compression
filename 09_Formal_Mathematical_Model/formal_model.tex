@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem{obligation}{Proof obligation}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Bt}{\mathbb{B}}
+\newcommand{\NTT}{\mathrm{NTT}}
+\newcommand{\INTT}{\mathrm{NTT}^{-1}}
+\title{Preliminary Formal Model of the Residual--Radix Codec (RRC)\\\large Lossless re-encoding of seedless expanded ML-KEM and ML-DSA private keys}
+\author{PQC Hybrid Lossless Compression project --- pre-approval working document}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Scope and status.} This document defines the recommended architecture (B1 of
+\texttt{08\_Candidate\_Architectures}) for ML-KEM (FIPS~203) decapsulation keys, and its ML-DSA (FIPS~204) analogue,
+and proves Theorems~1--6 required by the research protocol. Theorems are proved relative to the FIPS~203/204
+algorithms taken as exact mathematical functions. Implementation-level properties (constant time, absence of
+undefined behaviour) are stated as \emph{proof obligations}, not theorems. Nothing here has been implemented or
+tested; this is deliberate (approval gate).
+
+\section{Setting}
+$\Bt=\{0,\dots,255\}$. Parameter set $\Pi=(k,\eta)$ with $(2,3),(3,2),(4,2)$ for ML-KEM-512/768/1024; $n=256$, $q=3329$,
+$A=2\eta+1$, $N=2nk$, $\ell_{dk}=768k+96$. $H=$ SHA3-256. $\NTT,\INTT$ are FIPS~203 Algorithms~9 and~10 (mutually
+inverse bijections between $\Z_q^{256}$ and $T_q$, applied componentwise to vectors); $\circ$ is MultiplyNTTs.
+\begin{itemize}
+\item $\mathrm{Dec}_{12}:\Bt^{384k}\to\{0,\dots,4095\}^{256k}$ reads 12-bit fields \emph{without} reduction modulo $q$;
+$\mathrm{Enc}_{12}$ is its inverse. Both are bijections. On canonical inputs ($<q$) $\mathrm{Enc}_{12}$ coincides with ByteEncode$_{12}$.
+\item $\hat{\mathbf A}(\rho)$: the $k\times k$ matrix of SampleNTT$(\rho\|j\|i)$ with the while-loop bounded at $280$
+iterations (permitted by FIPS~203 App.~B, Table~4); $\hat{\mathbf A}(\rho)=\bot$ if a bound is reached.
+\item $C_\eta=\{0,\dots,\eta\}\cup\{q-\eta,\dots,q-1\}\subset\Z_q$; $\mathrm{cen}(x)=x$ if $x\le\eta$, else $x-q$;
+$\psi:C_\eta\to\{0,\dots,2\eta\}$, $\psi(x)=\eta-\mathrm{cen}(x)$ (a bijection; the FIPS~204 BitPack convention).
+\item $\mathrm{MR}:\{0,\dots,A-1\}^N\to\{0,\dots,A^N-1\}$, $\mathrm{MR}(d)=\sum_i d_iA^i$; $L=\lceil N\log_2A\rceil$ (exact
+values: 2875, 3567, 4756 bits). The code word stores $\mathrm{MR}(d)$ as $\lceil L/8\rceil$ little-endian bytes with zero padding.
+\end{itemize}
+Parsing of $x\in\Bt^{\ell_{dk}}$: $S=\mathrm{Dec}_{12}(x[0{:}384k])$, $T=\mathrm{Dec}_{12}(x[384k{:}768k])$, $\rho=x[768k{:}768k{+}32]$,
+$h=x[768k{+}32{:}768k{+}64]$, $z=x[768k{+}64{:}768k{+}96]$ (FIPS~203 Alg.~16 layout).
+
+\begin{definition}[Structured domain]
+$\mathcal K_\Pi\subseteq\Bt^{\ell_{dk}}$ is the set of $x$ such that
+(K1) $S,T\in\{0,\dots,q-1\}^{256k}$;
+(K2) $\hat{\mathbf A}(\rho)\ne\bot$;
+(K3) $\mathbf s:=\INTT(S)\in C_\eta^{\,256k}$;
+(K4) $\mathbf e:=\INTT(T-\hat{\mathbf A}(\rho)\circ S)\in C_\eta^{\,256k}$;
+(K5) $h=H(\mathrm{Enc}_{12}(T)\|\rho)$.
+\end{definition}
+
+\begin{lemma}[Honest keys are structured]
+For all $d,z\in\Bt^{32}$, the decapsulation key output by ML-KEM.KeyGen\_internal$(d,z)$ lies in $\mathcal K_\Pi$,
+unless SampleNTT on its $\rho$ needs more than 280 iterations (probability $2^{-261}$ under the standard XOF model, FIPS~203 Table~4).
+\end{lemma}
+\begin{proof}
+Alg.~13: $\hat{\mathbf s}=\NTT(\mathbf s)$ with $\mathbf s\in C_\eta^{256k}$ (Alg.~8, line~5); ByteEncode$_{12}$ of $\Z_q$ elements gives (K1);
+$\INTT(\hat{\mathbf s})=\mathbf s$ gives (K3); $\hat{\mathbf t}-\hat{\mathbf A}\circ\hat{\mathbf s}=\hat{\mathbf e}=\NTT(\mathbf e)$ gives (K4);
+Alg.~16 line~3 gives (K5); (K2) holds by assumption.
+\end{proof}
+
+\section{The codec}
+Header bytes: $\tau_K(\Pi)$ (structured) and $\tau_X(\Pi)$ (escape), six distinct constants over the three parameter sets.
+\paragraph{Encoder $E_\Pi$.} On $x\in\Bt^{\ell_{dk}}$: if $x\in\mathcal K_\Pi$, output
+$\tau_K\,\|\,\rho\,\|\,z\,\|\,\mathrm{bytes}_{\lceil L/8\rceil}\bigl(\mathrm{MR}(\psi(\mathbf s)\|\psi(\mathbf e))\bigr)$; otherwise output $\tau_X\|x$.
+\paragraph{Decoder $D_\Pi$.} On $c\in\Bt^*$:
+\begin{enumerate}
+\item If $c_0=\tau_K$ and $|c|=65+\lceil L/8\rceil$: read $\rho,z$ and the integer $V$; reject ($\bot$) if $V\ge A^N$ or a padding
+bit is non-zero; recover $d=\mathrm{MR}^{-1}(V)$, $\mathbf s=\psi^{-1}(d_{<N/2})$, $\mathbf e=\psi^{-1}(d_{\ge N/2})$; reject if
+$\hat{\mathbf A}(\rho)=\bot$; set $S'=\NTT(\mathbf s)$, $T'=\hat{\mathbf A}(\rho)\circ S'+\NTT(\mathbf e)$, $ek'=\mathrm{Enc}_{12}(T')\|\rho$;
+output $\mathrm{Enc}_{12}(S')\,\|\,ek'\,\|\,H(ek')\,\|\,z$.
+\item If $c_0=\tau_X$ and $|c|=1+\ell_{dk}$: let $x=c_{1:}$; in \emph{strict mode} reject if $x\in\mathcal K_\Pi$; output $x$.
+\item Otherwise output $\bot$.
+\end{enumerate}
+
+\section{Theorems}
+\begin{theorem}[Exact reconstruction]
+For every $x\in\Bt^{\ell_{dk}}$, $D_\Pi(E_\Pi(x))=x$ (in strict and non-strict mode).
+\end{theorem}
+\begin{proof}
+Escape branch: $x\notin\mathcal K_\Pi$, so the strict check passes and $x$ is returned. Structured branch: by
+Lemma~\ref{lem:mr} (below) the decoder recovers the same digit vector, hence the same $\mathbf s,\mathbf e$ as the encoder
+($\psi$ bijective). Then $S'=\NTT(\INTT(S))=S$ as elements of $\Z_q^{256k}$, and because $S$ is canonical (K1),
+$\mathrm{Enc}_{12}(S')=x[0{:}384k]$. Next $T'=\hat{\mathbf A}\circ S+\NTT(\INTT(T-\hat{\mathbf A}\circ S))=T$ in $\Z_q^{256k}$, canonical by (K1),
+so $ek'=x[384k{:}768k{+}32]$. By (K5), $H(ek')=h$. Finally $z$ is copied.
+\end{proof}
+\begin{lemma}[Radix layer]\label{lem:mr}
+$\mathrm{MR}$ is a bijection onto $\{0,\dots,A^N-1\}$ and $A^N-1<2^L$; therefore storing $V$ in $\lceil L/8\rceil$ bytes with zero padding
+is injective, and the decoder's checks accept exactly the images. (Proof: uniqueness of base-$A$ expansion; definition of $L$.)
+\end{lemma}
+
+\begin{theorem}[Injectivity and canonicity]
+$E_\Pi$ is injective. In strict mode, $D_\Pi(c)\ne\bot$ implies $E_\Pi(D_\Pi(c))=c$; hence $D_\Pi$ is a bijection from its
+acceptance set onto $\Bt^{\ell_{dk}}$, and every accepted code word is the unique encoding of its output.
+\end{theorem}
+\begin{proof}
+Injectivity follows from Theorem~1. Let $c$ be accepted in the structured branch and $x'=D_\Pi(c)$. Digits are $<A$
+because $V<A^N$, so $\mathbf s,\mathbf e\in C_\eta^{256k}$. Then (K1) holds ($\NTT$ and $\circ$ output canonical residues), (K2) was checked,
+(K3) $\INTT(S')=\mathbf s$, (K4) $\INTT(T'-\hat{\mathbf A}\circ S')=\mathbf e$, (K5) by construction; so $x'\in\mathcal K_\Pi$ and $E_\Pi(x')$ re-emits
+$\tau_K,\rho,z$ and $\mathrm{MR}(\psi(\mathbf s)\|\psi(\mathbf e))=V$ with zero padding, i.e.\ $c$. In the escape branch, acceptance implies
+$x\notin\mathcal K_\Pi$, so $E_\Pi(x)=\tau_X\|x=c$.
+\end{proof}
+
+\begin{theorem}[Exact size]
+$|E_\Pi(x)|=65+\lceil L/8\rceil$ bytes if $x\in\mathcal K_\Pi$ and $1+\ell_{dk}$ bytes otherwise; i.e.\ 425, 511, 660 bytes
+(structured) and 1633, 2401, 3169 bytes (escape) for ML-KEM-512/768/1024. All headers, seeds and padding are included.
+In the 64-bit blocked variant (blocks of $b=21$ digits for $A=7$, $b=3$ for $A=5$; Lemma on block rounding) the structured
+sizes are 425, 513, 663 bytes.
+\end{theorem}
+\begin{proof}
+Direct from the definitions; $L$ evaluated exactly as $\mathrm{bitlen}(A^N-1)$.
+\end{proof}
+
+\begin{theorem}[Termination]
+$E_\Pi$ and $D_\Pi$ halt on every input after a number of elementary steps bounded by a constant depending only on $\Pi$.
+\end{theorem}
+\begin{proof}
+All loops have fixed bounds: NTT/$\INTT$ (7 layers), MultiplyNTTs (128 base products), bounded SampleNTT (280 iterations),
+SHA3-256 on a fixed-length input, membership test (fixed number of comparisons), radix conversion ($N$ steps), length checks.
+Inputs of unexpected length are rejected after reading the header and length.
+\end{proof}
+\begin{remark}
+Bounding SampleNTT is what turns termination into a theorem; an unbounded loop terminates only with probability 1 under the
+XOF model. If a key was generated with an unbounded loop that needed more than 280 iterations, (K2) fails and the key is
+escaped: losslessness is unaffected.
+\end{remark}
+
+\begin{theorem}[Complexity, word-RAM with $w$-bit words]
+Let $C_K$ be the cost of one Keccak-f permutation. Encoding costs $2k$ $\INTT$, $k^2$ SampleNTT, $k^2$ MultiplyNTTs, one
+SHA3-256 over $384k+32$ bytes and one radix conversion; decoding costs $2k$ $\NTT$ and the same remaining terms.
+NTT-type work is $\Theta(k^2n+kn\log n)$ operations on $\Z_q$; Keccak work is $\Theta(k^2+k)\cdot C_K$ in expectation
+(SampleNTT consumes a random number of 168-byte SHAKE128 blocks, at most a bounded number). Radix conversion costs
+$\Theta(N\lceil L/w\rceil)$ word operations jointly (Horner multiplication by $A$ and division by $A$ on an $\lceil L/w\rceil$-word integer)
+or $\Theta(N)$ word operations in the blocked variant (no arbitrary-precision arithmetic). Working memory is
+$O(kn)$ coefficients if $\hat{\mathbf A}$ is generated row by row, plus $O(\lceil L/w\rceil)$ words.
+\end{theorem}
+\begin{proof}
+Count operations of each listed sub-algorithm; FIPS~203 fixes their sizes. The radix bounds follow from schoolbook
+multiplication/division of an $m$-word integer by a one-word constant in $O(m)$.
+\end{proof}
+
+\begin{theorem}[Boundary and error handling]
+$D_\Pi$ returns $\bot$ exactly when: the header is unknown; the length differs from the one implied by the header (this covers
+truncation and extension); $V\ge A^N$; a padding bit is non-zero; $\hat{\mathbf A}(\rho)=\bot$; or (strict mode) an escaped payload lies in
+$\mathcal K_\Pi$. Every non-$\bot$ output has exactly $\ell_{dk}$ bytes. Keys with non-canonical 12-bit fields ($\ge q$), keys failing the
+FIPS~203 hash check, keys whose secrets are not small, and all other byte strings of length $\ell_{dk}$ are reproduced byte-exactly
+through the escape branch. Resource use is bounded independently of the input (no input-controlled length fields).
+\end{theorem}
+\begin{proof}
+Enumerate the branches of $D_\Pi$; the remaining claims follow from Theorems~1, 3 and~4.
+\end{proof}
+
+\section{ML-DSA analogue (RRC-DSA)}
+For $(k,\ell,\eta)$ of FIPS~204 Table~1, the structured domain requires: (D1) the BitPack fields of $\mathbf s_1,\mathbf s_2$ hold values in
+$[0,2\eta]$; (D2) ExpandA$(\rho)$ succeeds within the permitted loop bounds; (D3) the stored $\mathbf t_0$ field equals
+BitPack$(\mathbf t_0)$ for $(\mathbf t_1,\mathbf t_0)=\mathrm{Power2Round}(\INTT(\hat{\mathbf A}\circ\NTT(\mathbf s_1))+\mathbf s_2)$; (D4) $tr=H(\mathrm{pkEncode}(\rho,\mathbf t_1),64)$.
+The structured code word is $\tau\|\rho\|K\|\mathrm{MR}(\text{BitPack values of }\mathbf s_1\|\mathbf s_2)$, of 660, 1181, 1180 bytes (joint) for
+ML-DSA-44/65/87. Theorems~1--6 carry over verbatim (skEncode is deterministic; BitUnpack/BitPack are mutually inverse on
+in-range fields). Under the ideal-XOF model this code is optimal for the stored information (Proposition on uniform alphabets).
+
+\section{Proof obligations not discharged by the theorems}
+\begin{obligation}[Constant time] The membership test, $\INTT$/$\NTT$, residual computation and radix conversion must run without
+secret-dependent branches or memory indices. The only permitted secret-dependent branch is the final structured/escape decision,
+whose outcome is published by the header anyway.\end{obligation}
+\begin{obligation}[Implementation conformance] Optimised code must equal the reference on all inputs: to be established by
+property-based tests, known-answer tests, differential testing against an independently written oracle and exhaustive testing of the
+radix layer on reduced $(A,N)$.\end{obligation}
+\begin{obligation}[Side channels of decompression] Decompression processes $\mathbf e$, which ML-KEM.Decaps never touches; leakage of
+$\mathbf e$ reveals $\mathbf s$ given $\hat{\mathbf t}$. Its side-channel resistance must be analysed separately.\end{obligation}
+\begin{obligation}[Termination of ExpandA in FIPS~204] The exact permitted loop bounds for RejNTTPoly/RejBoundedPoly must be quoted
+from FIPS~204 before Theorem~4 is claimed for RRC-DSA.\end{obligation}
+\end{document}

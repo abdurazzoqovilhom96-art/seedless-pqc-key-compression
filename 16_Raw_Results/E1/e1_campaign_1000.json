@@ -1,0 +1,93 @@
+{
+ "master_seed_sha256": "73b9939351eb4b6503ea92d1f584daa362ec8604c77ed9e5bf51512c34d97e24",
+ "keys_per_set": 1000,
+ "seconds": 31.8,
+ "per_set": {
+  "ML-KEM-512": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  },
+  "ML-KEM-768": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  },
+  "ML-KEM-1024": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  },
+  "ML-DSA-44": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  },
+  "ML-DSA-65": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  },
+  "ML-DSA-87": {
+   "keys": 1000,
+   "structured": 1000,
+   "roundtrip_B1_ok": 1000,
+   "size_ok": 1000,
+   "extra_checked": 100,
+   "extra_ok": 100,
+   "oracle_checked": 100,
+   "oracle_ok": 100,
+   "failures": []
+  }
+ },
+ "chunk_digests_sorted": {
+  "ML-KEM-512": [
+   "ed00024f1e685885ec8caf7d1e19306b7cde5e08ef8a94923554f87efba04b5b"
+  ],
+  "ML-KEM-768": [
+   "457477ce725a43878f21efe4880a02061e589b58f4fec80545f07882698d327c"
+  ],
+  "ML-KEM-1024": [
+   "189eacf7e796a20ad6c1175d23e2bf48c4314c81b73908d3a20008fd9e058259"
+  ],
+  "ML-DSA-44": [
+   "bae8f38db8387c5cc97a4a8b1d52e9ec59b144dcf3109c118b8750b840d9d2e3"
+  ],
+  "ML-DSA-65": [
+   "e6cd035d542ba4c4d596c6bb7e101543d389b75494cd4dec72771b5f9ac275e0"
+  ],
+  "ML-DSA-87": [
+   "cd5816077d3da00ea0f100c942eda93706b5dc09c9064f62996eeb7ec4e1a2b4"
+  ]
+ }
+}

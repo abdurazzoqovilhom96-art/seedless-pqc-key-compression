@@ -1,0 +1,9 @@
+fselftest: 3712 checks passed, 0 failed
+
+--- stderr ---
+  FrodoKEM-640: mean rANS stream on chi vectors 4534.9 B, entropy 4531.2 B, FB0 6400, FB1 6007
+  FrodoKEM-640: 0 of 200 random FB1 bodies valid
+  FrodoKEM-976: mean rANS stream on chi vectors 6367.3 B, entropy 6363.2 B, FB0 9760, FB1 8645
+  FrodoKEM-976: 0 of 200 random FB1 bodies valid
+  FrodoKEM-1344: mean rANS stream on chi vectors 6893.0 B, entropy 6887.3 B, FB0 10752, FB1 9962
+  FrodoKEM-1344: 0 of 200 random FB1 bodies valid

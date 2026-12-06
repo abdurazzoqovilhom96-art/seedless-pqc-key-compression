@@ -1,0 +1,76 @@
+(a) Gaussian ceiling quantiser: lower bound 1.5203*2^-H, uniform 2.0664*2^-H (as delta -> 0)
+  uniform delta= 4.0000: H =  0.4077 bits, D = 1.742390, D*2^H = 2.3114 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 2.0000: H =  1.2422 bits, D = 0.998248, D*2^H = 2.3614 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 1.0000: H =  2.1048 bits, D = 0.500000, D*2^H = 2.1507 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 0.5000: H =  3.0620 bits, D = 0.250000, D*2^H = 2.0878 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 0.2500: H =  4.0508 bits, D = 0.125000, D*2^H = 2.0717 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 0.1250: H =  5.0480 bits, D = 0.062500, D*2^H = 2.0677 (LB const 1.5203, high-res const 2.0664)
+  uniform delta= 0.0625: H =  6.0473 bits, D = 0.031250, D*2^H = 2.0667 (LB const 1.5203, high-res const 2.0664)
+  DP-optimal beta= 0.05: H =  4.8426 bits, D = 0.072049, D*2^H = 2.0672, D / LB = 1.3597, cells = 84
+  DP-optimal beta= 0.10: H =  3.8361 bits, D = 0.144538, D*2^H = 2.0643, D / LB = 1.3578, cells = 41
+  DP-optimal beta= 0.20: H =  2.8167 bits, D = 0.291787, D*2^H = 2.0558, D / LB = 1.3522, cells = 19
+  DP-optimal beta= 0.30: H =  2.1759 bits, D = 0.450101, D*2^H = 2.0339, D / LB = 1.3378, cells = 14
+  DP-optimal beta= 0.50: H =  1.3685 bits, D = 0.763939, D*2^H = 1.9726, D / LB = 1.2974, cells = 10
+  DP-optimal beta= 0.75: H =  0.8672 bits, D = 1.070000, D*2^H = 1.9518, D / LB = 1.2838, cells = 8
+  DP-optimal beta= 1.00: H =  0.6139 bits, D = 1.289751, D*2^H = 1.9739, D / LB = 1.2983, cells = 7
+  DP-optimal beta= 1.50: H =  0.3809 bits, D = 1.573054, D*2^H = 2.0483, D / LB = 1.3473, cells = 6
+  DP-optimal beta= 2.00: H =  0.2705 bits, D = 1.761778, D*2^H = 2.1251, D / LB = 1.3977, cells = 6
+  DP-optimal beta= 3.00: H =  0.1651 bits, D = 2.014243, D*2^H = 2.2585, D / LB = 1.4855, cells = 5
+(b) uncertainty product (E L - nH) * 2^H(L) / sqrt(nV) (asymptotic lower bound 1.5203; finite-n slack O(n^1/4))
+  T1 optimum Bernoulli(0.11)  n=   256 m=2: red =   24.333 bits, H(L) = 0.3814, product = 2.0991, with +0.5 log2 n: 2.4442
+  T1 optimum Bernoulli(0.11)  n=   256 m=3: red =   10.989 bits, H(L) = 1.0543, product = 1.5112, with +0.5 log2 n: 2.0613
+  T1 optimum Bernoulli(0.11)  n=   256 m=4: red =    6.041 bits, H(L) = 1.6411, product = 1.2477, with +0.5 log2 n: 2.0739
+  T1 optimum Bernoulli(0.11)  n=   256 m=5: red =    3.259 bits, H(L) = 1.9395, product = 0.8280, with +0.5 log2 n: 1.8440
+  T1 optimum Bernoulli(0.11)  n=  1024 m=2: red =   63.397 bits, H(L) = 0.1776, product = 2.3742, with +0.5 log2 n: 2.5614
+  T1 optimum Bernoulli(0.11)  n=  1024 m=3: red =   29.758 bits, H(L) = 0.9425, product = 1.8937, with +0.5 log2 n: 2.2119
+  T1 optimum Bernoulli(0.11)  n=  1024 m=4: red =   17.935 bits, H(L) = 1.5023, product = 1.6824, with +0.5 log2 n: 2.1514
+  T1 optimum Bernoulli(0.11)  n=  1024 m=5: red =   12.059 bits, H(L) = 1.9009, product = 1.4911, with +0.5 log2 n: 2.1094
+  T1 optimum Bernoulli(0.11)  n=  4096 m=2: red =  150.620 bits, H(L) = 0.0912, product = 2.6565, with +0.5 log2 n: 2.7623
+  T1 optimum Bernoulli(0.11)  n=  4096 m=3: red =   69.651 bits, H(L) = 0.8695, product = 2.1068, with +0.5 log2 n: 2.2882
+  T1 optimum Bernoulli(0.11)  n=  4096 m=4: red =   43.436 bits, H(L) = 1.4237, product = 1.9292, with +0.5 log2 n: 2.1957
+  T1 optimum Bernoulli(0.11)  n=  4096 m=5: red =   30.774 bits, H(L) = 1.8779, product = 1.8726, with +0.5 log2 n: 2.2377
+  T1 optimum Bernoulli(0.11)  n= 16384 m=2: red =  340.430 bits, H(L) = 0.0469, product = 2.9113, with +0.5 log2 n: 2.9711
+  T1 optimum Bernoulli(0.11)  n= 16384 m=3: red =  153.221 bits, H(L) = 0.8171, product = 2.2347, with +0.5 log2 n: 2.3368
+  T1 optimum Bernoulli(0.11)  n= 16384 m=4: red =   96.755 bits, H(L) = 1.3987, product = 2.1118, with +0.5 log2 n: 2.2646
+  T1 optimum Bernoulli(0.11)  n= 16384 m=5: red =   69.407 bits, H(L) = 1.8197, product = 2.0282, with +0.5 log2 n: 2.2328
+  T1 optimum CBD2             n=    64 m=2: red =    4.965 bits, H(L) = 0.6625, product = 1.2402, with +0.5 log2 n: 1.9896
+  T1 optimum CBD2             n=    64 m=3: red =    1.564 bits, H(L) = 1.3534, product = 0.6306, with +0.5 log2 n: 1.8403
+  T1 optimum CBD2             n=    64 m=4: red =    0.015 bits, H(L) = 1.7705, product = 0.0079, with +0.5 log2 n: 1.6232
+  T1 optimum CBD2             n=    64 m=5: red =   -0.896 bits, H(L) = 2.1089, product = -0.6102, with +0.5 log2 n: 1.4321
+  T1 optimum CBD2             n=   128 m=2: red =    9.696 bits, H(L) = 0.5841, product = 1.6220, with +0.5 log2 n: 2.2075
+  T1 optimum CBD2             n=   128 m=3: red =    4.008 bits, H(L) = 1.2321, product = 1.0507, with +0.5 log2 n: 1.9682
+  T1 optimum CBD2             n=   128 m=4: red =    1.558 bits, H(L) = 1.7126, product = 0.5699, with +0.5 log2 n: 1.8500
+  T1 optimum CBD2             n=   128 m=5: red =    0.208 bits, H(L) = 2.0894, product = 0.0986, with +0.5 log2 n: 1.7607
+  T1 optimum CBD2             n=   256 m=2: red =   17.295 bits, H(L) = 0.4559, product = 1.8718, with +0.5 log2 n: 2.3047
+  T1 optimum CBD2             n=   256 m=3: red =    7.871 bits, H(L) = 1.1424, product = 1.3711, with +0.5 log2 n: 2.0678
+  T1 optimum CBD2             n=   256 m=4: red =    4.042 bits, H(L) = 1.6427, product = 0.9959, with +0.5 log2 n: 1.9814
+  T1 optimum CBD2             n=   256 m=5: red =    1.967 bits, H(L) = 2.0025, product = 0.6218, with +0.5 log2 n: 1.8865
+  T1 optimum CBD2             n=   512 m=2: red =   29.271 bits, H(L) = 0.3360, product = 2.0615, with +0.5 log2 n: 2.3784
+  T1 optimum CBD2             n=   512 m=3: red =   13.843 bits, H(L) = 1.0751, product = 1.6272, with +0.5 log2 n: 2.1562
+  T1 optimum CBD2             n=   512 m=4: red =    7.886 bits, H(L) = 1.5821, product = 1.3174, with +0.5 log2 n: 2.0691
+  T1 optimum CBD2             n=   512 m=5: red =    4.730 bits, H(L) = 1.9737, product = 1.0366, with +0.5 log2 n: 2.0227
+  B4 m=2 N=1536: excess = 62.72 bits, H(J) = 0.2163 bit, sqrt(nV) = 31.04, product = 2.3474, T6.1 leading term = 40.62 bits
+  B4 m=2 N=2048: excess = 76.11 bits, H(J) = 0.1429 bit, sqrt(nV) = 35.85, product = 2.3444, T6.1 leading term = 49.36 bits
+(c) exact finite-n threshold codes (Prop. T6.4); product compares with 1.5203 (converse) and 2.0664 (uniform, high res.)
+  CBD2             n=  1536 delta= 2.000: red =    31.322 bits, H(L) =  1.249, product = 2.3976, mass = 0.999999999999
+  CBD2             n=  1536 delta= 1.000: red =    15.731 bits, H(L) =  2.106, product = 2.1821, mass = 0.999999999999
+  CBD2             n=  1536 delta= 0.500: red =     7.998 bits, H(L) =  3.062, product = 2.1525, mass = 0.999999999999
+  CBD2             n=  1536 delta= 0.250: red =     4.116 bits, H(L) =  4.045, product = 2.1889, mass = 0.999999999999
+  CBD2             n=  1536 delta= 0.125: red =     2.153 bits, H(L) =  5.040, product = 2.2821, mass = 0.999999999999
+  Bernoulli(0.11)  n= 16384 delta= 2.000: red =   121.912 bits, H(L) =  1.266, product = 2.4269, mass = 1.000000000002
+  Bernoulli(0.11)  n= 16384 delta= 1.000: red =    60.667 bits, H(L) =  2.106, product = 2.1626, mass = 1.000000000002
+  Bernoulli(0.11)  n= 16384 delta= 0.500: red =    30.370 bits, H(L) =  3.064, product = 2.1019, mass = 1.000000000002
+  Bernoulli(0.11)  n= 16384 delta= 0.250: red =    14.739 bits, H(L) =  4.049, product = 2.0190, mass = 1.000000000002
+  Bernoulli(0.11)  n= 16384 delta= 0.125: red =     7.223 bits, H(L) =  5.045, product = 1.9742, mass = 1.000000000002
+(d) class leakage H(J)
+  B4 m=2 N=1536: P = [0.965537, 0.034463], H(J) = 0.2163 bit
+  B4 m=2 N=2048: P = [0.979741, 0.020259], H(J) = 0.1429 bit
+  F_RPAD_m2 FrodoKEM-640: P(long) = 0.00785, H(J) ~ 0.0662 bit (plug-in)
+  F_RPAD_m2 FrodoKEM-976: P(long) = 0.00170, H(J) ~ 0.0181 bit (plug-in)
+  F_RPAD_m2 FrodoKEM-1344: P(long) = 0.00105, H(J) ~ 0.0119 bit (plug-in)
+(e) batching k ML-KEM-768 keys (n = 1536 CBD2 digits each), m = 2 for the whole batch, Gaussian second-order term
+  k =     1: K =      14.4, psi2 = 2.2529, per-key excess =   69.94 bits (8.74 B); batch leaks <= 1 bit
+  k =     2: K =      20.4, psi2 = 2.4182, per-key excess =   53.08 bits (6.64 B); batch leaks <= 1 bit
+  k =    10: K =      45.6, psi2 = 2.7538, per-key excess =   27.03 bits (3.38 B); batch leaks <= 1 bit
+  k =   100: K =     144.1, psi2 = 3.1587, per-key excess =    9.81 bits (1.23 B); batch leaks <= 1 bit
+  k =  1000: K =     455.8, psi2 = 3.5100, per-key excess =    3.45 bits (0.43 B); batch leaks <= 1 bit

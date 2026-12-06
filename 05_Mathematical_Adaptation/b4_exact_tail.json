@@ -1,0 +1,180 @@
+{
+ "1536": {
+  "429": {
+   "compact_body_lengths": [
+    429
+   ],
+   "radix_body_bytes": 446,
+   "compact_class_probabilities": [
+    1.0
+   ],
+   "radix_class_probability_log2": -128.3266,
+   "radix_class_probability": "2.343369e-39",
+   "expected_record_bytes_exact": 494.0,
+   "compact_class_sizes_log2": [
+    3431.9982
+   ]
+  },
+  "396": {
+   "compact_body_lengths": [
+    396
+   ],
+   "radix_body_bytes": 446,
+   "compact_class_probabilities": [
+    0.965537033
+   ],
+   "radix_class_probability_log2": -4.8588,
+   "radix_class_probability": "3.446297e-02",
+   "expected_record_bytes_exact": 462.723148,
+   "compact_class_sizes_log2": [
+    3167.9973
+   ]
+  },
+  "389_393_399": {
+   "compact_body_lengths": [
+    389,
+    393,
+    399
+   ],
+   "radix_body_bytes": 446,
+   "compact_class_probabilities": [
+    0.485704634,
+    0.357854012,
+    0.152413999
+   ],
+   "radix_class_probability_log2": -7.956,
+   "radix_class_probability": "4.027355e-03",
+   "expected_record_bytes_exact": 457.185115,
+   "compact_class_sizes_log2": [
+    3111.9607,
+    3143.9526,
+    3191.9892
+   ]
+  },
+  "400": {
+   "compact_body_lengths": [
+    400
+   ],
+   "radix_body_bytes": 446,
+   "compact_class_probabilities": [
+    0.998318184
+   ],
+   "radix_class_probability_log2": -9.2158,
+   "radix_class_probability": "1.681816e-03",
+   "expected_record_bytes_exact": 465.077364,
+   "compact_class_sizes_log2": [
+    3199.9919
+   ]
+  },
+  "392_397_403": {
+   "compact_body_lengths": [
+    392,
+    397,
+    403
+   ],
+   "radix_body_bytes": 446,
+   "compact_class_probabilities": [
+    0.772168284,
+    0.209662552,
+    0.018095982
+   ],
+   "radix_class_probability_log2": -13.7381,
+   "radix_class_probability": "7.318229e-05",
+   "expected_record_bytes_exact": 458.25132,
+   "compact_class_sizes_log2": [
+    3135.9971,
+    3175.9922,
+    3223.976
+   ]
+  }
+ },
+ "2048": {
+  "567": {
+   "compact_body_lengths": [
+    567
+   ],
+   "radix_body_bytes": 595,
+   "compact_class_probabilities": [
+    1.0
+   ],
+   "radix_class_probability_log2": -129.5137,
+   "radix_class_probability": "1.029171e-39",
+   "expected_record_bytes_exact": 632.0,
+   "compact_class_sizes_log2": [
+    4535.9974
+   ]
+  },
+  "528": {
+   "compact_body_lengths": [
+    528
+   ],
+   "radix_body_bytes": 595,
+   "compact_class_probabilities": [
+    0.979740974
+   ],
+   "radix_class_probability_log2": -5.6253,
+   "radix_class_probability": "2.025903e-02",
+   "expected_record_bytes_exact": 594.357355,
+   "compact_class_sizes_log2": [
+    4223.9993
+   ]
+  },
+  "519_524_531": {
+   "compact_body_lengths": [
+    519,
+    524,
+    531
+   ],
+   "radix_body_bytes": 595,
+   "compact_class_probabilities": [
+    0.493787305,
+    0.374036697,
+    0.129326813
+   ],
+   "radix_class_probability_log2": -8.4552,
+   "radix_class_probability": "2.849185e-03",
+   "expected_record_bytes_exact": 587.638643,
+   "compact_class_sizes_log2": [
+    4151.9969,
+    4191.9997,
+    4247.9938
+   ]
+  },
+  "531": {
+   "compact_body_lengths": [
+    531
+   ],
+   "radix_body_bytes": 595,
+   "compact_class_probabilities": [
+    0.997150815
+   ],
+   "radix_class_probability_log2": -8.4552,
+   "radix_class_probability": "2.849185e-03",
+   "expected_record_bytes_exact": 596.182348,
+   "compact_class_sizes_log2": [
+    4247.9938
+   ]
+  },
+  "522_527_535": {
+   "compact_body_lengths": [
+    522,
+    527,
+    535
+   ],
+   "radix_body_bytes": 595,
+   "compact_class_probabilities": [
+    0.745000024,
+    0.220058245,
+    0.034851148
+   ],
+   "radix_class_probability_log2": -13.4304,
+   "radix_class_probability": "9.058205e-05",
+   "expected_record_bytes_exact": 588.559969,
+   "compact_class_sizes_log2": [
+    4175.9869,
+    4215.9886,
+    4279.9655
+   ]
+  }
+ }
+}

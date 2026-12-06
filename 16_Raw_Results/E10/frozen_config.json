@@ -1,0 +1,34 @@
+{
+ "campaign": "E10",
+ "frozen_at": "2026-12-06 09:21:54",
+ "protocol_sha256": "18740af1a98fe95afd0f5ca128fa9aab46d8a3b0e7b28124f316b198cf9e9984",
+ "analysis_sha256": "7244659347a5f50a52e89a194b8a45a1434b0ffd4e8b3d84773364dd6decbbb3",
+ "cpus": {
+  "P": 2,
+  "E": 12
+ },
+ "core_kinds": {
+  "0": "P",
+  "1": "P",
+  "2": "P",
+  "3": "P",
+  "4": "P",
+  "5": "P",
+  "6": "P",
+  "7": "P",
+  "8": "P",
+  "9": "P",
+  "10": "P",
+  "11": "P",
+  "12": "E",
+  "13": "E",
+  "14": "E",
+  "15": "E"
+ },
+ "binaries": {
+  "coreprobe.exe": "0a09e9e36df6646f0941488531bb9ee9dee87eb51ef6bd611499afe67e26af84",
+  "e9_O2.exe": "426f5eda5434be1cabcd6011b1c3db58224d49fb3a55dd97429aa11762092200",
+  "e9_O3.exe": "be9114a0f7f9f48e704827e4569e54e994dfdcdaf1c35fe1df8da5611282e19d",
+  "e9_Os.exe": "e0ff8e1052ba7ac8546682107153aaf5147276d8415748e234ff04ac368b9c0b"
+ }
+}

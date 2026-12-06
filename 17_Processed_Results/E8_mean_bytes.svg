@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" font-family="sans-serif" font-size="11">
+<text x="190" y="14">Mean record size (bytes), E8 evaluation corpus, 95% CI</text>
+<text x="184" y="36" text-anchor="end">768 B4_m2</text>
+<rect x="190" y="27" width="24.9" height="12" fill="#2b6cb0"/>
+<text x="218.9" y="36">462.70</text>
+<text x="184" y="54" text-anchor="end">768 RPAD_m2</text>
+<rect x="190" y="45" width="34.0" height="12" fill="#c05621"/>
+<text x="228.0" y="54">466.57</text>
+<text x="184" y="72" text-anchor="end">768 RPADonB4_m2</text>
+<rect x="190" y="63" width="45.6" height="12" fill="#c05621"/>
+<text x="239.6" y="72">471.48</text>
+<text x="184" y="90" text-anchor="end">768 B4onRPAD_m2</text>
+<rect x="190" y="81" width="30.5" height="12" fill="#2b6cb0"/>
+<text x="224.5" y="90">465.07</text>
+<text x="184" y="108" text-anchor="end">768 B4_m4</text>
+<rect x="190" y="99" width="11.8" height="12" fill="#2b6cb0"/>
+<text x="205.8" y="108">457.18</text>
+<text x="184" y="126" text-anchor="end">768 RPAD_m4</text>
+<rect x="190" y="117" width="20.9" height="12" fill="#c05621"/>
+<text x="214.9" y="126">461.01</text>
+<text x="184" y="144" text-anchor="end">768 RPADonB4_m4</text>
+<rect x="190" y="135" width="25.6" height="12" fill="#c05621"/>
+<text x="219.6" y="144">463.02</text>
+<text x="184" y="162" text-anchor="end">768 B4onRPAD_m4</text>
+<rect x="190" y="153" width="14.3" height="12" fill="#2b6cb0"/>
+<text x="208.3" y="162">458.25</text>
+<text x="184" y="180" text-anchor="end">768 RPAD_m3</text>
+<rect x="190" y="171" width="24.3" height="12" fill="#c05621"/>
+<text x="218.3" y="180">462.46</text>
+<text x="184" y="198" text-anchor="end">768 B3R</text>
+<rect x="190" y="189" width="98.8" height="12" fill="#999"/>
+<text x="292.8" y="198">494.00</text>
+<text x="184" y="216" text-anchor="end">768 B1</text>
+<rect x="190" y="207" width="143.7" height="12" fill="#999"/>
+<text x="337.7" y="216">513.00</text>
+<text x="184" y="234" text-anchor="end">1024 B4_m2</text>
+<rect x="190" y="225" width="336.0" height="12" fill="#2b6cb0"/>
+<text x="530.0" y="234">594.38</text>
+<text x="184" y="252" text-anchor="end">1024 RPAD_m2</text>
+<rect x="190" y="243" width="345.2" height="12" fill="#c05621"/>
+<text x="539.2" y="252">598.27</text>
+<text x="184" y="270" text-anchor="end">1024 RPADonB4_m2</text>
+<rect x="190" y="261" width="359.0" height="12" fill="#c05621"/>
+<text x="553.0" y="270">604.11</text>
+<text x="184" y="288" text-anchor="end">1024 B4onRPAD_m2</text>
+<rect x="190" y="279" width="340.3" height="12" fill="#2b6cb0"/>
+<text x="534.3" y="288">596.19</text>
+<text x="184" y="306" text-anchor="end">1024 B4_m4</text>
+<rect x="190" y="297" width="320.2" height="12" fill="#2b6cb0"/>
+<text x="514.2" y="306">587.69</text>
+<text x="184" y="324" text-anchor="end">1024 RPAD_m4</text>
+<rect x="190" y="315" width="329.3" height="12" fill="#c05621"/>
+<text x="523.3" y="324">591.55</text>
+<text x="184" y="342" text-anchor="end">1024 RPADonB4_m4</text>
+<rect x="190" y="333" width="336.1" height="12" fill="#c05621"/>
+<text x="530.1" y="342">594.42</text>
+<text x="184" y="360" text-anchor="end">1024 B4onRPAD_m4</text>
+<rect x="190" y="351" width="322.2" height="12" fill="#2b6cb0"/>
+<text x="516.2" y="360">588.54</text>
+<text x="184" y="378" text-anchor="end">1024 RPAD_m3</text>
+<rect x="190" y="369" width="333.4" height="12" fill="#c05621"/>
+<text x="527.4" y="378">593.27</text>
+<text x="184" y="396" text-anchor="end">1024 B3R</text>
+<rect x="190" y="387" width="424.9" height="12" fill="#999"/>
+<text x="618.9" y="396">632.00</text>
+<text x="184" y="414" text-anchor="end">1024 B1</text>
+<rect x="190" y="405" width="498.2" height="12" fill="#999"/>
+<text x="692.2" y="414">663.00</text>
+<text x="190" y="432">axis from 452 B</text></svg>

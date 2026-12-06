@@ -1,0 +1,152 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\B}{\{0,1\}}
+\title{Stage 3 --- Mathematical Derivations\\\large Bounds for lossless compression of post-quantum key representations}
+\author{PQC Hybrid Lossless Compression project (working document)}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status.} Propositions~1--5 and Lemmas~1--3 are proved below. Statements that depend on
+cryptographic assumptions are labelled as such. Numerical instances are computed exactly by
+\texttt{exact\_bounds.py}; no numerical value in this document is a measurement.
+
+\section{Notation}
+$|x|$ is the bit length of a binary string $x$. For a finite set $S$, $U_S$ is the uniform distribution on $S$.
+For an integer $A\ge 2$ and $N\ge 1$, $L_A(N)=\lceil N\log_2 A\rceil$; when $A$ is not a power of two,
+$L_A(N) = \mathrm{bitlen}(A^N-1)$ (exact integer identity: $2^{L-1}\le A^N-1<2^{L}$ iff $L=\lceil\log_2 A^N\rceil$ for $A^N$ not a power of two).
+
+\section{Counting limits}
+\begin{proposition}[Counting]\label{prop:count}
+There is no injective map $E:\B^m\to\bigcup_{j<m}\B^j$.
+\end{proposition}
+\begin{proof}
+$|\bigcup_{j<m}\B^j| = 2^m-1 < 2^m$; apply the pigeonhole principle.
+\end{proof}
+
+\begin{proposition}[Fixed-length lower bound]\label{prop:fixed}
+If $E:S\to\B^L$ is injective then $L\ge\lceil\log_2|S|\rceil$.
+\end{proposition}
+\begin{proof}
+Injectivity gives $|S|\le 2^L$.
+\end{proof}
+
+\section{Incompressibility of pseudorandom fields}
+\begin{definition}
+A distribution $D$ on $S$ is $(T,\varepsilon)$-indistinguishable from $U_S$ if every test $A:S\to\B$ running in time
+at most $T$ satisfies $|\Pr_{x\leftarrow D}[A(x)=1]-\Pr_{x\leftarrow U_S}[A(x)=1]|\le\varepsilon$.
+\end{definition}
+
+\begin{proposition}[Length-threshold incompressibility]\label{prop:incompress}
+Let $E:S\to\B^*$ be injective and computable in time $T_E$, and let $D$ be $(T_E+c,\varepsilon)$-indistinguishable from
+$U_S$, where $c$ bounds the cost of comparing a length with a threshold. Then for every integer $t\ge1$,
+\[
+\Pr_{x\leftarrow D}\bigl[|E(x)|\le \lceil\log_2|S|\rceil-t-1\bigr] \;<\; 2^{1-t}+\varepsilon .
+\]
+\end{proposition}
+\begin{proof}
+Let $\ell=\lceil\log_2|S|\rceil-t-1$ and $A_\ell(x)=[|E(x)|\le\ell]$, a test of cost $\le T_E+c$.
+Since $E$ is injective and there are $2^{\ell+1}-1$ binary strings of length at most $\ell$,
+$\Pr_{U_S}[A_\ell=1]\le(2^{\ell+1}-1)/|S| < 2^{\lceil\log_2|S|\rceil-t}/|S|\le 2|S|\,2^{-t}/|S|=2^{1-t}$.
+Indistinguishability transfers the bound to $D$ up to $\varepsilon$.
+\end{proof}
+
+\begin{corollary}[ML-KEM encapsulation keys; conditional on MLWE]
+Let $S=\Z_q^{256k}\times\B^{256}$ (all byte strings passing the FIPS~203 type and modulus checks, identified with their
+decoded values). If the distribution of $(\hat{\mathbf t},\rho)$ produced by ML-KEM.KeyGen is $(T,\varepsilon)$-indistinguishable
+from $U_S$ (the decisional MLWE assumption with $G$ and the XOF modelled as ideal, which is the assumption underlying
+ML-KEM's security), then no encoder computable within time $T$ shortens honestly generated encapsulation keys by
+$t+1$ or more bits below $\lceil 256k\log_2 q\rceil+256$ except with probability $<2^{1-t}+\varepsilon$.
+\end{corollary}
+
+\begin{remark}
+The corollary applies to any field that is pseudorandom \emph{on its own}, e.g.\ the NTT-domain secret $\hat{\mathbf s}$ viewed
+in isolation. It does not apply to the pair $(\hat{\mathbf s},\hat{\mathbf t})$ inside a decapsulation key, because the
+relation $\hat{\mathbf t}-\hat{\mathbf A}(\rho)\circ\hat{\mathbf s}\in\mathrm{NTT}([-\eta,\eta]^{256k})$ is efficiently testable;
+this is exactly the structure exploited by the residual transform.
+\end{remark}
+
+\section{Fixed-length codes with escape}
+\begin{definition}
+A fixed-length code with escape of length $L$ for a finite set $S$ is a pair $(C,E)$ with $C\subseteq S$ and
+$E:C\to\B^L$ injective; inputs outside $C$ are escaped. Its escape probability under $P$ is $P(S\setminus C)$.
+\end{definition}
+\begin{proposition}[Top-set optimality]\label{prop:topset}
+For every distribution $P$ on $S$ and every fixed-length code with escape of length $L$,
+$P(S\setminus C)\ \ge\ 1-\max_{|C'|\le 2^L}P(C')$, and the maximum is attained by a set $C'$ consisting of
+$\min(2^L,|S|)$ elements of largest probability.
+\end{proposition}
+\begin{proof}
+Injectivity of $E$ forces $|C|\le 2^L$. For any $C$ with $|C|\le 2^L$, exchanging an element of $C$ for a more probable
+element outside $C$ does not decrease $P(C)$; iterating yields a top set.
+\end{proof}
+
+\begin{lemma}[Type classes of $\mathrm{CBD}_2^{\,N}$]\label{lem:types}
+For $x\in[-2,2]^N$ let $a,b,c$ be the numbers of coordinates with $|x_i|=2$, $|x_i|=1$, $x_i=0$. Then
+$\Pr[x]=4^b6^c/16^N$, and the number of $x$ with given $(a,b,c)$ is $\frac{N!}{a!\,b!\,c!}2^{a+b}$.
+Distinct $(b,c)$ give distinct probabilities.
+\end{lemma}
+\begin{proof}
+$\Pr[\pm2]=1/16$, $\Pr[\pm1]=4/16$, $\Pr[0]=6/16$ (FIPS~203, Alg.~8: $x-y$ with $x,y\sim\mathrm{Bin}(2,1/2)$).
+Independence gives the product; the count chooses positions and signs. If $4^b6^c=4^{b'}6^{c'}$ then $2^{2b+c}3^c=2^{2b'+c'}3^{c'}$,
+so $c=c'$ and $b=b'$ by unique factorisation.
+\end{proof}
+
+\begin{corollary}[Exact optimal length]
+By Proposition~\ref{prop:topset} and Lemma~\ref{lem:types}, the minimal $L$ with escape probability $\le 2^{-\lambda}$ is
+obtained by sorting classes by $4^b6^c$, accumulating exact counts and masses (big integers), and taking a partial class
+at the end. For $N=1536$: $L=3288,3354,3432$ for $\lambda=32,64,128$; for $N=2048$: $L=4357,4437,4535$
+(\texttt{exact\_bounds.json}).
+\end{corollary}
+
+\begin{remark}[From the ideal model to real keys]
+Real secrets are generated as $\mathrm{SamplePolyCBD}_\eta(\mathrm{PRF}_\eta(\sigma,N))$. If PRF (SHAKE256) is a secure PRF,
+the event ``the key is escaped'' is an efficient test, so its probability under real key generation differs from the
+ideal value by at most the PRF advantage. Escape is therefore negligible for honest keys under standard assumptions;
+it remains possible for keys not produced by KeyGen, which the escape path handles losslessly.
+\end{remark}
+
+\section{Radix coding}
+\begin{lemma}[Mixed-radix bijection]\label{lem:radix}
+For $A\ge2$, the map $\mathrm{MR}:\{0,\dots,A-1\}^N\to\{0,\dots,A^N-1\}$, $(d_0,\dots,d_{N-1})\mapsto\sum_i d_iA^i$ is a bijection;
+writing the value in $L_A(N)$ bits is injective, and a decoder that rejects values $\ge A^N$ accepts exactly the image.
+\end{lemma}
+\begin{proof}
+Uniqueness of base-$A$ representations (Euclidean division). $A^N-1<2^{L_A(N)}$ by definition of $L_A(N)$.
+\end{proof}
+
+\begin{lemma}[Block rounding]\label{lem:block}
+Splitting $N$ digits into blocks of size $b$ (last block $r=N\bmod b$) and coding each block in $L_A(b)$ bits costs
+$\lfloor N/b\rfloor L_A(b)+L_A(r)$ bits, and the per-digit overhead $\delta(b)=L_A(b)/b-\log_2A$ satisfies $0\le\delta(b)<1/b$.
+\end{lemma}
+\begin{proof}
+$b\log_2A\le L_A(b)<b\log_2A+1$.
+\end{proof}
+
+\begin{proposition}[Optimality for uniform alphabets]\label{prop:uniform}
+If $X$ is uniform on $\{0,\dots,A-1\}^N$, the mixed-radix code is an optimal fixed-length code (length $L_A(N)$, no escape),
+and every prefix-free code has expected length $\ge N\log_2A > L_A(N)-1$.
+\end{proposition}
+\begin{proof}
+Proposition~\ref{prop:fixed} with $|S|=A^N$; Kraft inequality gives $\mathbb E|E(X)|\ge H(X)=N\log_2A$.
+\end{proof}
+\begin{corollary}
+Under the ideal-XOF model (FIPS~204, Alg.~15 and~31: rejection sampling yields uniform coefficients on $[-\eta,\eta]$),
+mixed-radix coding of $(\mathbf s_1,\mathbf s_2)$ is optimal: $4756$ (ML-DSA-44), $8927$ (ML-DSA-65), $8917$ (ML-DSA-87) bits.
+\end{corollary}
+
+\section{Entropies (exact definitions; values from \texttt{exact\_bounds.json})}
+$H(\mathrm{CBD}_2)=-\sum_x p_x\log_2p_x=2.030639$, $H(\mathrm{CBD}_3)=2.333362$; $\log_25=2.321928$, $\log_27=2.807355$,
+$\log_2 3329=11.700873$. Distribution of $t_1=\mathrm{Power2Round}(t)_1$ for uniform $t\in\Z_q$, $q=8380417$, $d=13$:
+$\#\{t_1=0\}=4097$, $\#\{t_1=1023\}=4096$, $\#\{t_1=j\}=8192$ otherwise (check: $4097+4096+1022\cdot8192=q$),
+entropy $9.999568$ bits.
+\end{document}

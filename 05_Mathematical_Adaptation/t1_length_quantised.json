@@ -1,0 +1,1038 @@
+{
+ "description": "T1: optimal one-to-one codes with m record lengths (length-quantised lossless coding) - exact optimum vs second-order theory.",
+ "results": [
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 256,
+   "m": 2,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 127.97848529011917,
+   "sqrt_nV": 15.10031905483372,
+   "fallback_bits": 256,
+   "exact_opt_lengths_bits": [
+    144
+   ],
+   "exact_opt_mean_bits": 152.31150032525002,
+   "exact_redundancy_bits": 24.333015035130856,
+   "exact_redundancy_over_sqrt_nV": 1.611423900830869,
+   "length_entropy_bits": 0.38144104642074883,
+   "log2_m": 1.0,
+   "psi_m": 1.9659189757857747,
+   "gaussian_z": [
+    1.48195836052634
+   ],
+   "gaussian_redundancy_bits": 29.686003770317125,
+   "difference_exact_minus_gaussian_bits": -5.352988735186269,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 122.26461523590673,
+   "unconstrained_redundancy_bits": -5.713870054212435
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 256,
+   "m": 3,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 127.97848529011917,
+   "sqrt_nV": 15.10031905483372,
+   "fallback_bits": 256,
+   "exact_opt_lengths_bits": [
+    127,
+    154
+   ],
+   "exact_opt_mean_bits": 138.96714455634253,
+   "exact_redundancy_bits": 10.988659266223365,
+   "exact_redundancy_over_sqrt_nV": 0.7277104030928284,
+   "length_entropy_bits": 1.0542623569584753,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.0964399294357037,
+   "gaussian_z": [
+    0.33314393842814705,
+    2.0037200151381773
+   ],
+   "gaussian_redundancy_bits": 16.556592758938496,
+   "difference_exact_minus_gaussian_bits": -5.567933492715131,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 122.26461523590673,
+   "unconstrained_redundancy_bits": -5.713870054212435
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 256,
+   "m": 4,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 127.97848529011917,
+   "sqrt_nV": 15.10031905483372,
+   "fallback_bits": 256,
+   "exact_opt_lengths_bits": [
+    118,
+    133,
+    154
+   ],
+   "exact_opt_mean_bits": 134.01921204971444,
+   "exact_redundancy_bits": 6.040726759595273,
+   "exact_redundancy_over_sqrt_nV": 0.4000396771524899,
+   "length_entropy_bits": 1.6410753371161126,
+   "log2_m": 2.0,
+   "psi_m": 0.7607865729596873,
+   "gaussian_z": [
+    -0.20493000365410635,
+    0.8671566162513389,
+    2.2845717286790794
+   ],
+   "gaussian_redundancy_bits": 11.488119984324811,
+   "difference_exact_minus_gaussian_bits": -5.447393224729538,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 122.26461523590673,
+   "unconstrained_redundancy_bits": -5.713870054212435
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 256,
+   "m": 5,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 127.97848529011917,
+   "sqrt_nV": 15.10031905483372,
+   "fallback_bits": 256,
+   "exact_opt_lengths_bits": [
+    115,
+    127,
+    141,
+    159
+   ],
+   "exact_opt_mean_bits": 131.23791299535966,
+   "exact_redundancy_bits": 3.2594277052404976,
+   "exact_redundancy_over_sqrt_nV": 0.21585157859278023,
+   "length_entropy_bits": 1.939505892774401,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.582783456735914,
+   "gaussian_z": [
+    -0.5405027778448512,
+    0.31358590449825796,
+    1.1789249299635478,
+    2.473167767506922
+   ],
+   "gaussian_redundancy_bits": 8.800216136591185,
+   "difference_exact_minus_gaussian_bits": -5.540788431350688,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 122.26461523590673,
+   "unconstrained_redundancy_bits": -5.713870054212435
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 1024,
+   "m": 2,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 511.91394116047667,
+   "sqrt_nV": 30.20063810966744,
+   "fallback_bits": 1024,
+   "exact_opt_lengths_bits": [
+    563
+   ],
+   "exact_opt_mean_bits": 575.3106511368175,
+   "exact_redundancy_bits": 63.39670997634079,
+   "exact_redundancy_over_sqrt_nV": 2.0991844525313867,
+   "length_entropy_bits": 0.17758437355488993,
+   "log2_m": 1.0,
+   "psi_m": 2.3322911706994582,
+   "gaussian_z": [
+    1.9083352220425573
+   ],
+   "gaussian_redundancy_bits": 70.43668161266694,
+   "difference_exact_minus_gaussian_bits": -7.0399716363261575,
+   "half_log2_n": 5.0,
+   "unconstrained_one_to_one_mean_bits": 505.22477979869655,
+   "unconstrained_redundancy_bits": -6.689161361780123
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 1024,
+   "m": 3,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 511.91394116047667,
+   "sqrt_nV": 30.20063810966744,
+   "fallback_bits": 1024,
+   "exact_opt_lengths_bits": [
+    521,
+    577
+   ],
+   "exact_opt_mean_bits": 541.6715748604055,
+   "exact_redundancy_bits": 29.757633699928817,
+   "exact_redundancy_over_sqrt_nV": 0.9853312897518939,
+   "length_entropy_bits": 0.9425159150540203,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.205067888805534,
+   "gaussian_z": [
+    0.48725841158934513,
+    2.4262599542885246
+   ],
+   "gaussian_redundancy_bits": 36.393819207396895,
+   "difference_exact_minus_gaussian_bits": -6.636185507468078,
+   "half_log2_n": 5.0,
+   "unconstrained_one_to_one_mean_bits": 505.22477979869655,
+   "unconstrained_redundancy_bits": -6.689161361780123
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 1024,
+   "m": 4,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 511.91394116047667,
+   "sqrt_nV": 30.20063810966744,
+   "fallback_bits": 1024,
+   "exact_opt_lengths_bits": [
+    500,
+    535,
+    585
+   ],
+   "exact_opt_mean_bits": 529.8493398913521,
+   "exact_redundancy_bits": 17.93539873087542,
+   "exact_redundancy_over_sqrt_nV": 0.5938748269406324,
+   "length_entropy_bits": 1.5022565454329715,
+   "log2_m": 2.0,
+   "psi_m": 0.812348954121486,
+   "gaussian_z": [
+    -0.11786522649553276,
+    1.0257722999429402,
+    2.698887055724665
+   ],
+   "gaussian_redundancy_bits": 24.533456782189837,
+   "difference_exact_minus_gaussian_bits": -6.598058051314418,
+   "half_log2_n": 5.0,
+   "unconstrained_one_to_one_mean_bits": 505.22477979869655,
+   "unconstrained_redundancy_bits": -6.689161361780123
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 1024,
+   "m": 5,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 511.91394116047667,
+   "sqrt_nV": 30.20063810966744,
+   "fallback_bits": 1024,
+   "exact_opt_lengths_bits": [
+    487,
+    515,
+    544,
+    590
+   ],
+   "exact_opt_mean_bits": 523.9729438385106,
+   "exact_redundancy_bits": 12.059002678033892,
+   "exact_redundancy_over_sqrt_nV": 0.3992962875235977,
+   "length_entropy_bits": 1.9008850914640294,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.6129153667788442,
+   "gaussian_z": [
+    -0.48150699169403294,
+    0.4053498381617687,
+    1.3368668904864762,
+    2.880483574038391
+   ],
+   "gaussian_redundancy_bits": 18.510435183941958,
+   "difference_exact_minus_gaussian_bits": -6.451432505908066,
+   "half_log2_n": 5.0,
+   "unconstrained_one_to_one_mean_bits": 505.22477979869655,
+   "unconstrained_redundancy_bits": -6.689161361780123
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 4096,
+   "m": 2,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 2047.6557646419067,
+   "sqrt_nV": 60.40127621933488,
+   "fallback_bits": 4096,
+   "exact_opt_lengths_bits": [
+    2176
+   ],
+   "exact_opt_mean_bits": 2198.2762128710324,
+   "exact_redundancy_bits": 150.6204482291257,
+   "exact_redundancy_over_sqrt_nV": 2.493663340525759,
+   "length_entropy_bits": 0.09123677540505094,
+   "log2_m": 1.0,
+   "psi_m": 2.6369907934531986,
+   "gaussian_z": [
+    2.2574388084380574
+   ],
+   "gaussian_redundancy_bits": 159.27760930320972,
+   "difference_exact_minus_gaussian_bits": -8.657161074084001,
+   "half_log2_n": 6.0,
+   "unconstrained_one_to_one_mean_bits": 2039.9671875051938,
+   "unconstrained_redundancy_bits": -7.6885771367128655
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 4096,
+   "m": 3,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 2047.6557646419067,
+   "sqrt_nV": 60.40127621933488,
+   "fallback_bits": 4096,
+   "exact_opt_lengths_bits": [
+    2077,
+    2204
+   ],
+   "exact_opt_mean_bits": 2117.306714877698,
+   "exact_redundancy_bits": 69.65095023579147,
+   "exact_redundancy_over_sqrt_nV": 1.1531370625823913,
+   "length_entropy_bits": 0.8694557304389153,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.2823983277646112,
+   "gaussian_z": [
+    0.5956422265292165,
+    2.7635745679929804
+   ],
+   "gaussian_redundancy_bits": 77.45849561852343,
+   "difference_exact_minus_gaussian_bits": -7.807545382731959,
+   "half_log2_n": 6.0,
+   "unconstrained_one_to_one_mean_bits": 2039.9671875051938,
+   "unconstrained_redundancy_bits": -7.6885771367128655
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 4096,
+   "m": 4,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 2047.6557646419067,
+   "sqrt_nV": 60.40127621933488,
+   "fallback_bits": 4096,
+   "exact_opt_lengths_bits": [
+    2038,
+    2109,
+    2221
+   ],
+   "exact_opt_mean_bits": 2091.091270284726,
+   "exact_redundancy_bits": 43.43550564281918,
+   "exact_redundancy_over_sqrt_nV": 0.7191156936004468,
+   "length_entropy_bits": 1.4236798864197122,
+   "log2_m": 2.0,
+   "psi_m": 0.8467596353926731,
+   "gaussian_z": [
+    -0.060149791379669096,
+    1.1352112353008814,
+    3.0251446823078854
+   ],
+   "gaussian_redundancy_bits": 51.14536262873614,
+   "difference_exact_minus_gaussian_bits": -7.709856985916957,
+   "half_log2_n": 6.0,
+   "unconstrained_one_to_one_mean_bits": 2039.9671875051938,
+   "unconstrained_redundancy_bits": -7.6885771367128655
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 4096,
+   "m": 5,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 2047.6557646419067,
+   "sqrt_nV": 60.40127621933488,
+   "fallback_bits": 4096,
+   "exact_opt_lengths_bits": [
+    2007,
+    2062,
+    2121,
+    2227
+   ],
+   "exact_opt_mean_bits": 2078.429516234389,
+   "exact_redundancy_bits": 30.77375159248254,
+   "exact_redundancy_over_sqrt_nV": 0.5094884333359772,
+   "length_entropy_bits": 1.8779200741716688,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.6322954918016296,
+   "gaussian_z": [
+    -0.443646125713653,
+    0.4653496472291101,
+    1.4444200751787823,
+    3.1983204710224564
+   ],
+   "gaussian_redundancy_bits": 38.19145465255042,
+   "difference_exact_minus_gaussian_bits": -7.417703060067879,
+   "half_log2_n": 6.0,
+   "unconstrained_one_to_one_mean_bits": 2039.9671875051938,
+   "unconstrained_redundancy_bits": -7.6885771367128655
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 16384,
+   "m": 2,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 8190.623058567627,
+   "sqrt_nV": 120.80255243866976,
+   "fallback_bits": 16384,
+   "exact_opt_lengths_bits": [
+    8490
+   ],
+   "exact_opt_mean_bits": 8531.052653468958,
+   "exact_redundancy_bits": 340.42959490133126,
+   "exact_redundancy_over_sqrt_nV": 2.8180662413914135,
+   "length_entropy_bits": 0.04693999295234257,
+   "log2_m": 1.0,
+   "psi_m": 2.9015412545226664,
+   "gaussian_z": [
+    2.555347241491743
+   ],
+   "gaussian_redundancy_bits": 350.5135895524381,
+   "difference_exact_minus_gaussian_bits": -10.08399465110682,
+   "half_log2_n": 7.0,
+   "unconstrained_one_to_one_mean_bits": 8181.934292021636,
+   "unconstrained_redundancy_bits": -8.688766545990802
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 16384,
+   "m": 3,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 8190.623058567627,
+   "sqrt_nV": 120.80255243866976,
+   "fallback_bits": 16384,
+   "exact_opt_lengths_bits": [
+    8265,
+    8548
+   ],
+   "exact_opt_mean_bits": 8343.844010202904,
+   "exact_redundancy_bits": 153.22095163527683,
+   "exact_redundancy_over_sqrt_nV": 1.2683585614887198,
+   "length_entropy_bits": 0.8171036788296894,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.342471974728277,
+   "gaussian_z": [
+    0.6784571772534862,
+    3.048921539285139
+   ],
+   "gaussian_redundancy_bits": 162.17404112455722,
+   "difference_exact_minus_gaussian_bits": -8.953089489280387,
+   "half_log2_n": 7.0,
+   "unconstrained_one_to_one_mean_bits": 8181.934292021636,
+   "unconstrained_redundancy_bits": -8.688766545990802
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 16384,
+   "m": 4,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 8190.623058567627,
+   "sqrt_nV": 120.80255243866976,
+   "fallback_bits": 16384,
+   "exact_opt_lengths_bits": [
+    8178,
+    8327,
+    8577
+   ],
+   "exact_opt_mean_bits": 8287.377994809733,
+   "exact_redundancy_bits": 96.75493624210594,
+   "exact_redundancy_over_sqrt_nV": 0.8009345356442484,
+   "length_entropy_bits": 1.3987141509108176,
+   "log2_m": 2.0,
+   "psi_m": 0.8724440226812679,
+   "gaussian_z": [
+    -0.01763695607168459,
+    1.2182333277292496,
+    3.300172167028295
+   ],
+   "gaussian_redundancy_bits": 105.39346479975785,
+   "difference_exact_minus_gaussian_bits": -8.63852855765191,
+   "half_log2_n": 7.0,
+   "unconstrained_one_to_one_mean_bits": 8181.934292021636,
+   "unconstrained_redundancy_bits": -8.688766545990802
+  },
+  {
+   "source": "Bernoulli(0.11)",
+   "n": 16384,
+   "m": 5,
+   "H": 0.499915958164528,
+   "V": 0.8907017013975561,
+   "nH": 8190.623058567627,
+   "sqrt_nV": 120.80255243866976,
+   "fallback_bits": 16384,
+   "exact_opt_lengths_bits": [
+    8129,
+    8241,
+    8363,
+    8597
+   ],
+   "exact_opt_mean_bits": 8260.03018361625,
+   "exact_redundancy_bits": 69.40712504862404,
+   "exact_redundancy_over_sqrt_nV": 0.574550153514855,
+   "length_entropy_bits": 1.8197077681907399,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.6464638997417729,
+   "gaussian_z": [
+    -0.41625271855916407,
+    0.5093343238265231,
+    1.5256515758529527,
+    3.4657347779018908
+   ],
+   "gaussian_redundancy_bits": 78.09448914826247,
+   "difference_exact_minus_gaussian_bits": -8.68736409963843,
+   "half_log2_n": 7.0,
+   "unconstrained_one_to_one_mean_bits": 8181.934292021636,
+   "unconstrained_redundancy_bits": -8.688766545990802
+  },
+  {
+   "source": "CBD2",
+   "n": 64,
+   "m": 2,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 129.96089998269224,
+   "sqrt_nV": 6.336581642920977,
+   "fallback_bits": 149,
+   "exact_opt_lengths_bits": [
+    132
+   ],
+   "exact_opt_mean_bits": 134.92592080831895,
+   "exact_redundancy_bits": 4.965020825626709,
+   "exact_redundancy_over_sqrt_nV": 0.7835487815695501,
+   "length_entropy_bits": 0.6625156519372577,
+   "log2_m": 1.0,
+   "psi_m": 1.2409928921540023,
+   "gaussian_z": [
+    0.6483258788882604
+   ],
+   "gaussian_redundancy_bits": 7.863652779418462,
+   "difference_exact_minus_gaussian_bits": -2.898631953791753,
+   "half_log2_n": 3.0,
+   "unconstrained_one_to_one_mean_bits": 125.25047595092931,
+   "unconstrained_redundancy_bits": -4.710424031762926
+  },
+  {
+   "source": "CBD2",
+   "n": 64,
+   "m": 3,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 129.96089998269224,
+   "sqrt_nV": 6.336581642920977,
+   "fallback_bits": 149,
+   "exact_opt_lengths_bits": [
+    126,
+    134
+   ],
+   "exact_opt_mean_bits": 131.52464232449924,
+   "exact_redundancy_bits": 1.563742341807,
+   "exact_redundancy_over_sqrt_nV": 0.24678011425197405,
+   "length_entropy_bits": 1.3534276124683378,
+   "log2_m": 1.584962500721156,
+   "psi_m": 0.7974978284596845,
+   "gaussian_z": [
+    -0.0740491982823676,
+    1.1085210717800675
+   ],
+   "gaussian_redundancy_bits": 5.053410100086979,
+   "difference_exact_minus_gaussian_bits": -3.489667758279979,
+   "half_log2_n": 3.0,
+   "unconstrained_one_to_one_mean_bits": 125.25047595092931,
+   "unconstrained_redundancy_bits": -4.710424031762926
+  },
+  {
+   "source": "CBD2",
+   "n": 64,
+   "m": 4,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 129.96089998269224,
+   "sqrt_nV": 6.336581642920977,
+   "fallback_bits": 149,
+   "exact_opt_lengths_bits": [
+    123,
+    129,
+    136
+   ],
+   "exact_opt_mean_bits": 129.97566157289393,
+   "exact_redundancy_bits": 0.014761590201686658,
+   "exact_redundancy_over_sqrt_nV": 0.0023295825783571852,
+   "length_entropy_bits": 1.7705078197182698,
+   "log2_m": 2.0,
+   "psi_m": 0.5904408597107957,
+   "gaussian_z": [
+    -0.47367041990431974,
+    0.4176953587811727,
+    1.3587048438994753
+   ],
+   "gaussian_redundancy_bits": 3.741376712873908,
+   "difference_exact_minus_gaussian_bits": -3.7266151226722215,
+   "half_log2_n": 3.0,
+   "unconstrained_one_to_one_mean_bits": 125.25047595092931,
+   "unconstrained_redundancy_bits": -4.710424031762926
+  },
+  {
+   "source": "CBD2",
+   "n": 64,
+   "m": 5,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 129.96089998269224,
+   "sqrt_nV": 6.336581642920977,
+   "fallback_bits": 149,
+   "exact_opt_lengths_bits": [
+    121,
+    126,
+    131,
+    137
+   ],
+   "exact_opt_mean_bits": 129.0645184824974,
+   "exact_redundancy_bits": -0.896381500194849,
+   "exact_redundancy_over_sqrt_nV": -0.14146136682327093,
+   "length_entropy_bits": 2.1089169449767793,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.4697807148361742,
+   "gaussian_z": [
+    -0.7424566848252933,
+    0.013412290079504775,
+    0.7064200336779278,
+    1.5257479209020173
+   ],
+   "gaussian_redundancy_bits": 2.976803853829195,
+   "difference_exact_minus_gaussian_bits": -3.873185354024044,
+   "half_log2_n": 3.0,
+   "unconstrained_one_to_one_mean_bits": 125.25047595092931,
+   "unconstrained_redundancy_bits": -4.710424031762926
+  },
+  {
+   "source": "CBD2",
+   "n": 128,
+   "m": 2,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 259.9217999653845,
+   "sqrt_nV": 8.961279698503233,
+   "fallback_bits": 298,
+   "exact_opt_lengths_bits": [
+    265
+   ],
+   "exact_opt_mean_bits": 269.6179843986365,
+   "exact_redundancy_bits": 9.696184433252029,
+   "exact_redundancy_over_sqrt_nV": 1.0820089049191872,
+   "length_entropy_bits": 0.5840788293426534,
+   "log2_m": 1.0,
+   "psi_m": 1.499137863181144,
+   "gaussian_z": [
+    0.9397054405407095
+   ],
+   "gaussian_redundancy_bits": 13.434193698582703,
+   "difference_exact_minus_gaussian_bits": -3.7380092653306747,
+   "half_log2_n": 3.5,
+   "unconstrained_one_to_one_mean_bits": 254.72488805489823,
+   "unconstrained_redundancy_bits": -5.19691191048625
+  },
+  {
+   "source": "CBD2",
+   "n": 128,
+   "m": 3,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 259.9217999653845,
+   "sqrt_nV": 8.961279698503233,
+   "fallback_bits": 298,
+   "exact_opt_lengths_bits": [
+    257,
+    269
+   ],
+   "exact_opt_mean_bits": 263.93004585505986,
+   "exact_redundancy_bits": 4.008245889675379,
+   "exact_redundancy_over_sqrt_nV": 0.4472849888107901,
+   "length_entropy_bits": 1.2321316263434514,
+   "log2_m": 1.584962500721156,
+   "psi_m": 0.9204513160589765,
+   "gaussian_z": [
+    0.08768537792108004,
+    1.4337373890057832
+   ],
+   "gaussian_redundancy_bits": 8.248421692059889,
+   "difference_exact_minus_gaussian_bits": -4.24017580238451,
+   "half_log2_n": 3.5,
+   "unconstrained_one_to_one_mean_bits": 254.72488805489823,
+   "unconstrained_redundancy_bits": -5.19691191048625
+  },
+  {
+   "source": "CBD2",
+   "n": 128,
+   "m": 4,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 259.9217999653845,
+   "sqrt_nV": 8.961279698503233,
+   "fallback_bits": 298,
+   "exact_opt_lengths_bits": [
+    252,
+    261,
+    271
+   ],
+   "exact_opt_mean_bits": 261.48012225972303,
+   "exact_redundancy_bits": 1.5583222943385522,
+   "exact_redundancy_over_sqrt_nV": 0.17389506262133883,
+   "length_entropy_bits": 1.7125637626332355,
+   "log2_m": 2.0,
+   "psi_m": 0.6662893306277629,
+   "gaussian_z": [
+    -0.35955003349833214,
+    0.601999627198792,
+    1.704145363780588
+   ],
+   "gaussian_redundancy_bits": 5.97080505188388,
+   "difference_exact_minus_gaussian_bits": -4.412482757545328,
+   "half_log2_n": 3.5,
+   "unconstrained_one_to_one_mean_bits": 254.72488805489823,
+   "unconstrained_redundancy_bits": -5.19691191048625
+  },
+  {
+   "source": "CBD2",
+   "n": 128,
+   "m": 5,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 259.9217999653845,
+   "sqrt_nV": 8.961279698503233,
+   "fallback_bits": 298,
+   "exact_opt_lengths_bits": [
+    249,
+    256,
+    263,
+    272
+   ],
+   "exact_opt_mean_bits": 260.1294034497609,
+   "exact_redundancy_bits": 0.2076034843764205,
+   "exact_redundancy_over_sqrt_nV": 0.023166722986126154,
+   "length_entropy_bits": 2.0893703561171466,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.5229002294348588,
+   "gaussian_z": [
+    -0.6527942774379594,
+    0.14421686171369885,
+    0.9050564065581972,
+    1.8864555671771595
+   ],
+   "gaussian_redundancy_bits": 4.685855210377283,
+   "difference_exact_minus_gaussian_bits": -4.478251726000862,
+   "half_log2_n": 3.5,
+   "unconstrained_one_to_one_mean_bits": 254.72488805489823,
+   "unconstrained_redundancy_bits": -5.19691191048625
+  },
+  {
+   "source": "CBD2",
+   "n": 256,
+   "m": 2,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 519.843599930769,
+   "sqrt_nV": 12.673163285841953,
+   "fallback_bits": 595,
+   "exact_opt_lengths_bits": [
+    531
+   ],
+   "exact_opt_mean_bits": 537.1381838310625,
+   "exact_redundancy_bits": 17.29458390029356,
+   "exact_redundancy_over_sqrt_nV": 1.3646619640429085,
+   "length_entropy_bits": 0.45589202506778137,
+   "log2_m": 1.0,
+   "psi_m": 1.738790097739099,
+   "gaussian_z": [
+    1.2167646317012524
+   ],
+   "gaussian_redundancy_bits": 22.035970828452694,
+   "difference_exact_minus_gaussian_bits": -4.741386928159134,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 514.1540732965359,
+   "unconstrained_redundancy_bits": -5.6895266342330615
+  },
+  {
+   "source": "CBD2",
+   "n": 256,
+   "m": 3,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 519.843599930769,
+   "sqrt_nV": 12.673163285841953,
+   "fallback_bits": 595,
+   "exact_opt_lengths_bits": [
+    518,
+    537
+   ],
+   "exact_opt_mean_bits": 527.7150176404172,
+   "exact_redundancy_bits": 7.871417709648199,
+   "exact_redundancy_over_sqrt_nV": 0.6211091526329414,
+   "length_entropy_bits": 1.1423833966813384,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.0172358419066425,
+   "gaussian_z": [
+    0.22127617298647084,
+    1.7305752880485494
+   ],
+   "gaussian_redundancy_bits": 12.891595924693792,
+   "difference_exact_minus_gaussian_bits": -5.020178215045593,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 514.1540732965359,
+   "unconstrained_redundancy_bits": -5.6895266342330615
+  },
+  {
+   "source": "CBD2",
+   "n": 256,
+   "m": 4,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 519.843599930769,
+   "sqrt_nV": 12.673163285841953,
+   "fallback_bits": 595,
+   "exact_opt_lengths_bits": [
+    511,
+    524,
+    540
+   ],
+   "exact_opt_mean_bits": 523.8857203326561,
+   "exact_redundancy_bits": 4.042120401887132,
+   "exact_redundancy_over_sqrt_nV": 0.31895118138364537,
+   "length_entropy_bits": 1.6426665259698159,
+   "log2_m": 2.0,
+   "psi_m": 0.7201618651057851,
+   "gaussian_z": [
+    -0.2727021284508834,
+    0.7485277713191925,
+    2.010305800973595
+   ],
+   "gaussian_redundancy_bits": 9.1267289087221,
+   "difference_exact_minus_gaussian_bits": -5.084608506834968,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 514.1540732965359,
+   "unconstrained_redundancy_bits": -5.6895266342330615
+  },
+  {
+   "source": "CBD2",
+   "n": 256,
+   "m": 5,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 519.843599930769,
+   "sqrt_nV": 12.673163285841953,
+   "fallback_bits": 595,
+   "exact_opt_lengths_bits": [
+    506,
+    517,
+    528,
+    542
+   ],
+   "exact_opt_mean_bits": 521.8102815600287,
+   "exact_redundancy_bits": 1.9666816292597105,
+   "exact_redundancy_over_sqrt_nV": 0.15518474629430706,
+   "length_entropy_bits": 2.0024883890571523,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.557863410469619,
+   "gaussian_z": [
+    -0.5884195138925277,
+    0.24050511754321574,
+    1.0581783760980312,
+    2.1989072860884784
+   ],
+   "gaussian_redundancy_bits": 7.069894092078155,
+   "difference_exact_minus_gaussian_bits": -5.103212462818444,
+   "half_log2_n": 4.0,
+   "unconstrained_one_to_one_mean_bits": 514.1540732965359,
+   "unconstrained_redundancy_bits": -5.6895266342330615
+  },
+  {
+   "source": "CBD2",
+   "n": 512,
+   "m": 2,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 1039.687199861538,
+   "sqrt_nV": 17.922559397006466,
+   "fallback_bits": 1189,
+   "exact_opt_lengths_bits": [
+    1061
+   ],
+   "exact_opt_mean_bits": 1068.957713781722,
+   "exact_redundancy_bits": 29.270513920184158,
+   "exact_redundancy_over_sqrt_nV": 1.6331659598278745,
+   "length_entropy_bits": 0.33599803620073637,
+   "log2_m": 1.0,
+   "psi_m": 1.954944318892129,
+   "gaussian_z": [
+    1.4691305964153898
+   ],
+   "gaussian_redundancy_bits": 35.03760567318453,
+   "difference_exact_minus_gaussian_bits": -5.767091753000372,
+   "half_log2_n": 4.5,
+   "unconstrained_one_to_one_mean_bits": 1033.5013900040994,
+   "unconstrained_redundancy_bits": -6.185809857438471
+  },
+  {
+   "source": "CBD2",
+   "n": 512,
+   "m": 3,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 1039.687199861538,
+   "sqrt_nV": 17.922559397006466,
+   "fallback_bits": 1189,
+   "exact_opt_lengths_bits": [
+    1040,
+    1069
+   ],
+   "exact_opt_mean_bits": 1053.5297349804252,
+   "exact_redundancy_bits": 13.842535118887326,
+   "exact_redundancy_over_sqrt_nV": 0.7723525871644978,
+   "length_entropy_bits": 1.0750974378691462,
+   "log2_m": 1.584962500721156,
+   "psi_m": 1.092851276309674,
+   "gaussian_z": [
+    0.32804979785773014,
+    1.9907249330984567
+   ],
+   "gaussian_redundancy_bits": 19.58669191175446,
+   "difference_exact_minus_gaussian_bits": -5.744156792867134,
+   "half_log2_n": 4.5,
+   "unconstrained_one_to_one_mean_bits": 1033.5013900040994,
+   "unconstrained_redundancy_bits": -6.185809857438471
+  },
+  {
+   "source": "CBD2",
+   "n": 512,
+   "m": 4,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 1039.687199861538,
+   "sqrt_nV": 17.922559397006466,
+   "fallback_bits": 1189,
+   "exact_opt_lengths_bits": [
+    1030,
+    1049,
+    1074
+   ],
+   "exact_opt_mean_bits": 1047.5730397368563,
+   "exact_redundancy_bits": 7.885839875318425,
+   "exact_redundancy_over_sqrt_nV": 0.4399951871067904,
+   "length_entropy_bits": 1.5821144866325552,
+   "log2_m": 2.0,
+   "psi_m": 0.7590064232560891,
+   "gaussian_z": [
+    -0.2079256118775662,
+    0.8618276554095263,
+    2.271662473024385
+   ],
+   "gaussian_redundancy_bits": 13.603337703516688,
+   "difference_exact_minus_gaussian_bits": -5.717497828198264,
+   "half_log2_n": 4.5,
+   "unconstrained_one_to_one_mean_bits": 1033.5013900040994,
+   "unconstrained_redundancy_bits": -6.185809857438471
+  },
+  {
+   "source": "CBD2",
+   "n": 512,
+   "m": 5,
+   "H": 2.0306390622295662,
+   "V": 0.6273791705844235,
+   "nH": 1039.687199861538,
+   "sqrt_nV": 17.922559397006466,
+   "fallback_bits": 1189,
+   "exact_opt_lengths_bits": [
+    1024,
+    1039,
+    1054,
+    1076
+   ],
+   "exact_opt_mean_bits": 1044.4170562327151,
+   "exact_redundancy_bits": 4.72985637117722,
+   "exact_redundancy_over_sqrt_nV": 0.2639051859952117,
+   "length_entropy_bits": 1.9737019915718053,
+   "log2_m": 2.321928094887362,
+   "psi_m": 0.5817151910405229,
+   "gaussian_z": [
+    -0.5425807909991935,
+    0.31039037972988937,
+    1.1735563239475661,
+    2.460360342371745
+   ],
+   "gaussian_redundancy_bits": 10.425825063564737,
+   "difference_exact_minus_gaussian_bits": -5.695968692387517,
+   "half_log2_n": 4.5,
+   "unconstrained_one_to_one_mean_bits": 1033.5013900040994,
+   "unconstrained_redundancy_bits": -6.185809857438471
+  }
+ ],
+ "psi_growth": [
+  {
+   "K": 10.0,
+   "psi_2": 2.0602612721094182,
+   "psi_3": 1.126404243126265,
+   "psi_4": 0.7754450106009851,
+   "psi_5": 0.5915039844655289,
+   "psi_6": 0.47821453975983136,
+   "sqrt_2lnK": 2.145966026289347,
+   "sqrt_2ln_sqrt_2lnK": 1.2357910931091474
+  },
+  {
+   "K": 100.0,
+   "psi_2": 3.0372812491852423,
+   "psi_3": 1.3711905197689196,
+   "psi_4": 0.8844382286825199,
+   "psi_5": 0.6530046382343173,
+   "psi_6": 0.5177032778984302,
+   "sqrt_2lnK": 3.034854258770293,
+   "sqrt_2ln_sqrt_2lnK": 1.4900761075756657
+  },
+  {
+   "K": 1000.0,
+   "psi_2": 3.7291531859096407,
+   "psi_3": 1.4998917167895092,
+   "psi_4": 0.9361681767321003,
+   "psi_5": 0.6807180525307922,
+   "psi_6": 0.5349416493627019,
+   "sqrt_2lnK": 3.7169221888498383,
+   "sqrt_2ln_sqrt_2lnK": 1.6204295462858023
+  },
+  {
+   "K": 10000.0,
+   "psi_2": 4.304960974294192,
+   "psi_3": 1.5892398864055777,
+   "psi_4": 0.9702754766683086,
+   "psi_5": 0.6985705902130351,
+   "psi_6": 0.5459030434637177,
+   "sqrt_2lnK": 4.291932052578694,
+   "sqrt_2ln_sqrt_2lnK": 1.706890150808713
+  },
+  {
+   "K": 1000000.0,
+   "psi_2": 5.268712154455096,
+   "psi_3": 1.7127246438099992,
+   "psi_4": 1.0151277662256175,
+   "psi_5": 0.7215431596071127,
+   "psi_6": 0.559840352746611,
+   "sqrt_2lnK": 5.256521769756932,
+   "sqrt_2ln_sqrt_2lnK": 1.8217955689472836
+  },
+  {
+   "K": 1000000000.0,
+   "psi_2": 6.44869324767704,
+   "psi_3": 1.8324621412414013,
+   "psi_4": 1.0562197747449815,
+   "psi_5": 0.742084000641453,
+   "psi_6": 0.5721369835220891,
+   "sqrt_2lnK": 6.4378980788680416,
+   "sqrt_2ln_sqrt_2lnK": 1.9298715509442903
+  },
+  {
+   "K": 1000000000000.0,
+   "psi_2": 7.443568761739039,
+   "psi_3": 1.9146917047519227,
+   "psi_4": 1.0831502604070296,
+   "psi_5": 0.7552838213960602,
+   "psi_6": 0.5799545387355115,
+   "sqrt_2lnK": 7.4338443776996765,
+   "sqrt_2ln_sqrt_2lnK": 2.003019289871144
+  }
+ ],
+ "seconds": 15.4
+}

@@ -1,0 +1,23 @@
+ctcheck ML-KEM-768: 39250 checks passed, 0 failed
+
+--- stderr ---
+ctcheck ML-KEM-768: 1000 dump keys
+  B4_m2 class 0: 300 of 300 random bodies valid (ref = CT)
+  B4_m2 class 1: 238 of 300 random bodies valid (ref = CT)
+  B4_m2 synthetic class counts: 984 1016
+  B4onRPAD_m2 class 0: 300 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m2 class 1: 235 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m2 synthetic class counts: 1000 1000
+  B4_m4 class 0: 297 of 300 random bodies valid (ref = CT)
+  B4_m4 class 1: 298 of 300 random bodies valid (ref = CT)
+  B4_m4 class 2: 300 of 300 random bodies valid (ref = CT)
+  B4_m4 class 3: 240 of 300 random bodies valid (ref = CT)
+  B4_m4 synthetic class counts: 758 153 84 1005
+  B4onRPAD_m4 class 0: 300 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m4 class 1: 300 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m4 class 2: 299 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m4 class 3: 234 of 300 random bodies valid (ref = CT)
+  B4onRPAD_m4 synthetic class counts: 888 105 7 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 239 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000

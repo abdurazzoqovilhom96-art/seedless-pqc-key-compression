@@ -1,0 +1,148 @@
+[2026-12-06 09:21:53] E10 start
+[2026-12-06 09:21:53] === stage 0: core probe and freeze
+[2026-12-06 09:21:53] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\coreprobe.exe
+[2026-12-06 09:21:54]   exit 0: 40 kind=P
+cpu=11 hybrid=1 core_type=0x40 kind=P
+cpu=12 hybrid=1 core_type=0x20 kind=E
+cpu=13 hybrid=1 core_type=0x20 kind=E
+cpu=14 hybrid=1 core_type=0x20 kind=E
+cpu=15 hybrid=1 core_type=0x20 kind=E 
+[2026-12-06 09:21:54] P-core cpu 2, E-core cpu 12; frozen_config SHA-256 818f3285d584672ec6765016ca5f9e0ed7a430d23f5cc82983796355d726b8d5
+[2026-12-06 09:21:54] === stage 1: gate (bit-exactness of every build)
+[2026-12-06 09:21:54] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe fselftest
+[2026-12-06 09:21:56]   exit 0: 8645
+  FrodoKEM-976: 0 of 200 random FB1 bodies valid
+  FrodoKEM-1344: mean rANS stream on chi vectors 6893.0 B, entropy 6887.3 B, FB0 10752, FB1 9962
+  FrodoKEM-1344: 0 of 200 random FB1 bodies valid
+[2026-12-06 09:21:56] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_768_dump.bin 2000
+[2026-12-06 09:22:51]   exit 0: RPAD_m4 synthetic class counts: 888 105 7 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 239 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:22:51] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_1024_dump.bin 2000
+[2026-12-06 09:24:31]   exit 0: PAD_m4 synthetic class counts: 879 106 15 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 202 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:24:31] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe fselftest
+[2026-12-06 09:24:33]   exit 0: 8645
+  FrodoKEM-976: 0 of 200 random FB1 bodies valid
+  FrodoKEM-1344: mean rANS stream on chi vectors 6893.0 B, entropy 6887.3 B, FB0 10752, FB1 9962
+  FrodoKEM-1344: 0 of 200 random FB1 bodies valid
+[2026-12-06 09:24:33] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_768_dump.bin 2000
+[2026-12-06 09:25:21]   exit 0: RPAD_m4 synthetic class counts: 888 105 7 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 239 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:25:21] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_1024_dump.bin 2000
+[2026-12-06 09:26:49]   exit 0: PAD_m4 synthetic class counts: 879 106 15 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 202 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:26:49] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe fselftest
+[2026-12-06 09:26:54]   exit 0: 8645
+  FrodoKEM-976: 0 of 200 random FB1 bodies valid
+  FrodoKEM-1344: mean rANS stream on chi vectors 6893.0 B, entropy 6887.3 B, FB0 10752, FB1 9962
+  FrodoKEM-1344: 0 of 200 random FB1 bodies valid
+[2026-12-06 09:26:54] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_768_dump.bin 2000
+[2026-12-06 09:27:57]   exit 0: RPAD_m4 synthetic class counts: 888 105 7 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 239 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:27:57] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe ctcheck C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\eval_1024_dump.bin 2000
+[2026-12-06 09:29:52]   exit 0: PAD_m4 synthetic class counts: 879 106 15 1000
+  B3R class 0: 299 of 300 random bodies valid (ref = CT)
+  B3R class 1: 202 of 300 random bodies valid (ref = CT)
+  B3R synthetic class counts: 1000 1000
+[2026-12-06 09:29:52] gate passed
+[2026-12-06 09:29:52] === stage 2: cttime
+[2026-12-06 09:29:52] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O2_P_768.csv
+[2026-12-06 09:31:08]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:31:08] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O2_P_1024.csv
+[2026-12-06 09:33:28]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 09:33:28] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O2_E_768.csv
+[2026-12-06 09:35:59]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:35:59] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O2_E_1024.csv
+[2026-12-06 09:40:25]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 09:40:25] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O3_P_768.csv
+[2026-12-06 09:41:30]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:41:30] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O3_P_1024.csv
+[2026-12-06 09:43:30]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 09:43:30] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O3_E_768.csv
+[2026-12-06 09:45:42]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:45:42] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_O3_E_1024.csv
+[2026-12-06 09:49:34]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 09:49:34] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_Os_P_768.csv
+[2026-12-06 09:51:01]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:51:01] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 2 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_Os_P_1024.csv
+[2026-12-06 09:53:38]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 09:53:38] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_Os_E_768.csv
+[2026-12-06 09:56:26]   exit 0:  cttime ML-KEM-768 B4_m2: failures = 0
+[2026-12-06 09:56:26] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe cttime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 12 2000000 1000 10 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\cttime_Os_E_1024.csv
+[2026-12-06 10:01:19]   exit 0:  cttime ML-KEM-1024 B4_m2: failures = 0
+[2026-12-06 10:01:19] === stage 3: dudect
+[2026-12-06 10:01:19] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 2 200000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_768_ct.csv
+[2026-12-06 10:08:27]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 200000, failures = 0
+[2026-12-06 10:08:27] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_768_ref.csv
+[2026-12-06 10:08:57]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 10:08:57] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt RPAD_m2 rpad 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_768_rpad.csv
+[2026-12-06 10:09:00]   exit 0:  dudect ML-KEM-768 RPAD_m2 rpad: n = 50000, failures = 0
+[2026-12-06 10:09:00] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 2 200000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_1024_ct.csv
+[2026-12-06 10:22:04]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 200000, failures = 0
+[2026-12-06 10:22:04] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_1024_ref.csv
+[2026-12-06 10:22:56]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 10:22:56] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt RPAD_m2 rpad 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_P_1024_rpad.csv
+[2026-12-06 10:23:00]   exit 0:  dudect ML-KEM-1024 RPAD_m2 rpad: n = 50000, failures = 0
+[2026-12-06 10:23:00] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 12 200000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_768_ct.csv
+[2026-12-06 10:37:18]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 200000, failures = 0
+[2026-12-06 10:37:18] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_768_ref.csv
+[2026-12-06 10:38:14]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 10:38:14] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt RPAD_m2 rpad 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_768_rpad.csv
+[2026-12-06 10:38:18]   exit 0:  dudect ML-KEM-768 RPAD_m2 rpad: n = 50000, failures = 0
+[2026-12-06 10:38:18] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 12 200000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_1024_ct.csv
+[2026-12-06 11:03:47]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 200000, failures = 0
+[2026-12-06 11:03:47] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_1024_ref.csv
+[2026-12-06 11:05:21]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:05:21] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt RPAD_m2 rpad 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O2_E_1024_rpad.csv
+[2026-12-06 11:05:26]   exit 0:  dudect ML-KEM-1024 RPAD_m2 rpad: n = 50000, failures = 0
+[2026-12-06 11:05:26] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 2 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_P_768_ct.csv
+[2026-12-06 11:08:35]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:08:35] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_P_768_ref.csv
+[2026-12-06 11:09:06]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:09:06] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 2 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_P_1024_ct.csv
+[2026-12-06 11:14:50]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:14:50] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_P_1024_ref.csv
+[2026-12-06 11:15:41]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:15:41] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 12 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_E_768_ct.csv
+[2026-12-06 11:21:56]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:21:56] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_E_768_ref.csv
+[2026-12-06 11:22:52]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:22:52] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 12 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_E_1024_ct.csv
+[2026-12-06 11:34:04]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:34:04] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O3.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_O3_E_1024_ref.csv
+[2026-12-06 11:35:39]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:35:39] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 2 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_P_768_ct.csv
+[2026-12-06 11:39:52]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:39:52] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_P_768_ref.csv
+[2026-12-06 11:40:28]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:40:28] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 2 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_P_1024_ct.csv
+[2026-12-06 11:48:15]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:48:15] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 2 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_P_1024_ref.csv
+[2026-12-06 11:49:17]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:49:17] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ct 12 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_E_768_ct.csv
+[2026-12-06 11:57:12]   exit 0:  dudect ML-KEM-768 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 11:57:12] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_768.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_E_768_ref.csv
+[2026-12-06 11:58:18]   exit 0:  dudect ML-KEM-768 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 11:58:18] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ct 12 100000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_E_1024_ct.csv
+[2026-12-06 12:12:20]   exit 0:  dudect ML-KEM-1024 B4_m2 ct: n = 100000, failures = 0
+[2026-12-06 12:12:20] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_Os.exe dudect C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E8\cfg_1024.txt B4_m2 ref 12 50000 10000 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\dudect_Os_E_1024_ref.csv
+[2026-12-06 12:14:09]   exit 0:  dudect ML-KEM-1024 B4_m2 ref: n = 50000, failures = 0
+[2026-12-06 12:14:09] === stage 4: FrodoKEM timing on the E-core
+[2026-12-06 12:14:09] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe ftime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\fcfg_640.txt 12 3000000 200 3 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\ftime_E_640.csv
+[2026-12-06 12:15:28]   exit 0:  ftime FrodoKEM-640: failures = 0
+[2026-12-06 12:15:28] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe ftime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\fcfg_976.txt 12 3000000 200 3 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\ftime_E_976.csv
+[2026-12-06 12:18:20]   exit 0:  ftime FrodoKEM-976: failures = 0
+[2026-12-06 12:18:20] run: C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\12_Optimized_Implementation\bin_e10\e9_O2.exe ftime C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E9\fcfg_1344.txt 12 3000000 200 3 C:\Users\PC-14\Desktop\siqish algoritmlari adabiyotlar\PQC_Hybrid_Lossless_Compression\16_Raw_Results\E10\ftime_E_1344.csv
+[2026-12-06 12:23:33]   exit 0:  ftime FrodoKEM-1344: failures = 0
+[2026-12-06 12:23:33] === stage 5: manifest
+[2026-12-06 12:23:33] E10 orchestration finished; run e10_analyse.py next
