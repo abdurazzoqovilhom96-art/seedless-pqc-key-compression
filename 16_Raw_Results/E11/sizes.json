@@ -1,0 +1,214 @@
+{
+ "sizes": {
+  "768": {
+   "raw": {
+    "file_bytes": 41082880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 24000000,
+    "record_min": 2400,
+    "record_max": 2400
+   },
+   "seed": {
+    "file_bytes": 770048,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 640000,
+    "record_min": 64,
+    "record_max": 64
+   },
+   "B1": {
+    "file_bytes": 5877760,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 5130000,
+    "record_min": 513,
+    "record_max": 513
+   },
+   "B4": {
+    "file_bytes": 5144576,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 4626250,
+    "record_min": 461,
+    "record_max": 511
+   },
+   "ctstore": {
+    "file_bytes": 13701120,
+    "page_size": 4096
+   }
+  },
+  "1024": {
+   "raw": {
+    "file_bytes": 41082880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 31680000,
+    "record_min": 3168,
+    "record_max": 3168
+   },
+   "seed": {
+    "file_bytes": 770048,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 640000,
+    "record_min": 64,
+    "record_max": 64
+   },
+   "B1": {
+    "file_bytes": 6856704,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 6630000,
+    "record_min": 663,
+    "record_max": 663
+   },
+   "B4": {
+    "file_bytes": 6856704,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 5942508,
+    "record_min": 592,
+    "record_max": 660
+   },
+   "ctstore": {
+    "file_bytes": 20545536,
+    "page_size": 4096
+   }
+  },
+  "640": {
+   "raw": {
+    "file_bytes": 204922880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 198880000,
+    "record_min": 19888,
+    "record_max": 19888
+   },
+   "F_RPAD_m2": {
+    "file_bytes": 46936064,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 46096634,
+    "record_min": 4599,
+    "record_max": 6040
+   },
+   "ctstore": {
+    "file_bytes": 102465536,
+    "page_size": 4096
+   }
+  },
+  "976": {
+   "raw": {
+    "file_bytes": 327802880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 312960000,
+    "record_min": 31296,
+    "record_max": 31296
+   },
+   "F_RPAD_m2": {
+    "file_bytes": 82042880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 64601313,
+    "record_min": 6455,
+    "record_max": 8686
+   },
+   "ctstore": {
+    "file_bytes": 163962880,
+    "page_size": 4096
+   }
+  },
+  "1344": {
+   "raw": {
+    "file_bytes": 450682880,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 430880000,
+    "record_min": 43088,
+    "record_max": 43088
+   },
+   "F_RPAD_m2": {
+    "file_bytes": 82071552,
+    "page_size": 4096,
+    "keys": 10000,
+    "record_bytes_total": 69971112,
+    "record_min": 6995,
+    "record_max": 10011
+   },
+   "ctstore": {
+    "file_bytes": 218501120,
+    "page_size": 4096
+   }
+  }
+ },
+ "failures": {
+  "768": {
+   "raw": 0,
+   "seed": 0,
+   "B1": 0,
+   "B4": 0
+  },
+  "1024": {
+   "raw": 0,
+   "seed": 0,
+   "B1": 0,
+   "B4": 0
+  },
+  "640": {
+   "raw": 0,
+   "F_RPAD_m2": 0
+  },
+  "976": {
+   "raw": 0,
+   "F_RPAD_m2": 0
+  },
+  "1344": {
+   "raw": 0,
+   "F_RPAD_m2": 0
+  }
+ },
+ "removed_databases": {
+  "768_raw.sqlite": {
+   "bytes": 41082880,
+   "sha256": "6891d44edc059559a5fba1c6376775fe2a15a9feeb09fe7dcd2da5815ee45f0f"
+  },
+  "768_ctstore.sqlite": {
+   "bytes": 13701120,
+   "sha256": "a36c3c52a27b279594d5857899f2ebcec4ca5aa7e352fc7794cd61eb1e7b0522"
+  },
+  "1024_raw.sqlite": {
+   "bytes": 41082880,
+   "sha256": "08e9f38481bfb4b3f81eda36bf776fc208738af9158a35ac32762cf7fe1a4a63"
+  },
+  "1024_ctstore.sqlite": {
+   "bytes": 20545536,
+   "sha256": "f813a210d3c98d0186c8d141aa2a630c7d00a620db48ba77e3ae553e3a21b2d3"
+  },
+  "640_raw.sqlite": {
+   "bytes": 204922880,
+   "sha256": "04992a275beb38ec55961c85d5e759ac184cea01f87b605f4eb9f897652eed49"
+  },
+  "640_ctstore.sqlite": {
+   "bytes": 102465536,
+   "sha256": "7becb309c0fbc83e6162a4a6a316515efb1f7250e492c359185f2e8f9bd6b8fe"
+  },
+  "976_raw.sqlite": {
+   "bytes": 327802880,
+   "sha256": "7c101fbc76f249c2f030b760a3fd72058bfdeef963e81240120d5b1df23fc1d6"
+  },
+  "976_ctstore.sqlite": {
+   "bytes": 163962880,
+   "sha256": "8a911e174f20933871e05321d16c3671d1293c604ad6ea7cb506ab3a2e75f748"
+  },
+  "1344_raw.sqlite": {
+   "bytes": 450682880,
+   "sha256": "3ca3be04c29a3bebb0e3526937a3b4d966458b0a30ea30096c11f071bbfa4e18"
+  },
+  "1344_ctstore.sqlite": {
+   "bytes": 218501120,
+   "sha256": "6d533d036569e01f433de52d5c8e4cd8772275ce7cf27b818b2ac16375dabb80"
+  }
+ }
+}

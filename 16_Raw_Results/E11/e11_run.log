@@ -1,0 +1,40 @@
+[2026-12-06 19:51:06] E11 start
+[2026-12-06 19:51:07] frozen_config SHA-256 6f1aedb516045c396d971c6bbf91c7414bf80e716317ffd7275a92dd393abca0
+[2026-12-06 19:51:07] === stage 1: gate
+[2026-12-06 19:51:08] gate FrodoKEM-640 KAT: {'entries': 100, 'pk': 100, 'sk': 100, 'ct': 100, 'ss_enc': 100, 'ss_dec': 100, 'passed': True}
+[2026-12-06 19:51:12] gate FrodoKEM-976 KAT: {'entries': 100, 'pk': 100, 'sk': 100, 'ct': 100, 'ss_enc': 100, 'ss_dec': 100, 'passed': True}
+[2026-12-06 19:51:20] gate FrodoKEM-1344 KAT: {'entries': 100, 'pk': 100, 'sk': 100, 'ct': 100, 'ss_enc': 100, 'ss_dec': 100, 'passed': True}
+[2026-12-06 19:51:20] gate ML-KEM-768: {'keygen': 0, 'decaps': 0, 'decaps_vs_kyberpy': 0, 'implicit_rejection': 0, 'B1_roundtrip': 0, 'B4_roundtrip': 0, 'keys': 50, 'passed': True}
+[2026-12-06 19:51:22] gate ML-KEM-1024: {'keygen': 0, 'decaps': 0, 'decaps_vs_kyberpy': 0, 'implicit_rejection': 0, 'B1_roundtrip': 0, 'B4_roundtrip': 0, 'keys': 50, 'passed': True}
+[2026-12-06 19:51:22] gate passed
+[2026-12-06 19:51:22] === set 768: build store
+[2026-12-06 19:51:27]   sizes 768: raw 41082880 B, seed 770048 B, B1 5877760 B, B4 5144576 B, ctstore 13701120 B
+[2026-12-06 19:51:27] === set 768: load phase pinned to cpu 2
+[2026-12-06 19:51:34]   load 768 raw: failures 0, median read+decode 0.024 ms, median full 0.125 ms
+[2026-12-06 19:51:45]   load 768 seed: failures 0, median read+decode 0.106 ms, median full 0.206 ms
+[2026-12-06 19:51:56]   load 768 B1: failures 0, median read+decode 0.106 ms, median full 0.205 ms
+[2026-12-06 19:53:50]   load 768 B4: failures 0, median read+decode 2.158 ms, median full 2.260 ms
+[2026-12-06 19:53:50] === set 1024: build store
+[2026-12-06 19:53:58]   sizes 1024: raw 41082880 B, seed 770048 B, B1 6856704 B, B4 6856704 B, ctstore 20545536 B
+[2026-12-06 19:53:58] === set 1024: load phase pinned to cpu 2
+[2026-12-06 19:54:08]   load 1024 raw: failures 0, median read+decode 0.024 ms, median full 0.177 ms
+[2026-12-06 19:54:25]   load 1024 seed: failures 0, median read+decode 0.156 ms, median full 0.307 ms
+[2026-12-06 19:54:41]   load 1024 B1: failures 0, median read+decode 0.156 ms, median full 0.307 ms
+[2026-12-06 19:58:13]   load 1024 B4: failures 0, median read+decode 4.050 ms, median full 4.210 ms
+[2026-12-06 19:58:13] === set 640: build store
+[2026-12-06 19:58:52]   sizes 640: raw 204922880 B, F_RPAD_m2 46936064 B, ctstore 102465536 B
+[2026-12-06 19:58:52] === set 640: load phase pinned to cpu 2
+[2026-12-06 20:03:46]   load 640 raw: failures 0, median read+decode 0.046 ms, median full 5.699 ms
+[2026-12-06 20:13:50]   load 640 F_RPAD_m2: failures 0, median read+decode 5.910 ms, median full 11.888 ms
+[2026-12-06 20:13:51] === set 976: build store
+[2026-12-06 20:15:11]   sizes 976: raw 327802880 B, F_RPAD_m2 82042880 B, ctstore 163962880 B
+[2026-12-06 20:15:11] === set 976: load phase pinned to cpu 2
+[2026-12-06 20:26:06]   load 976 raw: failures 0, median read+decode 0.063 ms, median full 13.120 ms
+[2026-12-06 20:48:48]   load 976 F_RPAD_m2: failures 0, median read+decode 13.435 ms, median full 26.482 ms
+[2026-12-06 20:48:48] === set 1344: build store
+[2026-12-06 20:51:19]   sizes 1344: raw 450682880 B, F_RPAD_m2 82071552 B, ctstore 218501120 B
+[2026-12-06 20:51:19] === set 1344: load phase pinned to cpu 2
+[2026-12-06 21:12:01]   load 1344 raw: failures 0, median read+decode 0.091 ms, median full 24.176 ms
+[2026-12-06 21:52:42]   load 1344 F_RPAD_m2: failures 0, median read+decode 23.985 ms, median full 47.810 ms
+[2026-12-06 21:52:42] === manifest
+[2026-12-06 21:52:43] E11 orchestration finished; run e11_analyse.py next

@@ -5,7 +5,7 @@ ML-DSA (FIPS 204) and FrodoKEM. The repository contains:
 
 - the codecs, as a Python reference implementation and an optimized C implementation;
 - a constant-time ML-KEM decoder;
-- ten experiment campaigns (E1–E10), most of them with pre-registered protocols;
+- eleven experiment campaigns (E1–E11), most of them with pre-registered protocols;
 - all raw measurements, with SHA-256 manifests;
 - theory notes with full proofs.
 
@@ -90,6 +90,7 @@ Sec. 2c). Fixed-length codes leak nothing.
 | E8 | 11 codecs × 100,000 keys × 2 sets (ML-KEM-768/1024); C/Python byte identity | 0 reconstruction failures, 0 escapes |
 | E9 | 20,000 keys × 3 FrodoKEM sets; official FrodoKEM KAT 3 × 100/100 (key generation and record round trip) | 0 failures |
 | E9 / E10 | constant-time decoder vs reference, bit-exact: 39,250 + 39,250 checks per build | 0 failures |
+| E11 | SQLite key store: 10,000 keys × 5 sets, every stored key loaded, decoded and used to decapsulate (140,000 loads) | 0 failures |
 
 ### 3.4 Cost
 
@@ -120,6 +121,40 @@ compiled into the `DIV` instruction on secret data, while `-O2` produced none. T
 masked correction. A static scan finds no `DIV`/`IDIV` in the -O2, -O3 or -Os builds. Constant-time properties of C code must be checked
 for every compiler setting.
 
+### 3.6 End-to-end key store (E11)
+
+10,000 keys per set were stored in SQLite (default 4,096-byte pages, one BLOB per key, `VACUUM` before measuring). Every key was then
+read, decoded and used to decapsulate a stored ciphertext on the pinned P-core (per-key median of 5 repetitions). Pre-registered
+verdict: **A-SUCCESS** (0 failures; ≥ 70% fewer database bytes per key; ML-KEM-768 B4 load ≤ 10 ms).
+
+| Set | Variant | Record [B] | Database [B/key] | vs raw | Read + decode [ms] | + decapsulation [ms] |
+|---|---|---:|---:|---:|---:|---:|
+| ML-KEM-768 | raw | 2,400 | 4,108.3 | — | 0.02 | 0.12 |
+| | seed (reference) | 64 | 77.0 | −98.1% | 0.11 | 0.21 |
+| | B1 | 513 | 587.8 | −85.7% | 0.11 | 0.21 |
+| | B4 (constant-time decoder) | 462.6 | 514.5 | −87.5% | 2.16 | 2.26 |
+| ML-KEM-1024 | raw | 3,168 | 4,108.3 | — | 0.02 | 0.18 |
+| | seed (reference) | 64 | 77.0 | −98.1% | 0.16 | 0.31 |
+| | B1 | 663 | 685.7 | −83.3% | 0.16 | 0.31 |
+| | B4 (constant-time decoder) | 594.3 | 685.7 | −83.3% | 4.05 | 4.21 |
+| FrodoKEM-640 | raw | 19,888 | 20,492.3 | — | 0.05 | 5.70 |
+| | F_RPAD_m2 | 4,609.7 | 4,693.6 | −77.1% | 5.91 | 11.89 |
+| FrodoKEM-976 | raw | 31,296 | 32,780.3 | — | 0.06 | 13.12 |
+| | F_RPAD_m2 | 6,460.1 | 8,204.3 | −75.0% | 13.44 | 26.48 |
+| FrodoKEM-1344 | raw | 43,088 | 45,068.3 | — | 0.09 | 24.18 |
+| | F_RPAD_m2 | 6,997.1 | 8,207.2 | −81.8% | 23.99 | 47.81 |
+
+What the store adds on top of the record size (reported, not hidden):
+- A raw ML-KEM key fills a whole 4 KiB page, so the saving on disk (83–88%) is larger than the saving of the record (79–81%).
+- **On ML-KEM-1024, B4 and B1 cost the same on disk**: six records fit on a page either way. There the fixed-length B1 is the better
+  choice (no length leakage, 0.16 ms instead of 4.05 ms to load). On ML-KEM-768, B4 still saves 73.3 B per key over B1.
+- FrodoKEM records are larger than the page payload limit (4,061 B) and use an overflow page; FrodoKEM-976 and -1344 therefore cost
+  about two pages per key.
+
+The decapsulation routines used here (`12_Optimized_Implementation/src/e11.c`) were added for this benchmark only. They reproduced the
+official FrodoKEM KAT ciphertexts and shared keys (3 × 100/100) and agreed with kyber-py on 50 ML-KEM keys per set, including implicit
+rejection, but they are **not** constant time. Details: `17_Processed_Results/E11_summary.md`.
+
 ## 4. Experiment index
 
 | ID | Question | Outcome | Details |
@@ -135,6 +170,7 @@ for every compiler setting.
 | E8 | B4 vs matched padded rANS (R-PAD), m = 2 and 4 | **FULL SUCCESS** (pre-registered) | `17_Processed_Results/E8_summary.md`, `E8_post_hoc_notes.md` |
 | E9 | FrodoKEM compression + constant-time B4 decoder | **F-SUCCESS + CT-SUCCESS** | `17_Processed_Results/E9_summary.md`, `E9_post_hoc_notes.md` |
 | E10 | Constant-time decoder on a second micro-architecture and three compiler levels | **P-SUCCESS** | `17_Processed_Results/E10_summary.md` |
+| E11 | End-to-end key store (SQLite): disk space, load cost, decapsulation of every loaded key | **A-SUCCESS** | `17_Processed_Results/E11_summary.md` |
 
 **Negative and unexpected results are kept:**
 - **Hypothesis H2 falsified for ML-DSA-65.** brotli-11 saves 5.51% there.
@@ -143,6 +179,7 @@ for every compiler setting.
 - **E9 attempt 1.** It stopped at its correctness gate because of a bug, which was then fixed; its data are in `16_Raw_Results/E9_attempt1_gateF_failed/`.
 - **E9 run 2.** Its dudect stage did not execute because of an argument check; it was completed separately.
 - **E8 class-frequency tests.** Two tests of the reference code B3R were rejected by a floating-point artefact of the analysis script.
+- **E11 page granularity.** In SQLite the two-length B4 code gave no space advantage over B1 for ML-KEM-1024.
 
 The post-hoc notes document every case.
 
@@ -178,6 +215,7 @@ API for thread pinning).
 ```
 powershell -File 12_Optimized_Implementation/build.ps1 -Gcc <path to gcc>        # B1 codec, self-tests, E3/E4 harnesses
 powershell -File 12_Optimized_Implementation/build_e10.ps1 -Gcc <path to gcc>    # B4, constant-time B4, FrodoKEM; -O2/-O3/-Os
+powershell -File 12_Optimized_Implementation/build_e11.ps1 -Gcc <path to gcc>    # E11 key-store harness DLL (ctypes)
 ```
 The record formats are specified in [`12_Optimized_Implementation/FORMAT_B4_RPAD.md`](12_Optimized_Implementation/FORMAT_B4_RPAD.md).
 
@@ -192,8 +230,8 @@ See [`docs/REPRODUCING.md`](docs/REPRODUCING.md).
 | `12_Optimized_Implementation/` | C sources (`src/`), build scripts, measured binaries with `BUILD_INFO`, archived pre-hardening sources |
 | `18_Correctness_Validation/` | test suite, independent oracle, test-vector generator |
 | `14_Datasets/D2_NIST_ACVP/` | official NIST ACVP keyGen vectors used in E1 |
-| `15_Experiments/` | protocols (`E8/E9/E10_protocol.md`), orchestration and analysis scripts, launchers |
-| `16_Raw_Results/` | raw outputs of E1–E10 with manifests |
+| `15_Experiments/` | protocols (`E8/E9/E10/E11_protocol.md`), orchestration and analysis scripts, launchers |
+| `16_Raw_Results/` | raw outputs of E1–E11 with manifests |
 | `17_Processed_Results/` | analysis outputs (`*_summary.md`, `*_results.json`, post-hoc notes) |
 | `20_Ablation_Study/` | E6 ablation data |
 | `05_Mathematical_Adaptation/` | exact computations: type classes, thresholds, rate–leakage numerics |
@@ -205,13 +243,16 @@ See [`docs/REPRODUCING.md`](docs/REPRODUCING.md).
 
 - **Use the seed when you have it.** A 32–64-byte seed is always smaller than any record here.
 - **Constant time.** Only the B4 body decoder (`b4ct`) is designed and tested to be constant time, within a public length class. The B1
-  decoder showed no timing leakage in E4. The reference B4 decoder, R-PAD and the FrodoKEM codec are **not** constant time.
+  decoder showed no timing leakage in E4. The reference B4 decoder, R-PAD, the FrodoKEM codec and the decapsulation routines of the
+  E11 harness are **not** constant time.
 - **Evidence.** The timing evidence is statistical (dudect) on one vendor (Intel, two micro-architectures) and one compiler (gcc).
   Power and electromagnetic leakage and masking are out of scope.
 - **Keys in this repository.** All keys are deterministic research keys derived from public master strings. No operational key is
   included.
 - **Omitted files.** The official FrodoKEM KAT files (`PQCkemKAT_*_shake.rsp`) and raw FrodoKEM key dumps are omitted; they are
-  reproducible (see `docs/REPRODUCING.md`). Their hashes are kept in the manifests.
+  reproducible (see `docs/REPRODUCING.md`). Their hashes are kept in the manifests. The SQLite databases of E11 (`16_Raw_Results/E11/work/`,
+  about 240 MB) are omitted for the same reason; `sizes.json` keeps their sizes, and the raw-variant databases were deleted after
+  measurement as fixed in the protocol, with their SHA-256 recorded.
 
 ## 9. License
 

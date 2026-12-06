@@ -30,12 +30,26 @@ def put(key, value, fmt, source):
     vals[key] = {"value": value, "text": fmt.format(value) if not isinstance(fmt, str) or "{" in fmt else fmt, "source": source}
 
 
+def group(s):
+    """same style as the hand-typed numbers of the text: no separator up to 4 integer digits, thin spaces from 5 digits on"""
+    neg = s.startswith("-")
+    s = s.lstrip("-")
+    ip, _, fp = s.partition(".")
+    if len(ip) >= 5:
+        parts = []
+        while ip:
+            parts.insert(0, ip[-3:])
+            ip = ip[:-3]
+        ip = "\\,".join(parts)
+    return ("\\ensuremath{-}" if neg else "") + ip + ("." + fp if fp else "")
+
+
 def f(key, value, nd, source):
-    vals[key] = {"value": value, "text": f"{value:,.{nd}f}".replace(",", "{,}").replace("-", "\\ensuremath{-}"), "source": source}
+    vals[key] = {"value": value, "text": group(f"{value:.{nd}f}"), "source": source}
 
 
 def i(key, value, source):
-    vals[key] = {"value": value, "text": f"{int(value):,}".replace(",", "{,}"), "source": source}
+    vals[key] = {"value": value, "text": group(f"{int(value)}"), "source": source}
 
 
 # exact CBD(eta=2) entropy per coefficient
@@ -105,6 +119,28 @@ for t, (name, N, std) in MLKEM.items():
         f(f"k{t}.e9.t.{im}", cc["dudect"][im]["max_abs_t"], 2, f"E9_results.json C/{t}/dudect/{im}")
         i(f"k{t}.e9.n.{im}", int(cc["dudect"][im]["meta"]["n"]), "E9 dudect meta")
     i(f"k{t}.e9.bodylen", int(cc["dudect"]["ct"]["meta"]["body_len"]), "E9 dudect meta")
+
+for t in ("768", "1024"):
+    i(f"k{t}.B1.int", round(vals[f"k{t}.B1.mean"]["value"]), "E8 B1 fixed length")
+f("k768.d.own.abs", abs(vals["k768.d.ownm2"]["value"]), 2, "derived")
+f("k768.b4.vsB1", vals["k768.B1.mean"]["value"] - vals["k768.b4.mean"]["value"], 1, "derived")
+for t in ("768", "1024"):
+    i(f"k{t}.B3R.int", round(vals[f"k{t}.B3R.mean"]["value"]), "E8 B3R (optimal fixed length)")
+f("tsc.ghz", E8["sets"]["ML-KEM-768"]["timing"]["tsc_hz"] / 1e9, 3, "E8_results.json timing tsc_hz")
+
+# normalized excess D = (E L - nH)/sqrt(nV) of the evaluated B4 codes (rate-leakage plane)
+for t, N in (("768", 1536), ("1024", 2048)):
+    f(f"k{t}.D", vals[f"k{t}.t6.excessbits"]["value"] / math.sqrt(N * T6["V_cbd2"]), 2, "derived")
+
+# fixed-length B1 code for ML-DSA (E2, 1000 keys) and ML-KEM-512
+for name, tag in (("ML-DSA-44", "d44"), ("ML-DSA-65", "d65"), ("ML-DSA-87", "d87"), ("ML-KEM-512", "k512")):
+    meth = E2["results"][name]["priv"]["methods"]
+    i(f"{tag}.std", E2["results"][name]["priv"]["standard_bytes"], "e2_baselines.json")
+    i(f"{tag}.B1", meth["RRC-B1"]["mean"], "e2_baselines.json")
+    generic = {k: v for k, v in meth.items() if not k.startswith(("transform", "RRC"))}
+    best = max(generic.values(), key=lambda v: v["savings_percent_mean"])
+    f(f"{tag}.generic.saving", best["savings_percent_mean"], 2, "e2_baselines.json")
+    f(f"{tag}.B1.red", 100 * (1 - meth["RRC-B1"]["mean"] / E2["results"][name]["priv"]["standard_bytes"]), 1, "derived")
 
 f("k.HJ.min", min(vals["k768.HJ"]["value"], vals["k1024.HJ"]["value"]), 4, "derived")
 f("k.HJ.max", max(vals["k768.HJ"]["value"], vals["k1024.HJ"]["value"]), 4, "derived")
@@ -185,6 +221,43 @@ f("e10.ratio.max", max(rv), 2, "E10 derived")
 i("e10.configs", len(ct_t), "E10 derived")
 put("e10.cpuP", E10["cpus"]["P"], "{}", "E10_results.json cpus")
 put("e10.cpuE", E10["cpus"]["E"], "{}", "E10_results.json cpus")
+
+# E11: end-to-end key store (SQLite), 10 000 keys per set
+E11 = load("17_Processed_Results/E11_results.json")
+put("e11.verdict", E11["verdict"], E11["verdict"], "E11_results.json")
+loads, fails, judged_kem, judged_fr = 0, 0, [], []
+for s, vs in E11["results"].items():
+    for v, r in vs.items():
+        tag = "FRPAD" if v == "F_RPAD_m2" else v
+        src = f"E11_results.json results/{s}/{v}"
+        loads += r["keys"]
+        fails += r["failures"]
+        f(f"e11.{s}.{tag}.bpk", r["db_bytes_per_key"], 1, src)
+        f(f"e11.{s}.{tag}.rec", r["mean_record_bytes"], 1, src)
+        f(f"e11.{s}.{tag}.red", 100 * r["reduction_vs_raw"], 1, src)
+        f(f"e11.{s}.{tag}.rd", r["read_decode_ms_median"], 2, src)
+        f(f"e11.{s}.{tag}.full", r["full_ms_median"], 2, src)
+        i(f"e11.{s}.{tag}.kpm", round(r["keys_per_MiB"]), src)
+        i(f"e11.{s}.{tag}.fail", r["failures"], src)
+        if v in ("B1", "B4"):
+            judged_kem.append(100 * r["reduction_vs_raw"])
+        if v == "F_RPAD_m2":
+            judged_fr.append(100 * r["reduction_vs_raw"])
+    i(f"e11.{s}.keys", vs["raw"]["keys"], "E11_results.json")
+i("e11.keys", E11["results"]["768"]["raw"]["keys"], "E11_results.json")
+i("e11.loads", loads, "E11 derived: keys x variants")
+i("e11.fail", fails, "E11 derived")
+i("e11.page", E11["results"]["768"]["raw"]["page_size"], "E11_results.json page_size")
+f("e11.red.kem.min", min(judged_kem), 1, "E11 derived")
+f("e11.red.kem.max", max(judged_kem), 1, "E11 derived")
+f("e11.red.fr.min", min(judged_fr), 1, "E11 derived")
+f("e11.red.fr.max", max(judged_fr), 1, "E11 derived")
+f("e11.red.min", min(judged_kem + judged_fr), 1, "E11 derived")
+f("e11.red.max", max(judged_kem + judged_fr), 1, "E11 derived")
+f("e11.768.b4vsb1", E11["results"]["768"]["B1"]["db_bytes_per_key"] - E11["results"]["768"]["B4"]["db_bytes_per_key"], 1, "E11 derived")
+for s, std in (("768", 2400), ("1024", 3168)):
+    f(f"e11.{s}.B4.recred", 100 * (1 - E11["results"][s]["B4"]["mean_record_bytes"] / std), 1, "E11 derived: record-level reduction")
+    f(f"e11.{s}.raw.slack", E11["results"][s]["raw"]["db_bytes_per_key"] - std, 0, "E11 derived: page slack of a raw key")
 
 # global ranges used in abstract / highlights
 red = [vals[k]["value"] for k in ("k768.b4.red", "k1024.b4.red", "f640.rpad.red", "f976.rpad.red", "f1344.rpad.red")]

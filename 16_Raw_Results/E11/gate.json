@@ -1,0 +1,50 @@
+{
+ "frodo_kat_640": {
+  "entries": 100,
+  "pk": 100,
+  "sk": 100,
+  "ct": 100,
+  "ss_enc": 100,
+  "ss_dec": 100,
+  "passed": true
+ },
+ "frodo_kat_976": {
+  "entries": 100,
+  "pk": 100,
+  "sk": 100,
+  "ct": 100,
+  "ss_enc": 100,
+  "ss_dec": 100,
+  "passed": true
+ },
+ "frodo_kat_1344": {
+  "entries": 100,
+  "pk": 100,
+  "sk": 100,
+  "ct": 100,
+  "ss_enc": 100,
+  "ss_dec": 100,
+  "passed": true
+ },
+ "mlkem_768": {
+  "keygen": 0,
+  "decaps": 0,
+  "decaps_vs_kyberpy": 0,
+  "implicit_rejection": 0,
+  "B1_roundtrip": 0,
+  "B4_roundtrip": 0,
+  "keys": 50,
+  "passed": true
+ },
+ "mlkem_1024": {
+  "keygen": 0,
+  "decaps": 0,
+  "decaps_vs_kyberpy": 0,
+  "implicit_rejection": 0,
+  "B1_roundtrip": 0,
+  "B4_roundtrip": 0,
+  "keys": 50,
+  "passed": true
+ },
+ "passed": true
+}

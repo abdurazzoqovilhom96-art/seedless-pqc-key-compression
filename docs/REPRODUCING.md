@@ -44,10 +44,10 @@ The scripts `15_Experiments/e2_baselines.py`, `e3_latency_reference.py`, `e5_top
 harnesses `rrc_bench.exe` (E3) and `rrc_ctest.exe` (E4), document their arguments in their headers. `analyse_e3_e4.py` reproduces the
 E3/E4 tables.
 
-## 4. Pre-registered campaigns (E8, E9, E10)
+## 4. Pre-registered campaigns (E8, E9, E10, E11)
 
-Each campaign has a frozen protocol (`15_Experiments/E8_protocol.md`, `E9_protocol.md`, `E10_protocol.md`), an orchestrator
-(`e8_run.py`, `e9_run.py`, `e10_run.py`) and an analysis script (`e*_analyse.py`). The analysis checks the SHA-256 of the protocol and
+Each campaign has a frozen protocol (`15_Experiments/E8_protocol.md`, `E9_protocol.md`, `E10_protocol.md`, `E11_protocol.md`), an
+orchestrator (`e8_run.py`, `e9_run.py`, `e10_run.py`, `e11_run.py`) and an analysis script (`e*_analyse.py`). The analysis checks the SHA-256 of the protocol and
 of itself against the frozen configuration and reports INVALID on any change.
 
 Before re-running a campaign, note the following:
@@ -55,7 +55,7 @@ Before re-running a campaign, note the following:
 1. **Approval guard.** The orchestrators refuse to run unless the corresponding row is marked APPROVED in
    `00_Research_Management/APPROVAL_RECORD.md`. This is the research-governance mechanism used during the study. The file in this
    repository is a minimal re-run version that marks the campaigns as approved for replication.
-2. **No overwriting.** The orchestrators refuse to overwrite existing results. Move the committed `16_Raw_Results/E8|E9|E10` folders
+2. **No overwriting.** The orchestrators refuse to overwrite existing results. Move the committed `16_Raw_Results/E8|E9|E10|E11` folders
    aside first. Keep them: they are the reference for comparison.
 3. **Official FrodoKEM KAT files (E9).** The files `PQCkemKAT_19888_shake.rsp`, `PQCkemKAT_31296_shake.rsp` and
    `PQCkemKAT_43088_shake.rsp` are not redistributed here. `e9_run.py` downloads them from the official repository
@@ -63,10 +63,17 @@ Before re-running a campaign, note the following:
    `16_Raw_Results/E9/kat_files.json`.
 4. **Raw FrodoKEM key dumps** (`16_Raw_Results/E9/rawsk_*.bin`, used for the generic-compressor comparison) are omitted because of
    their size. They are regenerated deterministically by the E9 orchestrator.
-5. **Duration** (on the machine above): E8 about 1–2 h, E9 about 1 h plus 25 min for the dudect stage, E10 about 3 h. The launchers
-   `run_E9.cmd` and `run_E10.cmd` start the campaigns in a separate console window.
+5. **Duration** (on the machine above): E8 about 1–2 h, E9 about 1 h plus 25 min for the dudect stage, E10 about 3 h, E11 about
+   2 h. The launchers `run_E9.cmd`, `run_E10.cmd` and `run_E11.cmd` start the campaigns in a separate console window.
+6. **E11 specifics.** Build the harness DLL with `12_Optimized_Implementation/build_e11.ps1 -Gcc <gcc> -Out bin_e11` (the committed
+   `bin_e11/e11.dll` is the measured binary). `15_Experiments/e11_lib.py` loads it through `ctypes`; if Windows cannot find the
+   MinGW runtime, put the MinGW `bin` folder on `PATH` or set `GCC_BIN` in that file. E11 reads the codec configurations
+   `16_Raw_Results/E8/cfg_*.txt` and `16_Raw_Results/E9/fcfg_*.txt` (adjust the absolute table paths in `cfg_*.txt` to your
+   checkout) and the official FrodoKEM KAT files in `16_Raw_Results/E9/kat/` (see point 3). It needs the Python package
+   `kyber-py` (`requirements.txt`) for its gate. The SQLite databases it writes to `16_Raw_Results/E11/work/` (about 240 MB) are not
+   committed.
 
 ## 5. Integrity
 
-Each campaign folder contains `manifest.json` with the SHA-256 of every output file. Files omitted from this repository (point 3–4
-above) are listed in the manifests but not present; all other entries verify.
+Each campaign folder contains `manifest.json` with the SHA-256 of every output file. Files omitted from this repository (points 3, 4
+and 6 above) are listed in the manifests but not present; all other entries verify.
