@@ -53,7 +53,7 @@ All numbers below come from the files in `17_Processed_Results/` and `16_Raw_Res
 | ML-KEM-512 dk | 1,632 | ≈ 0% (expansion) | 425 | — | 363.7 | — |
 | ML-KEM-768 dk | 2,400 | 2,404 | 513 | **462.70** (461 / 511) | 454.9 | 1.72% |
 | ML-KEM-1024 dk | 3,168 | 3,172 | 663 | **594.38** (592 / 660) | 584.8 | 1.63% |
-| ML-DSA-44 sk | 2,560 | −0.16% (expansion) | 663 (joint: 660) | — | — | — |
+| ML-DSA-44 sk | 2,560 | −0.15% (expansion) | 663 (joint: 660) | — | — | — |
 | ML-DSA-65 sk | 4,032 | +5.51% (brotli-11) | 1,184 (joint: 1,181) | — | — | — |
 | ML-DSA-87 sk | 4,896 | +0.58% | 1,185 (joint: 1,180) | — | — | — |
 | FrodoKEM-640 sk | 19,888 | 12,517 | 6,040 (F_B1) | **4,610.31** (−76.8%) | 4,564.2 | 1.01% |
