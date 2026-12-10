@@ -1,0 +1,440 @@
+cbd.H | 2.0306 | exact: CBD eta=2 distribution
+cbd.V | 0.6274 | t6_rate_leakage.json V_cbd2
+k768.std | 2400 | FIPS 203 Table 3
+k768.N | 1536 | 2 k 256 coefficients of (s, e)
+k768.keys | 100\,000 | E8_results.json sets/ML-KEM-768
+k768.entropy | 454.9 | exact entropy of (s, e) + 65-byte header/rho/z (E8 protocol Sec. 1)
+k768.b4.mean | 462.70 | E8_results.json sets/ML-KEM-768/codecs/B4_m2
+k768.b4.cilo | 462.64 | E8_results.json sets/ML-KEM-768
+k768.b4.cihi | 462.75 | E8_results.json sets/ML-KEM-768
+k768.b4.Lshort | 461 | E8_results.json sets/ML-KEM-768
+k768.b4.Llong | 511 | E8_results.json sets/ML-KEM-768
+k768.b4.nlong | 3392 | E8_results.json sets/ML-KEM-768
+k768.b4.plong.model | 0.0345 | E8_results.json sets/ML-KEM-768
+k768.b4.plong.obs | 0.0339 | E8_results.json sets/ML-KEM-768
+k768.b4.fail | 0 | E8_results.json sets/ML-KEM-768
+k768.b4.red | 80.7 | derived: 1 - mean/std
+k768.b4.ratio | 5.19 | derived: std/mean
+k768.b4.excess | 1.72 | derived: mean/entropy - 1
+k768.b4.excessB | 7.81 | derived: mean - entropy
+k768.RPADm2.mean | 466.57 | E8_results.json sets/ML-KEM-768/codecs/RPAD_m2
+k768.B4m4.mean | 457.18 | E8_results.json sets/ML-KEM-768/codecs/B4_m4
+k768.RPADm4.mean | 461.01 | E8_results.json sets/ML-KEM-768/codecs/RPAD_m4
+k768.RPADm3.mean | 462.46 | E8_results.json sets/ML-KEM-768/codecs/RPAD_m3
+k768.B3R.mean | 494.00 | E8_results.json sets/ML-KEM-768/codecs/B3R
+k768.B1.mean | 513.00 | E8_results.json sets/ML-KEM-768/codecs/B1
+k768.d.ownm2 | \ensuremath{-}3.87 | E8_results.json sets/ML-KEM-768/pairs/own_m2
+k768.d.ownm2.lo | \ensuremath{-}3.88 | E8_results.json sets/ML-KEM-768
+k768.d.ownm2.hi | \ensuremath{-}3.86 | E8_results.json sets/ML-KEM-768
+k768.d.sameB4lengthsm2 | \ensuremath{-}8.79 | E8_results.json sets/ML-KEM-768/pairs/same_B4lengths_m2
+k768.d.sameB4lengthsm2.lo | \ensuremath{-}8.91 | E8_results.json sets/ML-KEM-768
+k768.d.sameB4lengthsm2.hi | \ensuremath{-}8.67 | E8_results.json sets/ML-KEM-768
+k768.d.interpretiveB4m2vsRPADm3 | 0.24 | E8_results.json sets/ML-KEM-768/pairs/interpretive_B4m2_vs_RPADm3
+k768.d.interpretiveB4m2vsRPADm3.lo | 0.19 | E8_results.json sets/ML-KEM-768
+k768.d.interpretiveB4m2vsRPADm3.hi | 0.28 | E8_results.json sets/ML-KEM-768
+k768.d.ownm4 | \ensuremath{-}3.83 | E8_results.json sets/ML-KEM-768/pairs/own_m4
+k768.d.ownm4.lo | \ensuremath{-}3.84 | E8_results.json sets/ML-KEM-768
+k768.d.ownm4.hi | \ensuremath{-}3.82 | E8_results.json sets/ML-KEM-768
+k768.time.B4m2 | 0.525 | E8_results.json sets/ML-KEM-768/timing
+k768.time.RPADm2 | 0.084 | E8_results.json sets/ML-KEM-768/timing
+k768.time.B1 | 0.072 | E8_results.json sets/ML-KEM-768/timing
+k768.generic.name | lzma2-raw-9e | e2_baselines.json
+k768.generic.mean | 2404 | e2_baselines.json
+k768.generic.saving | \ensuremath{-}0.17 | e2_baselines.json
+k768.trbrotli.mean | 482.6 | e2_baselines.json
+k768.rans.mean | 458.3 | e5b_rans.json
+k768.HJ | 0.2163 | E8_results.json exact class probabilities of the evaluated B4_m2 code
+k768.t6.product | 2.34 | derived: (mean - entropy) 2^H(J) / sqrt(N V)
+k768.t6.excessbits | 62.5 | derived
+k768.e9.refdec | 0.462 | E9_results.json C/768/cttime
+k768.e9.refdec.p99 | 0.505 | E9_results.json C/768/cttime
+k768.e9.ctdec | 2.104 | E9_results.json C/768/cttime
+k768.e9.ctdec.p99 | 2.269 | E9_results.json C/768/cttime
+k768.e9.ctfulldec | 2.182 | E9_results.json C/768/cttime
+k768.e9.ctfulldec.p99 | 2.348 | E9_results.json C/768/cttime
+k768.e9.ctenc | 1.801 | E9_results.json C/768/cttime
+k768.e9.ctenc.p99 | 1.948 | E9_results.json C/768/cttime
+k768.e9.t.ct | 1.10 | E9_results.json C/768/dudect/ct
+k768.e9.n.ct | 200\,000 | E9 dudect meta
+k768.e9.t.ref | 47.73 | E9_results.json C/768/dudect/ref
+k768.e9.n.ref | 50\,000 | E9 dudect meta
+k768.e9.t.rpad | 816.58 | E9_results.json C/768/dudect/rpad
+k768.e9.n.rpad | 50\,000 | E9 dudect meta
+k768.e9.bodylen | 396 | E9 dudect meta
+k1024.std | 3168 | FIPS 203 Table 3
+k1024.N | 2048 | 2 k 256 coefficients of (s, e)
+k1024.keys | 100\,000 | E8_results.json sets/ML-KEM-1024
+k1024.entropy | 584.8 | exact entropy of (s, e) + 65-byte header/rho/z (E8 protocol Sec. 1)
+k1024.b4.mean | 594.38 | E8_results.json sets/ML-KEM-1024/codecs/B4_m2
+k1024.b4.cilo | 594.31 | E8_results.json sets/ML-KEM-1024
+k1024.b4.cihi | 594.46 | E8_results.json sets/ML-KEM-1024
+k1024.b4.Lshort | 592 | E8_results.json sets/ML-KEM-1024
+k1024.b4.Llong | 660 | E8_results.json sets/ML-KEM-1024
+k1024.b4.nlong | 3507 | E8_results.json sets/ML-KEM-1024
+k1024.b4.plong.model | 0.0349 | E8_results.json sets/ML-KEM-1024
+k1024.b4.plong.obs | 0.0351 | E8_results.json sets/ML-KEM-1024
+k1024.b4.fail | 0 | E8_results.json sets/ML-KEM-1024
+k1024.b4.red | 81.2 | derived: 1 - mean/std
+k1024.b4.ratio | 5.33 | derived: std/mean
+k1024.b4.excess | 1.63 | derived: mean/entropy - 1
+k1024.b4.excessB | 9.54 | derived: mean - entropy
+k1024.RPADm2.mean | 598.27 | E8_results.json sets/ML-KEM-1024/codecs/RPAD_m2
+k1024.B4m4.mean | 587.69 | E8_results.json sets/ML-KEM-1024/codecs/B4_m4
+k1024.RPADm4.mean | 591.55 | E8_results.json sets/ML-KEM-1024/codecs/RPAD_m4
+k1024.RPADm3.mean | 593.27 | E8_results.json sets/ML-KEM-1024/codecs/RPAD_m3
+k1024.B3R.mean | 632.00 | E8_results.json sets/ML-KEM-1024/codecs/B3R
+k1024.B1.mean | 663.00 | E8_results.json sets/ML-KEM-1024/codecs/B1
+k1024.d.ownm2 | \ensuremath{-}3.89 | E8_results.json sets/ML-KEM-1024/pairs/own_m2
+k1024.d.ownm2.lo | \ensuremath{-}3.90 | E8_results.json sets/ML-KEM-1024
+k1024.d.ownm2.hi | \ensuremath{-}3.88 | E8_results.json sets/ML-KEM-1024
+k1024.d.sameB4lengthsm2 | \ensuremath{-}9.72 | E8_results.json sets/ML-KEM-1024/pairs/same_B4lengths_m2
+k1024.d.sameB4lengthsm2.lo | \ensuremath{-}9.87 | E8_results.json sets/ML-KEM-1024
+k1024.d.sameB4lengthsm2.hi | \ensuremath{-}9.58 | E8_results.json sets/ML-KEM-1024
+k1024.d.interpretiveB4m2vsRPADm3 | 1.11 | E8_results.json sets/ML-KEM-1024/pairs/interpretive_B4m2_vs_RPADm3
+k1024.d.interpretiveB4m2vsRPADm3.lo | 1.05 | E8_results.json sets/ML-KEM-1024
+k1024.d.interpretiveB4m2vsRPADm3.hi | 1.18 | E8_results.json sets/ML-KEM-1024
+k1024.d.ownm4 | \ensuremath{-}3.86 | E8_results.json sets/ML-KEM-1024/pairs/own_m4
+k1024.d.ownm4.lo | \ensuremath{-}3.87 | E8_results.json sets/ML-KEM-1024
+k1024.d.ownm4.hi | \ensuremath{-}3.85 | E8_results.json sets/ML-KEM-1024
+k1024.time.B4m2 | 0.913 | E8_results.json sets/ML-KEM-1024/timing
+k1024.time.RPADm2 | 0.136 | E8_results.json sets/ML-KEM-1024/timing
+k1024.time.B1 | 0.120 | E8_results.json sets/ML-KEM-1024/timing
+k1024.generic.name | lzma2-raw-9e | e2_baselines.json
+k1024.generic.mean | 3172 | e2_baselines.json
+k1024.generic.saving | \ensuremath{-}0.13 | e2_baselines.json
+k1024.trbrotli.mean | 618.3 | e2_baselines.json
+k1024.rans.mean | 588.2 | e5b_rans.json
+k1024.HJ | 0.2186 | E8_results.json exact class probabilities of the evaluated B4_m2 code
+k1024.t6.product | 2.48 | derived: (mean - entropy) 2^H(J) / sqrt(N V)
+k1024.t6.excessbits | 76.3 | derived
+k1024.e9.refdec | 0.787 | E9_results.json C/1024/cttime
+k1024.e9.refdec.p99 | 0.877 | E9_results.json C/1024/cttime
+k1024.e9.ctdec | 4.025 | E9_results.json C/1024/cttime
+k1024.e9.ctdec.p99 | 4.351 | E9_results.json C/1024/cttime
+k1024.e9.ctfulldec | 4.113 | E9_results.json C/1024/cttime
+k1024.e9.ctfulldec.p99 | 4.447 | E9_results.json C/1024/cttime
+k1024.e9.ctenc | 3.357 | E9_results.json C/1024/cttime
+k1024.e9.ctenc.p99 | 3.630 | E9_results.json C/1024/cttime
+k1024.e9.t.ct | 1.32 | E9_results.json C/1024/dudect/ct
+k1024.e9.n.ct | 200\,000 | E9 dudect meta
+k1024.e9.t.ref | 53.55 | E9_results.json C/1024/dudect/ref
+k1024.e9.n.ref | 50\,000 | E9 dudect meta
+k1024.e9.t.rpad | 1426.98 | E9_results.json C/1024/dudect/rpad
+k1024.e9.n.rpad | 50\,000 | E9 dudect meta
+k1024.e9.bodylen | 527 | E9 dudect meta
+k768.B1.int | 513 | E8 B1 fixed length
+k1024.B1.int | 663 | E8 B1 fixed length
+k768.d.own.abs | 3.87 | derived
+k768.b4.vsB1 | 50.3 | derived
+k768.B3R.int | 494 | E8 B3R (optimal fixed length)
+k1024.B3R.int | 632 | E8 B3R (optimal fixed length)
+tsc.ghz | 2.496 | E8_results.json timing tsc_hz
+k768.D | 2.01 | derived
+k1024.D | 2.13 | derived
+d44.std | 2560 | e2_baselines.json
+d44.B1 | 663 | e2_baselines.json
+d44.generic.saving | \ensuremath{-}0.15 | e2_baselines.json
+d44.B1.red | 74.1 | derived
+d65.std | 4032 | e2_baselines.json
+d65.B1 | 1184 | e2_baselines.json
+d65.generic.saving | 5.51 | e2_baselines.json
+d65.B1.red | 70.6 | derived
+d87.std | 4896 | e2_baselines.json
+d87.B1 | 1185 | e2_baselines.json
+d87.generic.saving | 0.58 | e2_baselines.json
+d87.B1.red | 75.8 | derived
+k512.std | 1632 | e2_baselines.json
+k512.B1 | 425 | e2_baselines.json
+k512.generic.saving | \ensuremath{-}0.24 | e2_baselines.json
+k512.B1.red | 74.0 | derived
+k.HJ.min | 0.2163 | derived
+k.HJ.max | 0.2186 | derived
+t6.const | 1.5203 | t6_rate_leakage.json constants
+t6.uniform | 2.0664 | t6_rate_leakage.json constants
+k768.ctcheck | 39\,250 | E9 gate
+k1024.ctcheck | 39\,250 | E9 gate
+f640.std | 19\,888 | E9_results.json F/640
+f640.keys | 20\,000 | E9_results.json F/640
+f640.entropy | 4564.2 | E9_results.json F/640
+f640.rpad.mean | 4610.31 | E9_results.json F/640
+f640.rpad.cilo | 4608.55 | E9_results.json F/640
+f640.rpad.cihi | 4612.07 | E9_results.json F/640
+f640.rpad.min | 4599 | E9_results.json F/640
+f640.rpad.max | 6040 | E9_results.json F/640
+f640.rpad.nlong | 157 | E9_results.json F/640
+f640.rpad.fail | 0 | E9_results.json F/640
+f640.rpad.red | 76.82 | E9_results.json F/640
+f640.rpad.ratio | 4.31 | derived
+f640.rpad.excess | 1.01 | E9_results.json F/640
+f640.rans.mean | 4567.67 | E9_results.json F/640
+f640.rans.excess | 0.08 | E9_results.json F/640
+f640.b1.size | 6040 | E9_results.json F/640
+f640.b0.size | 6433 | E9_results.json F/640
+f640.generic.mean | 12\,517 | E9_results.json F/640/generic
+f640.generic.wins | 1000 | E9_results.json F/640
+f640.generic.keys | 1000 | E9_results.json F/640
+f640.header | 33 | E9_results.json F/640
+f640.l1 | 4566 | E9_results.json F/640
+f640.time.enc | 5.62 | E9_results.json F/640/timing_ms
+f640.time.dec | 6.00 | E9_results.json F/640/timing_ms
+f640.chiS.p | 0.783 | E9_results.json F/640
+f640.chiE.p | 0.962 | E9_results.json F/640
+f640.HJ | 0.066 | t6_rate_leakage.json
+f976.std | 31\,296 | E9_results.json F/976
+f976.keys | 20\,000 | E9_results.json F/976
+f976.entropy | 6404.2 | E9_results.json F/976
+f976.rpad.mean | 6458.79 | E9_results.json F/976
+f976.rpad.cilo | 6457.52 | E9_results.json F/976
+f976.rpad.cihi | 6460.07 | E9_results.json F/976
+f976.rpad.min | 6455 | E9_results.json F/976
+f976.rpad.max | 8686 | E9_results.json F/976
+f976.rpad.nlong | 34 | E9_results.json F/976
+f976.rpad.fail | 0 | E9_results.json F/976
+f976.rpad.red | 79.36 | E9_results.json F/976
+f976.rpad.ratio | 4.85 | derived
+f976.rpad.excess | 0.85 | E9_results.json F/976
+f976.rans.mean | 6407.79 | E9_results.json F/976
+f976.rans.excess | 0.06 | E9_results.json F/976
+f976.b1.size | 8686 | E9_results.json F/976
+f976.b0.size | 9801 | E9_results.json F/976
+f976.generic.mean | 19\,749 | E9_results.json F/976/generic
+f976.generic.wins | 1000 | E9_results.json F/976
+f976.generic.keys | 1000 | E9_results.json F/976
+f976.header | 41 | E9_results.json F/976
+f976.l1 | 6414 | E9_results.json F/976
+f976.time.enc | 13.20 | E9_results.json F/976/timing_ms
+f976.time.dec | 13.78 | E9_results.json F/976/timing_ms
+f976.chiS.p | 0.693 | E9_results.json F/976
+f976.chiE.p | 0.617 | E9_results.json F/976
+f976.HJ | 0.018 | t6_rate_leakage.json
+f1344.std | 43\,088 | E9_results.json F/1344
+f1344.keys | 20\,000 | E9_results.json F/1344
+f1344.entropy | 6936.3 | E9_results.json F/1344
+f1344.rpad.mean | 6998.17 | E9_results.json F/1344
+f1344.rpad.cilo | 6996.81 | E9_results.json F/1344
+f1344.rpad.cihi | 6999.52 | E9_results.json F/1344
+f1344.rpad.min | 6995 | E9_results.json F/1344
+f1344.rpad.max | 10\,011 | E9_results.json F/1344
+f1344.rpad.nlong | 21 | E9_results.json F/1344
+f1344.rpad.fail | 0 | E9_results.json F/1344
+f1344.rpad.red | 83.76 | E9_results.json F/1344
+f1344.rpad.ratio | 6.16 | derived
+f1344.rpad.excess | 0.89 | E9_results.json F/1344
+f1344.rans.mean | 6939.71 | E9_results.json F/1344
+f1344.rans.excess | 0.05 | E9_results.json F/1344
+f1344.b1.size | 10\,011 | E9_results.json F/1344
+f1344.b0.size | 10\,801 | E9_results.json F/1344
+f1344.generic.mean | 26\,157 | E9_results.json F/1344/generic
+f1344.generic.wins | 1000 | E9_results.json F/1344
+f1344.generic.keys | 1000 | E9_results.json F/1344
+f1344.header | 49 | E9_results.json F/1344
+f1344.l1 | 6946 | E9_results.json F/1344
+f1344.time.enc | 22.45 | E9_results.json F/1344/timing_ms
+f1344.time.dec | 23.17 | E9_results.json F/1344/timing_ms
+f1344.chiS.p | 0.146 | E9_results.json F/1344
+f1344.chiE.p | 0.615 | E9_results.json F/1344
+f1344.HJ | 0.012 | t6_rate_leakage.json
+e10.O2P.768.ct | 3.22 | E10_results.json configs/O2/P
+e10.O2P.768.ref | 73.90 | E10_results.json configs/O2/P
+e10.O2P.768.rpad | 1007.37 | E10_results.json configs/O2/P
+e10.O2P.768.full | 2.114 | E10_results.json configs/O2/P
+e10.O2P.768.fullp99 | 2.227 | E10_results.json configs/O2/P
+e10.O2P.768.refdec | 0.451 | E10_results.json configs/O2/P
+e10.O2P.1024.ct | 1.87 | E10_results.json configs/O2/P
+e10.O2P.1024.ref | 64.57 | E10_results.json configs/O2/P
+e10.O2P.1024.rpad | 1347.40 | E10_results.json configs/O2/P
+e10.O2P.1024.full | 4.019 | E10_results.json configs/O2/P
+e10.O2P.1024.fullp99 | 4.346 | E10_results.json configs/O2/P
+e10.O2P.1024.refdec | 0.777 | E10_results.json configs/O2/P
+e10.O2E.768.ct | 0.92 | E10_results.json configs/O2/E
+e10.O2E.768.ref | 148.49 | E10_results.json configs/O2/E
+e10.O2E.768.rpad | 514.75 | E10_results.json configs/O2/E
+e10.O2E.768.full | 4.361 | E10_results.json configs/O2/E
+e10.O2E.768.fullp99 | 4.385 | E10_results.json configs/O2/E
+e10.O2E.768.refdec | 0.959 | E10_results.json configs/O2/E
+e10.O2E.1024.ct | 1.05 | E10_results.json configs/O2/E
+e10.O2E.1024.ref | 118.63 | E10_results.json configs/O2/E
+e10.O2E.1024.rpad | 418.55 | E10_results.json configs/O2/E
+e10.O2E.1024.full | 7.762 | E10_results.json configs/O2/E
+e10.O2E.1024.fullp99 | 7.799 | E10_results.json configs/O2/E
+e10.O2E.1024.refdec | 1.624 | E10_results.json configs/O2/E
+e10.O3P.768.ct | 2.36 | E10_results.json configs/O3/P
+e10.O3P.768.ref | 23.10 | E10_results.json configs/O3/P
+e10.O3P.768.full | 1.810 | E10_results.json configs/O3/P
+e10.O3P.768.fullp99 | 1.838 | E10_results.json configs/O3/P
+e10.O3P.768.refdec | 0.462 | E10_results.json configs/O3/P
+e10.O3P.1024.ct | 1.22 | E10_results.json configs/O3/P
+e10.O3P.1024.ref | 86.86 | E10_results.json configs/O3/P
+e10.O3P.1024.full | 3.374 | E10_results.json configs/O3/P
+e10.O3P.1024.fullp99 | 3.594 | E10_results.json configs/O3/P
+e10.O3P.1024.refdec | 0.792 | E10_results.json configs/O3/P
+e10.O3E.768.ct | 1.81 | E10_results.json configs/O3/E
+e10.O3E.768.ref | 144.86 | E10_results.json configs/O3/E
+e10.O3E.768.full | 3.702 | E10_results.json configs/O3/E
+e10.O3E.768.fullp99 | 3.715 | E10_results.json configs/O3/E
+e10.O3E.768.refdec | 0.981 | E10_results.json configs/O3/E
+e10.O3E.1024.ct | 2.47 | E10_results.json configs/O3/E
+e10.O3E.1024.ref | 139.68 | E10_results.json configs/O3/E
+e10.O3E.1024.full | 6.630 | E10_results.json configs/O3/E
+e10.O3E.1024.fullp99 | 6.667 | E10_results.json configs/O3/E
+e10.O3E.1024.refdec | 1.651 | E10_results.json configs/O3/E
+e10.OsP.768.ct | 1.57 | E10_results.json configs/Os/P
+e10.OsP.768.ref | 71.36 | E10_results.json configs/Os/P
+e10.OsP.768.full | 2.552 | E10_results.json configs/Os/P
+e10.OsP.768.fullp99 | 2.665 | E10_results.json configs/Os/P
+e10.OsP.768.refdec | 0.518 | E10_results.json configs/Os/P
+e10.OsP.1024.ct | 0.95 | E10_results.json configs/Os/P
+e10.OsP.1024.ref | 72.76 | E10_results.json configs/Os/P
+e10.OsP.1024.full | 4.666 | E10_results.json configs/Os/P
+e10.OsP.1024.fullp99 | 4.895 | E10_results.json configs/Os/P
+e10.OsP.1024.refdec | 0.872 | E10_results.json configs/Os/P
+e10.OsE.768.ct | 0.91 | E10_results.json configs/Os/E
+e10.OsE.768.ref | 137.02 | E10_results.json configs/Os/E
+e10.OsE.768.full | 4.889 | E10_results.json configs/Os/E
+e10.OsE.768.fullp99 | 4.924 | E10_results.json configs/Os/E
+e10.OsE.768.refdec | 1.095 | E10_results.json configs/Os/E
+e10.OsE.1024.ct | 1.92 | E10_results.json configs/Os/E
+e10.OsE.1024.ref | 129.11 | E10_results.json configs/Os/E
+e10.OsE.1024.full | 8.665 | E10_results.json configs/Os/E
+e10.OsE.1024.fullp99 | 8.690 | E10_results.json configs/Os/E
+e10.OsE.1024.refdec | 1.816 | E10_results.json configs/Os/E
+e10.verdict | P-SUCCESS | E10_results.json
+e10.ct.max | 3.22 | E10 derived
+e10.ct.min | 0.91 | E10 derived
+e10.ref.min | 23.10 | E10 derived
+e10.ref.max | 148.49 | E10 derived
+e10.rpad.min | 418.55 | E10 derived
+e10.rpad.max | 1347.40 | E10 derived
+e10.full768.min | 1.81 | E10 derived
+e10.full768.max | 4.89 | E10 derived
+e10.full1024.min | 3.37 | E10 derived
+e10.full1024.max | 8.66 | E10 derived
+e10.ratio.min | 1.86 | E10 derived
+e10.ratio.max | 2.06 | E10 derived
+e10.configs | 12 | E10 derived
+e10.cpuP | 2 | E10_results.json cpus
+e10.cpuE | 12 | E10_results.json cpus
+e11.verdict | A-SUCCESS | E11_results.json
+e11.768.raw.bpk | 4108.3 | E11_results.json results/768/raw
+e11.768.raw.rec | 2400.0 | E11_results.json results/768/raw
+e11.768.raw.red | 0.0 | E11_results.json results/768/raw
+e11.768.raw.rd | 0.02 | E11_results.json results/768/raw
+e11.768.raw.full | 0.12 | E11_results.json results/768/raw
+e11.768.raw.kpm | 255 | E11_results.json results/768/raw
+e11.768.raw.fail | 0 | E11_results.json results/768/raw
+e11.768.seed.bpk | 77.0 | E11_results.json results/768/seed
+e11.768.seed.rec | 64.0 | E11_results.json results/768/seed
+e11.768.seed.red | 98.1 | E11_results.json results/768/seed
+e11.768.seed.rd | 0.11 | E11_results.json results/768/seed
+e11.768.seed.full | 0.21 | E11_results.json results/768/seed
+e11.768.seed.kpm | 13\,617 | E11_results.json results/768/seed
+e11.768.seed.fail | 0 | E11_results.json results/768/seed
+e11.768.B1.bpk | 587.8 | E11_results.json results/768/B1
+e11.768.B1.rec | 513.0 | E11_results.json results/768/B1
+e11.768.B1.red | 85.7 | E11_results.json results/768/B1
+e11.768.B1.rd | 0.11 | E11_results.json results/768/B1
+e11.768.B1.full | 0.21 | E11_results.json results/768/B1
+e11.768.B1.kpm | 1784 | E11_results.json results/768/B1
+e11.768.B1.fail | 0 | E11_results.json results/768/B1
+e11.768.B4.bpk | 514.5 | E11_results.json results/768/B4
+e11.768.B4.rec | 462.6 | E11_results.json results/768/B4
+e11.768.B4.red | 87.5 | E11_results.json results/768/B4
+e11.768.B4.rd | 2.16 | E11_results.json results/768/B4
+e11.768.B4.full | 2.26 | E11_results.json results/768/B4
+e11.768.B4.kpm | 2038 | E11_results.json results/768/B4
+e11.768.B4.fail | 0 | E11_results.json results/768/B4
+e11.768.keys | 10\,000 | E11_results.json
+e11.1024.raw.bpk | 4108.3 | E11_results.json results/1024/raw
+e11.1024.raw.rec | 3168.0 | E11_results.json results/1024/raw
+e11.1024.raw.red | 0.0 | E11_results.json results/1024/raw
+e11.1024.raw.rd | 0.02 | E11_results.json results/1024/raw
+e11.1024.raw.full | 0.18 | E11_results.json results/1024/raw
+e11.1024.raw.kpm | 255 | E11_results.json results/1024/raw
+e11.1024.raw.fail | 0 | E11_results.json results/1024/raw
+e11.1024.seed.bpk | 77.0 | E11_results.json results/1024/seed
+e11.1024.seed.rec | 64.0 | E11_results.json results/1024/seed
+e11.1024.seed.red | 98.1 | E11_results.json results/1024/seed
+e11.1024.seed.rd | 0.16 | E11_results.json results/1024/seed
+e11.1024.seed.full | 0.31 | E11_results.json results/1024/seed
+e11.1024.seed.kpm | 13\,617 | E11_results.json results/1024/seed
+e11.1024.seed.fail | 0 | E11_results.json results/1024/seed
+e11.1024.B1.bpk | 685.7 | E11_results.json results/1024/B1
+e11.1024.B1.rec | 663.0 | E11_results.json results/1024/B1
+e11.1024.B1.red | 83.3 | E11_results.json results/1024/B1
+e11.1024.B1.rd | 0.16 | E11_results.json results/1024/B1
+e11.1024.B1.full | 0.31 | E11_results.json results/1024/B1
+e11.1024.B1.kpm | 1529 | E11_results.json results/1024/B1
+e11.1024.B1.fail | 0 | E11_results.json results/1024/B1
+e11.1024.B4.bpk | 685.7 | E11_results.json results/1024/B4
+e11.1024.B4.rec | 594.3 | E11_results.json results/1024/B4
+e11.1024.B4.red | 83.3 | E11_results.json results/1024/B4
+e11.1024.B4.rd | 4.05 | E11_results.json results/1024/B4
+e11.1024.B4.full | 4.21 | E11_results.json results/1024/B4
+e11.1024.B4.kpm | 1529 | E11_results.json results/1024/B4
+e11.1024.B4.fail | 0 | E11_results.json results/1024/B4
+e11.1024.keys | 10\,000 | E11_results.json
+e11.640.raw.bpk | 20\,492.3 | E11_results.json results/640/raw
+e11.640.raw.rec | 19\,888.0 | E11_results.json results/640/raw
+e11.640.raw.red | 0.0 | E11_results.json results/640/raw
+e11.640.raw.rd | 0.05 | E11_results.json results/640/raw
+e11.640.raw.full | 5.70 | E11_results.json results/640/raw
+e11.640.raw.kpm | 51 | E11_results.json results/640/raw
+e11.640.raw.fail | 0 | E11_results.json results/640/raw
+e11.640.FRPAD.bpk | 4693.6 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.rec | 4609.7 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.red | 77.1 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.rd | 5.91 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.full | 11.89 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.kpm | 223 | E11_results.json results/640/F_RPAD_m2
+e11.640.FRPAD.fail | 0 | E11_results.json results/640/F_RPAD_m2
+e11.640.keys | 10\,000 | E11_results.json
+e11.976.raw.bpk | 32\,780.3 | E11_results.json results/976/raw
+e11.976.raw.rec | 31\,296.0 | E11_results.json results/976/raw
+e11.976.raw.red | 0.0 | E11_results.json results/976/raw
+e11.976.raw.rd | 0.06 | E11_results.json results/976/raw
+e11.976.raw.full | 13.12 | E11_results.json results/976/raw
+e11.976.raw.kpm | 32 | E11_results.json results/976/raw
+e11.976.raw.fail | 0 | E11_results.json results/976/raw
+e11.976.FRPAD.bpk | 8204.3 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.rec | 6460.1 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.red | 75.0 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.rd | 13.44 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.full | 26.48 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.kpm | 128 | E11_results.json results/976/F_RPAD_m2
+e11.976.FRPAD.fail | 0 | E11_results.json results/976/F_RPAD_m2
+e11.976.keys | 10\,000 | E11_results.json
+e11.1344.raw.bpk | 45\,068.3 | E11_results.json results/1344/raw
+e11.1344.raw.rec | 43\,088.0 | E11_results.json results/1344/raw
+e11.1344.raw.red | 0.0 | E11_results.json results/1344/raw
+e11.1344.raw.rd | 0.09 | E11_results.json results/1344/raw
+e11.1344.raw.full | 24.18 | E11_results.json results/1344/raw
+e11.1344.raw.kpm | 23 | E11_results.json results/1344/raw
+e11.1344.raw.fail | 0 | E11_results.json results/1344/raw
+e11.1344.FRPAD.bpk | 8207.2 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.rec | 6997.1 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.red | 81.8 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.rd | 23.99 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.full | 47.81 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.kpm | 128 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.FRPAD.fail | 0 | E11_results.json results/1344/F_RPAD_m2
+e11.1344.keys | 10\,000 | E11_results.json
+e11.keys | 10\,000 | E11_results.json
+e11.loads | 140\,000 | E11 derived: keys x variants
+e11.fail | 0 | E11 derived
+e11.page | 4096 | E11_results.json page_size
+e11.red.kem.min | 83.3 | E11 derived
+e11.red.kem.max | 87.5 | E11 derived
+e11.red.fr.min | 75.0 | E11 derived
+e11.red.fr.max | 81.8 | E11 derived
+e11.red.min | 75.0 | E11 derived
+e11.red.max | 87.5 | E11 derived
+e11.768.b4vsb1 | 73.3 | E11 derived
+e11.768.B4.recred | 80.7 | E11 derived: record-level reduction
+e11.768.raw.slack | 1708 | E11 derived: page slack of a raw key
+e11.1024.B4.recred | 81.2 | E11 derived: record-level reduction
+e11.1024.raw.slack | 940 | E11 derived: page slack of a raw key
+all.red.min | 76.8 | derived
+all.red.max | 83.8 | derived
+all.excess.min | 0.85 | derived
+all.excess.max | 1.72 | derived
+all.keys | 260\,000 | derived

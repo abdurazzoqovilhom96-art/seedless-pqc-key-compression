@@ -1,0 +1,30 @@
+{
+ "class1": {
+  "key O2 P 768": "NOT_DETECTED",
+  "key O2 P 1024": "NOT_DETECTED",
+  "key O2 E 768": "NOT_DETECTED",
+  "key O2 E 1024": "NOT_DETECTED",
+  "key O3 P 768": "NOT_DETECTED",
+  "key O3 P 1024": "NOT_DETECTED",
+  "key O3 E 768": "NOT_DETECTED",
+  "key O3 E 1024": "NOT_DETECTED",
+  "key Os P 768": "NOT_DETECTED",
+  "key Os P 1024": "NOT_DETECTED",
+  "key Os E 768": "NOT_DETECTED",
+  "key Os E 1024": "NOT_DETECTED",
+  "rank0 O2 P 768": "NOT_DETECTED",
+  "ranktop O2 P 768": "NOT_DETECTED",
+  "invalid O2 P 768": "NOT_DETECTED",
+  "full O2 P 768": "NOT_DETECTED",
+  "rank0 O2 P 1024": "NOT_DETECTED",
+  "ranktop O2 P 1024": "NOT_DETECTED",
+  "invalid O2 P 1024": "NOT_DETECTED",
+  "full O2 P 1024": "NOT_DETECTED"
+ },
+ "radix": {
+  "radix O2 P 768": "LEAK",
+  "radix O2 P 1024": "LEAK"
+ },
+ "class1_summary": "SUPPORTED",
+ "radix_summary": "LEAK_FOUND"
+}

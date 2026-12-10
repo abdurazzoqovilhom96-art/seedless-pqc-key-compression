@@ -1,0 +1,25 @@
+entry | ct max|t| | control max|t| | decision
+key O2 P 768           |   2.03 NOFLAG |  24.15 FLAG   | NOT_DETECTED
+key O2 P 1024          |   1.01 NOFLAG | 124.86 FLAG   | NOT_DETECTED
+key O2 E 768           |   1.56 NOFLAG |  75.13 FLAG   | NOT_DETECTED
+key O2 E 1024          |   0.88 NOFLAG | 418.08 FLAG   | NOT_DETECTED
+key O3 P 768           |   2.07 NOFLAG |  34.08 FLAG   | NOT_DETECTED
+key O3 P 1024          |   2.31 NOFLAG | 250.10 FLAG   | NOT_DETECTED
+key O3 E 768           |   2.07 NOFLAG |  14.41 FLAG   | NOT_DETECTED
+key O3 E 1024          |   1.32 NOFLAG | 440.90 FLAG   | NOT_DETECTED
+key Os P 768           |   1.32 NOFLAG |  60.17 FLAG   | NOT_DETECTED
+key Os P 1024          |   0.77 NOFLAG | 206.95 FLAG   | NOT_DETECTED
+key Os E 768           |   0.68 NOFLAG |  91.33 FLAG   | NOT_DETECTED
+key Os E 1024          |   1.42 NOFLAG | 419.87 FLAG   | NOT_DETECTED
+rank0 O2 P 768         |   1.25 NOFLAG |  24.15 FLAG   | NOT_DETECTED
+ranktop O2 P 768       |   1.34 NOFLAG |  24.15 FLAG   | NOT_DETECTED
+invalid O2 P 768       |   1.98 NOFLAG |  24.15 FLAG   | NOT_DETECTED
+full O2 P 768          |   1.12 NOFLAG |  24.15 FLAG   | NOT_DETECTED
+rank0 O2 P 1024        |   1.16 NOFLAG | 124.86 FLAG   | NOT_DETECTED
+ranktop O2 P 1024      |   1.72 NOFLAG | 124.86 FLAG   | NOT_DETECTED
+invalid O2 P 1024      |   1.88 NOFLAG | 124.86 FLAG   | NOT_DETECTED
+full O2 P 1024         |   1.33 NOFLAG | 124.86 FLAG   | NOT_DETECTED
+radix O2 P 768         |  10.85 FLAG   |   9.22 FLAG   | LEAK
+radix O2 P 1024        |   5.34 FLAG   |  25.13 FLAG   | LEAK
+class-1 summary: SUPPORTED
+radix summary: LEAK_FOUND

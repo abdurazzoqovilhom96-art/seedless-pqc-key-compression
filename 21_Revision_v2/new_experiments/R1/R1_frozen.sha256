@@ -1,0 +1,9 @@
+b0ae0ec611476e75345126cb7da97373750191f359b5b264812e4c3773e785ad *R1_protocol.md
+ae753f225cd20b12f49150fdd733f3365baee7867c808e246fc6cbe9f4e3f5e2 *r1.c
+0e8518908cddd9cc33660458192a47da642f805a5f64a82262a9080a4e522115 *r1_analyse.py
+892973306667ae288ffe0b9d82834521251c27eec59a1c07f0ab746030b4c4ae *r1.exe
+b63ffefa936e7bfc35d67cc8338eaa40ae94b6d1d976f82e5c9a04582064bf7d *../../../25_GitHub_Repository/seedless-pqc-key-compression/12_Optimized_Implementation/src/b4ct.c
+c53e63f762bc9194f12b6e5d2a366143bf292b9b8a284bda666994fe8d380dfb *../../../25_GitHub_Repository/seedless-pqc-key-compression/16_Raw_Results/E8/tables/b4_768_396.bin
+7e1e86dc343e37a0d0d7d3459c635f165e1b7b5c10ea2898eeddbf1dcacc66ac *../../../25_GitHub_Repository/seedless-pqc-key-compression/16_Raw_Results/E8/tables/b4_1024_527.bin
+2026-12-09T13:40:32+05:00
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0

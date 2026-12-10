@@ -1,0 +1,75 @@
+2026-12-09T19:34:09+05:00
+r1c ML-KEM-768 key ct seed=101: n=100000 unexpected=0
+O2 P 768 key ct seed=101 exit=0 2026-12-09T19:38:00+05:00
+r1c ML-KEM-768 key ref seed=102: n=100000 unexpected=0
+O2 P 768 key ref seed=102 exit=0 2026-12-09T19:38:53+05:00
+r1c ML-KEM-1024 key ct seed=103: n=100000 unexpected=0
+O2 P 1024 key ct seed=103 exit=0 2026-12-09T19:45:45+05:00
+r1c ML-KEM-1024 key ref seed=104: n=100000 unexpected=0
+O2 P 1024 key ref seed=104 exit=0 2026-12-09T19:47:29+05:00
+r1c ML-KEM-768 key ct seed=105: n=100000 unexpected=0
+O2 E 768 key ct seed=105 exit=0 2026-12-09T19:54:52+05:00
+r1c ML-KEM-768 key ref seed=106: n=100000 unexpected=0
+O2 E 768 key ref seed=106 exit=0 2026-12-09T19:56:36+05:00
+r1c ML-KEM-1024 key ct seed=107: n=100000 unexpected=0
+O2 E 1024 key ct seed=107 exit=0 2026-12-09T20:09:33+05:00
+r1c ML-KEM-1024 key ref seed=108: n=100000 unexpected=0
+O2 E 1024 key ref seed=108 exit=0 2026-12-09T20:12:28+05:00
+r1c ML-KEM-768 key ct seed=109: n=100000 unexpected=0
+O3 P 768 key ct seed=109 exit=0 2026-12-09T20:15:33+05:00
+r1c ML-KEM-768 key ref seed=110: n=100000 unexpected=0
+O3 P 768 key ref seed=110 exit=0 2026-12-09T20:16:26+05:00
+r1c ML-KEM-1024 key ct seed=111: n=100000 unexpected=0
+O3 P 1024 key ct seed=111 exit=0 2026-12-09T20:22:02+05:00
+r1c ML-KEM-1024 key ref seed=112: n=100000 unexpected=0
+O3 P 1024 key ref seed=112 exit=0 2026-12-09T20:23:32+05:00
+r1c ML-KEM-768 key ct seed=113: n=100000 unexpected=0
+O3 E 768 key ct seed=113 exit=0 2026-12-09T20:29:45+05:00
+r1c ML-KEM-768 key ref seed=114: n=100000 unexpected=0
+O3 E 768 key ref seed=114 exit=0 2026-12-09T20:31:31+05:00
+r1c ML-KEM-1024 key ct seed=115: n=100000 unexpected=0
+O3 E 1024 key ct seed=115 exit=0 2026-12-09T20:42:35+05:00
+r1c ML-KEM-1024 key ref seed=116: n=100000 unexpected=0
+O3 E 1024 key ref seed=116 exit=0 2026-12-09T20:45:31+05:00
+r1c ML-KEM-768 key ct seed=117: n=100000 unexpected=0
+Os P 768 key ct seed=117 exit=0 2026-12-09T20:49:40+05:00
+r1c ML-KEM-768 key ref seed=118: n=100000 unexpected=0
+Os P 768 key ref seed=118 exit=0 2026-12-09T20:50:42+05:00
+r1c ML-KEM-1024 key ct seed=119: n=100000 unexpected=0
+Os P 1024 key ct seed=119 exit=0 2026-12-09T20:58:22+05:00
+r1c ML-KEM-1024 key ref seed=120: n=100000 unexpected=0
+Os P 1024 key ref seed=120 exit=0 2026-12-09T21:00:06+05:00
+r1c ML-KEM-768 key ct seed=121: n=100000 unexpected=0
+Os E 768 key ct seed=121 exit=0 2026-12-09T21:08:01+05:00
+r1c ML-KEM-768 key ref seed=122: n=100000 unexpected=0
+Os E 768 key ref seed=122 exit=0 2026-12-09T21:10:02+05:00
+r1c ML-KEM-1024 key ct seed=123: n=100000 unexpected=0
+Os E 1024 key ct seed=123 exit=0 2026-12-09T21:23:57+05:00
+r1c ML-KEM-1024 key ref seed=124: n=100000 unexpected=0
+Os E 1024 key ref seed=124 exit=0 2026-12-09T21:27:16+05:00
+r1c ML-KEM-768 rank0 ct seed=125: n=100000 unexpected=0
+O2 P 768 rank0 ct seed=125 exit=0 2026-12-09T21:30:52+05:00
+r1c ML-KEM-768 ranktop ct seed=126: n=100000 unexpected=0
+O2 P 768 ranktop ct seed=126 exit=0 2026-12-09T21:34:29+05:00
+r1c ML-KEM-768 invalid ct seed=127: n=100000 unexpected=0
+O2 P 768 invalid ct seed=127 exit=0 2026-12-09T21:38:02+05:00
+r1c ML-KEM-768 full ct seed=128: n=100000 unexpected=0
+O2 P 768 full ct seed=128 exit=0 2026-12-09T21:41:43+05:00
+r1c ML-KEM-1024 rank0 ct seed=129: n=100000 unexpected=0
+O2 P 1024 rank0 ct seed=129 exit=0 2026-12-09T21:48:15+05:00
+r1c ML-KEM-1024 ranktop ct seed=130: n=100000 unexpected=0
+O2 P 1024 ranktop ct seed=130 exit=0 2026-12-09T21:54:48+05:00
+r1c ML-KEM-1024 invalid ct seed=131: n=100000 unexpected=0
+O2 P 1024 invalid ct seed=131 exit=0 2026-12-09T22:01:18+05:00
+r1c ML-KEM-1024 full ct seed=132: n=100000 unexpected=0
+O2 P 1024 full ct seed=132 exit=0 2026-12-09T22:08:01+05:00
+r1c ML-KEM-768 radix ct seed=133: n=200000 unexpected=0
+O2 P 768 radix ct seed=133 exit=0 2026-12-09T22:10:42+05:00
+r1c ML-KEM-768 radix ref seed=134: n=200000 unexpected=0
+O2 P 768 radix ref seed=134 exit=0 2026-12-09T22:13:17+05:00
+r1c ML-KEM-1024 radix ct seed=135: n=200000 unexpected=0
+O2 P 1024 radix ct seed=135 exit=0 2026-12-09T22:17:53+05:00
+r1c ML-KEM-1024 radix ref seed=136: n=200000 unexpected=0
+O2 P 1024 radix ref seed=136 exit=0 2026-12-09T22:22:20+05:00
+2026-12-09T22:22:20+05:00
+done

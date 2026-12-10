@@ -1,0 +1,10 @@
+00a45c3e56a4d326145dff6a8cc099f5bd73e59f2f754e16d78d8db238ae5f4e *R1b_protocol.md
+76309a54130d3a6ebd0b6b16c41ab4cbcbab92fade0e7383175e1d4d288aae2a *r1b.c
+0e8518908cddd9cc33660458192a47da642f805a5f64a82262a9080a4e522115 *r1_analyse.py
+775140b83bbb337dd4e9e0bfce55f6db5bbb6b51d04526d42c81b8f55fcddfc8 *r1b.exe
+f95cd0faee23e4dfd0b1fc8c6f810981825163d5f089d8f221c02c4cf091bd1f *run_R1b.sh
+892973306667ae288ffe0b9d82834521251c27eec59a1c07f0ab746030b4c4ae *../R1/r1.exe
+695c203704c382d9634687a978cc0fb6ee728044b19b4b5ae74c8cb0af0dbae2 *BUILD.txt
+b63ffefa936e7bfc35d67cc8338eaa40ae94b6d1d976f82e5c9a04582064bf7d *../../../25_GitHub_Repository/seedless-pqc-key-compression/12_Optimized_Implementation/src/b4ct.c
+2026-12-09T14:22:41+05:00
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0

@@ -45,9 +45,10 @@ The scripts `15_Experiments/e2_baselines.py`, `e3_latency_reference.py`, `e5_top
 harnesses `rrc_bench.exe` (E3) and `rrc_ctest.exe` (E4), document their arguments in their headers. `analyse_e3_e4.py` reproduces the
 E3/E4 tables.
 
-## 4. Pre-registered campaigns (E8, E9, E10, E11)
+## 4. Frozen-protocol campaigns (E8, E9, E10, E11)
 
-Each campaign has a frozen protocol (`15_Experiments/E8_protocol.md`, `E9_protocol.md`, `E10_protocol.md`, `E11_protocol.md`), an
+These campaigns were called "pre-registered" earlier. Their protocols were hashed locally before data collection but not deposited
+with an external registry. Each campaign has a frozen protocol (`15_Experiments/E8_protocol.md`, `E9_protocol.md`, `E10_protocol.md`, `E11_protocol.md`), an
 orchestrator (`e8_run.py`, `e9_run.py`, `e10_run.py`, `e11_run.py`) and an analysis script (`e*_analyse.py`). The analysis checks the SHA-256 of the protocol and
 of itself against the frozen configuration and reports INVALID on any change.
 
@@ -74,7 +75,24 @@ Before re-running a campaign, note the following:
    `kyber-py` (`requirements.txt`) for its gate. The SQLite databases it writes to `16_Raw_Results/E11/work/` (about 240 MB) are not
    committed.
 
-## 5. Integrity
+## 5. Second verification round (`21_Revision_v2/`)
 
-Each campaign folder contains `manifest.json` with the SHA-256 of every output file. Files omitted from this repository (points 3, 4
-and 6 above) are listed in the manifests but not present; all other entries verify.
+```
+.venv\Scripts\python -I 21_Revision_v2/tools/make_numbers_rev.py                     # every number of the current version
+.venv\Scripts\python -I 21_Revision_v2/tools/make_figures_rev.py <pdflatex>          # Figure_1..9 of the current version
+.venv\Scripts\python -I 21_Revision_v2/checks/g2_exact.py <out.json>                 # exact type-class model (about 6 min)
+.venv\Scripts\python -I 21_Revision_v2/checks/g2_stats.py . 21_Revision_v2/checks/g2_exact.json <out.json>
+.venv\Scripts\python -I 21_Revision_v2/checks/g4_sqlite_pages.py 16_Raw_Results/E11 <scratch dir> <out.json>
+```
+
+- The timing tests R1, R1b and R1c have run scripts, frozen hash lists and decision rules in
+  `21_Revision_v2/new_experiments/`.
+- Their scripts are kept byte-identical to the versions that were run, so the paths at their top refer to the original working
+  directory. See `21_Revision_v2/README.md` for how to adjust them.
+- The regression tests, with their build commands and logs, are in `21_Revision_v2/regression/`.
+
+## 6. Integrity
+
+- Each campaign folder contains `manifest.json` with the SHA-256 of every output file. Files omitted from this repository
+  (points 3, 4 and 6 of section 4) are listed in the manifests but not present; all other entries verify.
+- `21_Revision_v2/MANIFEST.sha256` covers every file of the second verification round.

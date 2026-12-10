@@ -1,0 +1,12 @@
+r1_1024_full_ct: n=100000 max|t|=2.35 flag=False by-fraction={'0.25': 2.11, '0.5': 2.25, '1.0': 2.35} median fixed/random us=3850.9/3851.9 unexpected=0
+r1_1024_invalid_ct: n=100000 max|t|=1.75 flag=False by-fraction={'0.25': 1.34, '0.5': 1.62, '1.0': 1.75} median fixed/random us=3762.6/3762.8 unexpected=0
+r1_1024_radix_ct: n=200000 max|t|=14.62 flag=True by-fraction={'0.25': 8.28, '0.5': 12.5, '1.0': 14.62} median fixed/random us=79.4/79.5 unexpected=0
+r1_1024_radix_ref: n=50000 max|t|=14.09 flag=True by-fraction={'0.25': 15.13, '0.5': 12.34, '1.0': 14.09} median fixed/random us=25.1/25.1 unexpected=0
+r1_1024_rank0_ct: n=100000 max|t|=1.16 flag=False by-fraction={'0.25': 0.96, '0.5': 1.18, '1.0': 1.16} median fixed/random us=3762.4/3761.2 unexpected=0
+r1_1024_ranktop_ct: n=100000 max|t|=3.04 flag=False by-fraction={'0.25': 2.29, '0.5': 3.78, '1.0': 3.04} median fixed/random us=3889.6/3894.1 unexpected=0
+r1_768_full_ct: n=100000 max|t|=1.84 flag=False by-fraction={'0.25': 1.14, '0.5': 1.59, '1.0': 1.84} median fixed/random us=2098.6/2097.9 unexpected=0
+r1_768_invalid_ct: n=100000 max|t|=1.47 flag=False by-fraction={'0.25': 1.91, '0.5': 1.65, '1.0': 1.47} median fixed/random us=2061.2/2061.2 unexpected=0
+r1_768_radix_ct: n=200000 max|t|=5.94 flag=True by-fraction={'0.25': 5.04, '0.5': 4.87, '1.0': 5.94} median fixed/random us=46.2/46.2 unexpected=0
+r1_768_radix_ref: n=50000 max|t|=16.79 flag=True by-fraction={'0.25': 5.15, '0.5': 17.25, '1.0': 16.79} median fixed/random us=14.9/14.9 unexpected=0
+r1_768_rank0_ct: n=100000 max|t|=0.96 flag=False by-fraction={'0.25': 1.58, '0.5': 1.3, '1.0': 0.96} median fixed/random us=2108.7/2108.4 unexpected=0
+r1_768_ranktop_ct: n=100000 max|t|=1.18 flag=False by-fraction={'0.25': 1.32, '0.5': 1.94, '1.0': 1.18} median fixed/random us=2066.8/2066.7 unexpected=0

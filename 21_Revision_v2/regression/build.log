@@ -1,0 +1,8 @@
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+divtest.c: In function 'main':
+divtest.c:51:15: warning: 'qv' may be used uninitialized [-Wmaybe-uninitialized]
+   51 |             qv[n - 1] >>= 13;                                                  /* keep q * d inside n limbs */
+      |             ~~^~~~~~~
+divtest.c:49:17: note: 'qv' declared here
+   49 |             u64 qv[B4CT_MAXL], a[B4CT_MAXL], r[B4CT_MAXL];
+      |                 ^~

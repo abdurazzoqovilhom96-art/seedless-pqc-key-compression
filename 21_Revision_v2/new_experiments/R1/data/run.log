@@ -1,0 +1,27 @@
+2026-12-09T13:40:37+05:00
+r1 ML-KEM-768 radix ct: n=200000 unexpected=0
+radix ct exit=0
+r1 ML-KEM-768 radix ref: n=50000 unexpected=0
+radix ref exit=0
+r1 ML-KEM-768 rank0 ct: n=100000 unexpected=0
+rank0 ct exit=0
+r1 ML-KEM-768 ranktop ct: n=100000 unexpected=0
+ranktop ct exit=0
+r1 ML-KEM-768 invalid ct: n=100000 unexpected=0
+invalid ct exit=0
+r1 ML-KEM-768 full ct: n=100000 unexpected=0
+full ct exit=0
+r1 ML-KEM-1024 radix ct: n=200000 unexpected=0
+radix ct exit=0
+r1 ML-KEM-1024 radix ref: n=50000 unexpected=0
+radix ref exit=0
+r1 ML-KEM-1024 rank0 ct: n=100000 unexpected=0
+rank0 ct exit=0
+r1 ML-KEM-1024 ranktop ct: n=100000 unexpected=0
+ranktop ct exit=0
+r1 ML-KEM-1024 invalid ct: n=100000 unexpected=0
+invalid ct exit=0
+r1 ML-KEM-1024 full ct: n=100000 unexpected=0
+full ct exit=0
+2026-12-09T14:37:36+05:00
+done

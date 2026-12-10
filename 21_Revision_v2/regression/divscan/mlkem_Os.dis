@@ -1,0 +1,932 @@
+
+divscan/mlkem_Os.o:     file format pe-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <sample_ntt>:
+   0:	push   %rbx
+   1:	sub    $0x390,%rsp
+   8:	movups (%rdx),%xmm0
+   b:	movups %xmm0,0x26(%rsp)
+  10:	movups 0x10(%rdx),%xmm0
+  14:	mov    %rcx,%rbx
+  17:	mov    $0x348,%edx
+  1c:	mov    %r8b,0x46(%rsp)
+  21:	lea    0x48(%rsp),%rcx
+  26:	lea    0x26(%rsp),%r8
+  2b:	mov    %r9b,0x47(%rsp)
+  30:	mov    $0x22,%r9d
+  36:	movups %xmm0,0x36(%rsp)
+  3b:	call   40 <sample_ntt+0x40>
+  40:	lea    0x48(%rsp),%rcx
+  45:	xor    %r10d,%r10d
+  48:	xor    %edx,%edx
+  4a:	mov    0x1(%rcx),%r9b
+  4e:	movzbl (%rcx),%eax
+  51:	mov    %r9d,%r8d
+  54:	shr    $0x4,%r9b
+  58:	and    $0xf,%r8d
+  5c:	movzbl %r9b,%r9d
+  60:	shl    $0x8,%r8d
+  64:	add    %eax,%r8d
+  67:	movzbl 0x2(%rcx),%eax
+  6b:	shl    $0x4,%eax
+  6e:	add    %r9d,%eax
+  71:	cmp    $0xd00,%r8d
+  78:	ja     84 <sample_ntt+0x84>
+  7a:	movslq %edx,%r9
+  7d:	inc    %edx
+  7f:	mov    %r8w,(%rbx,%r9,2)
+  84:	cmp    $0xd00,%eax
+  89:	ja     9d <sample_ntt+0x9d>
+  8b:	cmp    $0x100,%edx
+  91:	je     9d <sample_ntt+0x9d>
+  93:	movslq %edx,%r8
+  96:	inc    %edx
+  98:	mov    %ax,(%rbx,%r8,2)
+  9d:	add    $0x3,%r10d
+  a1:	cmp    $0x100,%edx
+  a7:	setne  %al
+  aa:	add    $0x3,%rcx
+  ae:	cmp    $0x348,%r10d
+  b5:	je     bb <sample_ntt+0xbb>
+  b7:	test   %al,%al
+  b9:	jne    4a <sample_ntt+0x4a>
+  bb:	movzbl %al,%eax
+  be:	neg    %eax
+  c0:	add    $0x390,%rsp
+  c7:	pop    %rbx
+  c8:	ret
+
+00000000000000c9 <prf>:
+  c9:	sub    $0x58,%rsp
+  cd:	movups (%r8),%xmm0
+  d1:	movslq %edx,%rdx
+  d4:	movups %xmm0,0x2f(%rsp)
+  d9:	movups 0x10(%r8),%xmm0
+  de:	lea    0x2f(%rsp),%r8
+  e3:	mov    %r9b,0x4f(%rsp)
+  e8:	shl    $0x6,%rdx
+  ec:	mov    $0x21,%r9d
+  f2:	movups %xmm0,0x3f(%rsp)
+  f7:	call   fc <prf+0x33>
+  fc:	nop
+  fd:	add    $0x58,%rsp
+ 101:	ret
+
+0000000000000102 <pack_d>:
+ 102:	push   %rbx
+ 103:	sub    $0x420,%rsp
+ 10a:	mov    $0xffffffff,%r9d
+ 110:	mov    $0xd01,%ebx
+ 115:	mov    %rcx,%r10
+ 118:	mov    %r8d,%ecx
+ 11b:	mov    %rdx,%r11
+ 11e:	xor    %r8d,%r8d
+ 121:	shl    %cl,%r9d
+ 124:	not    %r9d
+ 127:	movzwl (%r11,%r8,2),%eax
+ 12c:	xor    %edx,%edx
+ 12e:	shl    %cl,%rax
+ 131:	add    $0x680,%rax
+ 137:	div    %rbx
+ 13a:	and    %r9d,%eax
+ 13d:	mov    %eax,0x20(%rsp,%r8,4)
+ 142:	inc    %r8
+ 145:	cmp    $0x100,%r8
+ 14c:	jne    127 <pack_d+0x25>
+ 14e:	mov    %ecx,%r9d
+ 151:	lea    0x20(%rsp),%rdx
+ 156:	mov    %r10,%rcx
+ 159:	call   15e <pack_d+0x5c>
+ 15e:	nop
+ 15f:	add    $0x420,%rsp
+ 166:	pop    %rbx
+ 167:	ret
+
+0000000000000168 <init_tables>:
+ 168:	push   %rbp
+ 169:	push   %rdi
+ 16a:	push   %rsi
+ 16b:	push   %rbx
+ 16c:	cmpl   $0x0,-0x1(%rip)        # 172 <init_tables+0xa>
+ 173:	jne    24b <init_tables+0xe3>
+ 179:	xor    %r9d,%r9d
+ 17c:	mov    $0xd01,%r8d
+ 182:	lea    0x120(%rip),%rbx        # 2a9 <kem_modq+0x21>
+ 189:	lea    0x20(%rip),%rsi        # 1b0 <init_tables+0x48>
+ 190:	mov    %r9d,%r10d
+ 193:	xor    %edi,%edi
+ 195:	xor    %eax,%eax
+ 197:	mov    %eax,%ecx
+ 199:	mov    %r10d,%edx
+ 19c:	sar    %cl,%edx
+ 19e:	mov    $0x6,%ecx
+ 1a3:	sub    %eax,%ecx
+ 1a5:	and    $0x1,%edx
+ 1a8:	inc    %eax
+ 1aa:	shl    %cl,%edx
+ 1ac:	or     %edx,%edi
+ 1ae:	cmp    $0x7,%eax
+ 1b1:	jne    197 <init_tables+0x2f>
+ 1b3:	mov    %edi,%ebp
+ 1b5:	mov    $0x11,%ecx
+ 1ba:	mov    $0x1,%r10d
+ 1c0:	test   %ebp,%ebp
+ 1c2:	je     1ee <init_tables+0x86>
+ 1c4:	test   $0x1,%ebp
+ 1ca:	je     1db <init_tables+0x73>
+ 1cc:	mov    %r10,%rax
+ 1cf:	xor    %edx,%edx
+ 1d1:	imul   %rcx,%rax
+ 1d5:	div    %r8
+ 1d8:	mov    %rdx,%r10
+ 1db:	imul   %rcx,%rcx
+ 1df:	xor    %edx,%edx
+ 1e1:	shr    $1,%ebp
+ 1e3:	mov    %rcx,%rax
+ 1e6:	div    %r8
+ 1e9:	mov    %rdx,%rcx
+ 1ec:	jmp    1c0 <init_tables+0x58>
+ 1ee:	mov    %r10w,(%rbx,%r9,2)
+ 1f3:	lea    0x1(%rdi,%rdi,1),%edi
+ 1f7:	mov    $0x11,%ecx
+ 1fc:	mov    $0x1,%r10d
+ 202:	test   $0x1,%edi
+ 208:	je     219 <init_tables+0xb1>
+ 20a:	mov    %r10,%rax
+ 20d:	xor    %edx,%edx
+ 20f:	imul   %rcx,%rax
+ 213:	div    %r8
+ 216:	mov    %rdx,%r10
+ 219:	imul   %rcx,%rcx
+ 21d:	xor    %edx,%edx
+ 21f:	mov    %rcx,%rax
+ 222:	div    %r8
+ 225:	shr    $1,%edi
+ 227:	mov    %rdx,%rcx
+ 22a:	jne    202 <init_tables+0x9a>
+ 22c:	mov    %r10w,(%rsi,%r9,2)
+ 231:	inc    %r9
+ 234:	cmp    $0x80,%r9
+ 23b:	jne    190 <init_tables+0x28>
+ 241:	movl   $0x1,-0x4(%rip)        # 247 <init_tables+0xdf>
+ 24b:	pop    %rbx
+ 24c:	pop    %rsi
+ 24d:	pop    %rdi
+ 24e:	pop    %rbp
+ 24f:	ret
+
+0000000000000250 <mlkem_ek_bytes>:
+ 250:	movslq 0x8(%rcx),%rax
+ 254:	imul   $0x180,%rax,%rax
+ 25b:	add    $0x20,%rax
+ 25f:	ret
+
+0000000000000260 <mlkem_dk_bytes>:
+ 260:	movslq 0x8(%rcx),%rax
+ 264:	imul   $0x300,%rax,%rax
+ 26b:	add    $0x60,%rax
+ 26f:	ret
+
+0000000000000270 <mlkem_ct_bytes>:
+ 270:	movslq 0x8(%rcx),%rdx
+ 274:	movslq 0x14(%rcx),%rax
+ 278:	imul   %rdx,%rax
+ 27c:	movslq 0x18(%rcx),%rdx
+ 280:	add    %rdx,%rax
+ 283:	shl    $0x5,%rax
+ 287:	ret
+
+0000000000000288 <kem_modq>:
+ 288:	lea    -0xd01(%rcx),%edx
+ 28e:	mov    %ecx,%ecx
+ 290:	imul   $0x13afb7,%rcx,%rcx
+ 297:	shr    $0x20,%rcx
+ 29b:	imul   $0xd01,%ecx,%ecx
+ 2a1:	sub    %ecx,%edx
+ 2a3:	mov    %edx,%eax
+ 2a5:	sar    $0x1f,%eax
+ 2a8:	and    $0xd01,%eax
+ 2ad:	add    %edx,%eax
+ 2af:	ret
+
+00000000000002b0 <kem_ntt>:
+ 2b0:	push   %r15
+ 2b2:	push   %r14
+ 2b4:	push   %r13
+ 2b6:	push   %r12
+ 2b8:	push   %rbp
+ 2b9:	push   %rdi
+ 2ba:	push   %rsi
+ 2bb:	push   %rbx
+ 2bc:	sub    $0x28,%rsp
+ 2c0:	mov    $0x7,%ebp
+ 2c5:	mov    $0x80,%esi
+ 2ca:	lea    0x120(%rip),%r14        # 3f1 <kem_invntt+0x87>
+ 2d1:	mov    %rcx,%r11
+ 2d4:	call   168 <init_tables>
+ 2d9:	mov    $0x1,%r9d
+ 2df:	lea    (%rsi,%rsi,1),%r13d
+ 2e3:	xor    %ebx,%ebx
+ 2e5:	lea    (%rsi,%rbx,1),%r12d
+ 2e9:	movzwl (%r14,%r9,2),%r15d
+ 2ee:	mov    %rbx,%r10
+ 2f1:	movslq %r12d,%r8
+ 2f4:	add    %r8,%r8
+ 2f7:	add    %r11,%r8
+ 2fa:	movzwl (%r8),%ecx
+ 2fe:	add    $0x2,%r8
+ 302:	imul   %r15d,%ecx
+ 306:	call   288 <kem_modq>
+ 30b:	movzwl (%r11,%r10,2),%ecx
+ 310:	movzwl %ax,%edi
+ 313:	sub    %edi,%ecx
+ 315:	add    $0xd01,%ecx
+ 31b:	call   288 <kem_modq>
+ 320:	mov    %ax,-0x2(%r8)
+ 325:	movzwl (%r11,%r10,2),%ecx
+ 32a:	add    %edi,%ecx
+ 32c:	call   288 <kem_modq>
+ 331:	mov    %ax,(%r11,%r10,2)
+ 336:	inc    %r10
+ 339:	cmp    %r10d,%r12d
+ 33c:	jg     2fa <kem_ntt+0x4a>
+ 33e:	add    %r13,%rbx
+ 341:	cmp    $0xff,%ebx
+ 347:	jg     34e <kem_ntt+0x9e>
+ 349:	inc    %r9
+ 34c:	jmp    2e5 <kem_ntt+0x35>
+ 34e:	sar    $1,%esi
+ 350:	dec    %ebp
+ 352:	je     359 <kem_ntt+0xa9>
+ 354:	inc    %r9d
+ 357:	jmp    2df <kem_ntt+0x2f>
+ 359:	add    $0x28,%rsp
+ 35d:	pop    %rbx
+ 35e:	pop    %rsi
+ 35f:	pop    %rdi
+ 360:	pop    %rbp
+ 361:	pop    %r12
+ 363:	pop    %r13
+ 365:	pop    %r14
+ 367:	pop    %r15
+ 369:	ret
+
+000000000000036a <kem_invntt>:
+ 36a:	push   %r15
+ 36c:	push   %r14
+ 36e:	push   %r13
+ 370:	push   %r12
+ 372:	push   %rbp
+ 373:	push   %rdi
+ 374:	push   %rsi
+ 375:	push   %rbx
+ 376:	sub    $0x38,%rsp
+ 37a:	mov    $0x7,%edi
+ 37f:	mov    $0x2,%esi
+ 384:	lea    0x120(%rip),%r15        # 4ab <kem_basemul_acc+0x52>
+ 38b:	mov    %rcx,%r11
+ 38e:	call   168 <init_tables>
+ 393:	mov    $0x7f,%r9d
+ 399:	lea    (%rsi,%rsi,1),%r13d
+ 39d:	movslq %r9d,%r9
+ 3a0:	xor    %r10d,%r10d
+ 3a3:	mov    %r13,%rbp
+ 3a6:	lea    (%rsi,%r10,1),%r12d
+ 3aa:	movzwl (%r15,%r9,2),%r14d
+ 3af:	mov    %r10,%rbx
+ 3b2:	movslq %r12d,%r8
+ 3b5:	add    %r8,%r8
+ 3b8:	add    %r11,%r8
+ 3bb:	movzwl (%r11,%rbx,2),%edx
+ 3c0:	movzwl (%r8),%ecx
+ 3c4:	add    $0x2,%r8
+ 3c8:	add    %edx,%ecx
+ 3ca:	mov    %edx,0x2c(%rsp)
+ 3ce:	call   288 <kem_modq>
+ 3d3:	mov    %ax,(%r11,%rbx,2)
+ 3d8:	movzwl -0x2(%r8),%ecx
+ 3dd:	inc    %rbx
+ 3e0:	sub    0x2c(%rsp),%ecx
+ 3e4:	add    $0xd01,%ecx
+ 3ea:	call   288 <kem_modq>
+ 3ef:	movzwl %ax,%ecx
+ 3f2:	imul   %r14d,%ecx
+ 3f6:	call   288 <kem_modq>
+ 3fb:	mov    %ax,-0x2(%r8)
+ 400:	cmp    %ebx,%r12d
+ 403:	jg     3bb <kem_invntt+0x51>
+ 405:	add    %r13,%r10
+ 408:	cmp    $0xff,%r10d
+ 40f:	jg     416 <kem_invntt+0xac>
+ 411:	dec    %r9
+ 414:	jmp    3a6 <kem_invntt+0x3c>
+ 416:	mov    %ebp,%esi
+ 418:	dec    %edi
+ 41a:	je     424 <kem_invntt+0xba>
+ 41c:	dec    %r9d
+ 41f:	jmp    399 <kem_invntt+0x2f>
+ 424:	xor    %r8d,%r8d
+ 427:	movzwl (%r11,%r8,2),%ecx
+ 42c:	imul   $0xce7,%ecx,%ecx
+ 432:	call   288 <kem_modq>
+ 437:	mov    %ax,(%r11,%r8,2)
+ 43c:	inc    %r8
+ 43f:	cmp    $0x100,%r8
+ 446:	jne    427 <kem_invntt+0xbd>
+ 448:	add    $0x38,%rsp
+ 44c:	pop    %rbx
+ 44d:	pop    %rsi
+ 44e:	pop    %rdi
+ 44f:	pop    %rbp
+ 450:	pop    %r12
+ 452:	pop    %r13
+ 454:	pop    %r14
+ 456:	pop    %r15
+ 458:	ret
+
+0000000000000459 <kem_basemul_acc>:
+ 459:	push   %r13
+ 45b:	push   %r12
+ 45d:	push   %rbp
+ 45e:	push   %rdi
+ 45f:	push   %rsi
+ 460:	push   %rbx
+ 461:	sub    $0x28,%rsp
+ 465:	lea    0x20(%rip),%rdi        # 48c <kem_basemul_acc+0x33>
+ 46c:	mov    %rcx,%r11
+ 46f:	mov    %rdx,%rsi
+ 472:	mov    %r8,%rbx
+ 475:	call   168 <init_tables>
+ 47a:	xor    %r9d,%r9d
+ 47d:	movzwl 0x2(%rsi,%r9,4),%r8d
+ 483:	movzwl 0x2(%rbx,%r9,4),%r13d
+ 489:	movzwl (%rsi,%r9,4),%r10d
+ 48e:	movzwl (%rbx,%r9,4),%r12d
+ 493:	mov    %r8d,%ecx
+ 496:	imul   %r13d,%ecx
+ 49a:	mov    %r10d,%ebp
+ 49d:	imul   %r12d,%ebp
+ 4a1:	imul   %r12d,%r8d
+ 4a5:	call   288 <kem_modq>
+ 4aa:	movzwl (%rdi,%r9,2),%ecx
+ 4af:	imul   %r13d,%r10d
+ 4b3:	movzwl %ax,%eax
+ 4b6:	imul   %eax,%ecx
+ 4b9:	add    %ebp,%ecx
+ 4bb:	call   288 <kem_modq>
+ 4c0:	lea    (%r10,%r8,1),%ecx
+ 4c4:	movzwl %ax,%ebp
+ 4c7:	call   288 <kem_modq>
+ 4cc:	movzwl (%r11,%r9,4),%ecx
+ 4d1:	movzwl %ax,%r8d
+ 4d5:	add    %ebp,%ecx
+ 4d7:	call   288 <kem_modq>
+ 4dc:	movzwl 0x2(%r11,%r9,4),%ecx
+ 4e2:	mov    %ax,(%r11,%r9,4)
+ 4e7:	add    %r8d,%ecx
+ 4ea:	call   288 <kem_modq>
+ 4ef:	mov    %ax,0x2(%r11,%r9,4)
+ 4f5:	inc    %r9
+ 4f8:	cmp    $0x80,%r9
+ 4ff:	jne    47d <kem_basemul_acc+0x24>
+ 505:	add    $0x28,%rsp
+ 509:	pop    %rbx
+ 50a:	pop    %rsi
+ 50b:	pop    %rdi
+ 50c:	pop    %rbp
+ 50d:	pop    %r12
+ 50f:	pop    %r13
+ 511:	ret
+
+0000000000000512 <kem_expand_matrix>:
+ 512:	push   %r14
+ 514:	push   %r13
+ 516:	push   %r12
+ 518:	push   %rbp
+ 519:	push   %rdi
+ 51a:	push   %rsi
+ 51b:	push   %rbx
+ 51c:	sub    $0x20,%rsp
+ 520:	xor    %ebp,%ebp
+ 522:	mov    %r8d,%r13d
+ 525:	mov    %rdx,%r12
+ 528:	mov    %rcx,%rbx
+ 52b:	mov    %r13,%rdi
+ 52e:	cmp    %edi,%ebp
+ 530:	jge    568 <kem_expand_matrix+0x56>
+ 532:	xor    %esi,%esi
+ 534:	movzbl %bpl,%r14d
+ 538:	mov    %rsi,%rcx
+ 53b:	mov    %r14d,%r9d
+ 53e:	movzbl %sil,%r8d
+ 542:	mov    %r12,%rdx
+ 545:	shl    $0x9,%rcx
+ 549:	add    %rbx,%rcx
+ 54c:	call   0 <sample_ntt>
+ 551:	test   %eax,%eax
+ 553:	jne    56c <kem_expand_matrix+0x5a>
+ 555:	inc    %rsi
+ 558:	cmp    %r13,%rsi
+ 55b:	jne    538 <kem_expand_matrix+0x26>
+ 55d:	inc    %ebp
+ 55f:	add    $0x800,%rbx
+ 566:	jmp    52e <kem_expand_matrix+0x1c>
+ 568:	xor    %eax,%eax
+ 56a:	jmp    571 <kem_expand_matrix+0x5f>
+ 56c:	mov    $0xffffffff,%eax
+ 571:	add    $0x20,%rsp
+ 575:	pop    %rbx
+ 576:	pop    %rsi
+ 577:	pop    %rdi
+ 578:	pop    %rbp
+ 579:	pop    %r12
+ 57b:	pop    %r13
+ 57d:	pop    %r14
+ 57f:	ret
+
+0000000000000580 <kem_cbd>:
+ 580:	push   %r12
+ 582:	push   %rbp
+ 583:	push   %rdi
+ 584:	push   %rsi
+ 585:	push   %rbx
+ 586:	sub    $0x20,%rsp
+ 58a:	xor    %ebp,%ebp
+ 58c:	xor    %r10d,%r10d
+ 58f:	mov    %rcx,%rbx
+ 592:	mov    %rdx,%r11
+ 595:	lea    (%r8,%rbp,1),%edi
+ 599:	xor    %edx,%edx
+ 59b:	xor    %esi,%esi
+ 59d:	xor    %eax,%eax
+ 59f:	cmp    %r8d,%edx
+ 5a2:	jge    5df <kem_cbd+0x5f>
+ 5a4:	lea    (%rdx,%rbp,1),%ecx
+ 5a7:	mov    %ecx,%r9d
+ 5aa:	and    $0x7,%ecx
+ 5ad:	sar    $0x3,%r9d
+ 5b1:	movzbl (%r11,%r9,1),%r9d
+ 5b6:	sar    %cl,%r9d
+ 5b9:	lea    (%rdi,%rdx,1),%ecx
+ 5bc:	and    $0x1,%r9d
+ 5c0:	sar    $0x3,%ecx
+ 5c3:	add    %r9d,%eax
+ 5c6:	movzbl (%r11,%rcx,1),%r9d
+ 5cb:	lea    (%rdi,%rdx,1),%ecx
+ 5ce:	inc    %edx
+ 5d0:	and    $0x7,%ecx
+ 5d3:	sar    %cl,%r9d
+ 5d6:	and    $0x1,%r9d
+ 5da:	add    %r9d,%esi
+ 5dd:	jmp    59f <kem_cbd+0x1f>
+ 5df:	lea    0xd01(%rax),%ecx
+ 5e5:	lea    (%r8,%rdi,1),%ebp
+ 5e9:	sub    %esi,%ecx
+ 5eb:	call   288 <kem_modq>
+ 5f0:	mov    %ax,(%rbx,%r10,2)
+ 5f5:	inc    %r10
+ 5f8:	cmp    $0x100,%r10
+ 5ff:	jne    595 <kem_cbd+0x15>
+ 601:	add    $0x20,%rsp
+ 605:	pop    %rbx
+ 606:	pop    %rsi
+ 607:	pop    %rdi
+ 608:	pop    %rbp
+ 609:	pop    %r12
+ 60b:	ret
+
+000000000000060c <kem_encode12>:
+ 60c:	push   %rbx
+ 60d:	xor    %eax,%eax
+ 60f:	mov    %rdx,%r11
+ 612:	mov    0x2(%r11,%rax,4),%r8w
+ 618:	mov    (%r11,%rax,4),%r9w
+ 61d:	inc    %rax
+ 620:	add    $0x3,%rcx
+ 624:	mov    %r8d,%r10d
+ 627:	mov    %r9d,%edx
+ 62a:	shr    $0x4,%r8w
+ 62f:	mov    %r9b,-0x3(%rcx)
+ 633:	shl    $0x4,%r10d
+ 637:	mov    %r8b,-0x1(%rcx)
+ 63b:	mov    %r10d,%ebx
+ 63e:	or     %dh,%bl
+ 640:	mov    %bl,-0x2(%rcx)
+ 643:	cmp    $0x80,%rax
+ 649:	jne    612 <kem_encode12+0x6>
+ 64b:	pop    %rbx
+ 64c:	ret
+
+000000000000064d <kem_decode12_raw>:
+ 64d:	xor    %r8d,%r8d
+ 650:	movzbl 0x1(%rdx),%eax
+ 654:	movzbl (%rdx),%r9d
+ 658:	add    $0x3,%rdx
+ 65c:	shl    $0x8,%eax
+ 65f:	and    $0xf00,%ax
+ 663:	or     %r9d,%eax
+ 666:	mov    %ax,(%rcx,%r8,4)
+ 66b:	mov    -0x2(%rdx),%al
+ 66e:	movzbl -0x1(%rdx),%r9d
+ 673:	shr    $0x4,%al
+ 676:	movzbl %al,%eax
+ 679:	shl    $0x4,%r9d
+ 67d:	or     %r9d,%eax
+ 680:	mov    %ax,0x2(%rcx,%r8,4)
+ 686:	inc    %r8
+ 689:	cmp    $0x80,%r8
+ 690:	jne    650 <kem_decode12_raw+0x3>
+ 692:	ret
+
+0000000000000693 <mlkem_keygen_internal>:
+ 693:	push   %r15
+ 695:	mov    $0x3368,%eax
+ 69a:	push   %r14
+ 69c:	push   %r13
+ 69e:	push   %r12
+ 6a0:	push   %rbp
+ 6a1:	push   %rdi
+ 6a2:	push   %rsi
+ 6a3:	push   %rbx
+ 6a4:	call   6a9 <mlkem_keygen_internal+0x16>
+ 6a9:	sub    %rax,%rsp
+ 6ac:	mov    0x8(%rcx),%ebx
+ 6af:	mov    %rdx,%rax
+ 6b2:	mov    %rcx,%r12
+ 6b5:	lea    0x3f(%rsp),%rdx
+ 6ba:	mov    %r8,%r15
+ 6bd:	movups (%rax),%xmm0
+ 6c0:	mov    $0x21,%r8d
+ 6c6:	mov    %r9,%rbp
+ 6c9:	mov    %bl,0x5f(%rsp)
+ 6cd:	lea    0x60(%rsp),%rcx
+ 6d2:	movups %xmm0,0x3f(%rsp)
+ 6d7:	movups 0x10(%rax),%xmm0
+ 6db:	movups %xmm0,0x4f(%rsp)
+ 6e0:	call   6e5 <mlkem_keygen_internal+0x52>
+ 6e5:	mov    %ebx,%r8d
+ 6e8:	lea    0x60(%rsp),%rdx
+ 6ed:	lea    0x1360(%rsp),%rcx
+ 6f5:	call   512 <kem_expand_matrix>
+ 6fa:	mov    %eax,%r13d
+ 6fd:	test   %eax,%eax
+ 6ff:	jne    8ef <mlkem_keygen_internal+0x25c>
+ 705:	lea    0x360(%rsp),%r14
+ 70d:	xor    %edi,%edi
+ 70f:	mov    %r14,%rsi
+ 712:	cmp    %ebx,%edi
+ 714:	jge    75c <mlkem_keygen_internal+0xc9>
+ 716:	mov    0xc(%r12),%edx
+ 71b:	movzbl %dil,%r9d
+ 71f:	lea    0x80(%rsp),%r8
+ 727:	lea    0xa0(%rsp),%rcx
+ 72f:	inc    %edi
+ 731:	call   c9 <prf>
+ 736:	mov    0xc(%r12),%r8d
+ 73b:	mov    %rsi,%rcx
+ 73e:	lea    0xa0(%rsp),%rdx
+ 746:	call   580 <kem_cbd>
+ 74b:	mov    %rsi,%rcx
+ 74e:	add    $0x200,%rsi
+ 755:	call   2b0 <kem_ntt>
+ 75a:	jmp    712 <mlkem_keygen_internal+0x7f>
+ 75c:	xor    %edi,%edi
+ 75e:	test   %ebx,%ebx
+ 760:	cmovns %ebx,%edi
+ 763:	xor    %esi,%esi
+ 765:	cmp    %esi,%ebx
+ 767:	jle    7c0 <mlkem_keygen_internal+0x12d>
+ 769:	mov    0xc(%r12),%edx
+ 76e:	lea    (%rdi,%rsi,1),%r9d
+ 772:	lea    0x80(%rsp),%r8
+ 77a:	movzbl %r9b,%r9d
+ 77e:	lea    0xa0(%rsp),%rcx
+ 786:	call   c9 <prf>
+ 78b:	mov    %rsi,%rax
+ 78e:	inc    %rsi
+ 791:	mov    0xc(%r12),%r8d
+ 796:	shl    $0x9,%rax
+ 79a:	lea    0xa0(%rsp),%rdx
+ 7a2:	lea    0xb60(%rsp,%rax,1),%rcx
+ 7aa:	mov    %rcx,0x20(%rsp)
+ 7af:	call   580 <kem_cbd>
+ 7b4:	mov    0x20(%rsp),%rcx
+ 7b9:	call   2b0 <kem_ntt>
+ 7be:	jmp    765 <mlkem_keygen_internal+0xd2>
+ 7c0:	lea    0x1360(%rsp),%rax
+ 7c8:	xor    %r12d,%r12d
+ 7cb:	mov    %rax,0x20(%rsp)
+ 7d0:	cmp    %r12d,%ebx
+ 7d3:	jle    850 <mlkem_keygen_internal+0x1bd>
+ 7d5:	mov    %r12,%rdx
+ 7d8:	lea    0x160(%rsp),%rdi
+ 7e0:	mov    $0x80,%ecx
+ 7e5:	shl    $0x9,%rdx
+ 7e9:	lea    0xb60(%rsp,%rdx,1),%rsi
+ 7f1:	mov    0x20(%rsp),%rdx
+ 7f6:	rep movsl (%rsi),(%rdi)
+ 7f8:	mov    %r14,%rdi
+ 7fb:	xor    %esi,%esi
+ 7fd:	mov    %rdi,%r8
+ 800:	mov    %rdx,0x28(%rsp)
+ 805:	inc    %esi
+ 807:	add    $0x200,%rdi
+ 80e:	lea    0x160(%rsp),%rcx
+ 816:	call   459 <kem_basemul_acc>
+ 81b:	mov    0x28(%rsp),%rdx
+ 820:	add    $0x200,%rdx
+ 827:	cmp    %esi,%ebx
+ 829:	jne    7fd <mlkem_keygen_internal+0x16a>
+ 82b:	imul   $0x180,%r12,%rcx
+ 832:	lea    0x160(%rsp),%rdx
+ 83a:	inc    %r12
+ 83d:	add    %rbp,%rcx
+ 840:	call   60c <kem_encode12>
+ 845:	addq   $0x800,0x20(%rsp)
+ 84e:	jmp    7d0 <mlkem_keygen_internal+0x13d>
+ 850:	imul   $0x180,%ebx,%r12d
+ 857:	movaps 0x60(%rsp),%xmm0
+ 85c:	mov    0x33d0(%rsp),%rdi
+ 864:	xor    %esi,%esi
+ 866:	movslq %r12d,%r12
+ 869:	movups %xmm0,0x0(%rbp,%r12,1)
+ 86f:	movaps 0x70(%rsp),%xmm0
+ 874:	movups %xmm0,0x10(%rbp,%r12,1)
+ 87a:	cmp    %ebx,%esi
+ 87c:	jge    89b <mlkem_keygen_internal+0x208>
+ 87e:	mov    %r14,%rdx
+ 881:	mov    %rdi,%rcx
+ 884:	inc    %esi
+ 886:	add    $0x180,%rdi
+ 88d:	call   60c <kem_encode12>
+ 892:	add    $0x200,%r14
+ 899:	jmp    87a <mlkem_keygen_internal+0x1e7>
+ 89b:	lea    0x20(%r12),%r8
+ 8a0:	add    0x33d0(%rsp),%r12
+ 8a8:	mov    %rbp,%rsi
+ 8ab:	mov    %rbp,%rdx
+ 8ae:	mov    %r8,%rcx
+ 8b1:	imul   $0x300,%ebx,%ebx
+ 8b7:	mov    %r12,%rdi
+ 8ba:	rep movsb (%rsi),(%rdi)
+ 8bc:	lea    0x20(%rbx),%ecx
+ 8bf:	add    $0x40,%ebx
+ 8c2:	movslq %ecx,%rcx
+ 8c5:	add    0x33d0(%rsp),%rcx
+ 8cd:	call   8d2 <mlkem_keygen_internal+0x23f>
+ 8d2:	movups (%r15),%xmm0
+ 8d6:	movslq %ebx,%rax
+ 8d9:	add    0x33d0(%rsp),%rax
+ 8e1:	movups %xmm0,(%rax)
+ 8e4:	movups 0x10(%r15),%xmm0
+ 8e9:	movups %xmm0,0x10(%rax)
+ 8ed:	jmp    8f5 <mlkem_keygen_internal+0x262>
+ 8ef:	mov    $0xffffffff,%r13d
+ 8f5:	mov    %r13d,%eax
+ 8f8:	add    $0x3368,%rsp
+ 8ff:	pop    %rbx
+ 900:	pop    %rsi
+ 901:	pop    %rdi
+ 902:	pop    %rbp
+ 903:	pop    %r12
+ 905:	pop    %r13
+ 907:	pop    %r14
+ 909:	pop    %r15
+ 90b:	ret
+
+000000000000090c <mlkem_encaps_internal>:
+ 90c:	push   %r15
+ 90e:	mov    $0x3788,%eax
+ 913:	push   %r14
+ 915:	push   %r13
+ 917:	push   %r12
+ 919:	push   %rbp
+ 91a:	push   %rdi
+ 91b:	push   %rsi
+ 91c:	push   %rbx
+ 91d:	call   922 <mlkem_encaps_internal+0x16>
+ 922:	sub    %rax,%rsp
+ 925:	movslq 0x8(%rcx),%r13
+ 929:	movups (%r8),%xmm0
+ 92d:	mov    %r13,%rbx
+ 930:	imul   $0x180,%r13,%r13
+ 937:	movaps %xmm0,0x40(%rsp)
+ 93c:	movups 0x10(%r8),%xmm0
+ 941:	mov    %rcx,%rsi
+ 944:	mov    %r8,%r12
+ 947:	lea    0x60(%rsp),%rcx
+ 94c:	lea    0x20(%r13),%r8
+ 950:	mov    %r9,%r14
+ 953:	mov    %rdx,%rbp
+ 956:	movaps %xmm0,0x50(%rsp)
+ 95b:	add    %rbp,%r13
+ 95e:	call   963 <mlkem_encaps_internal+0x57>
+ 963:	mov    $0x40,%r8d
+ 969:	lea    0x40(%rsp),%rdx
+ 96e:	lea    0x80(%rsp),%rcx
+ 976:	call   97b <mlkem_encaps_internal+0x6f>
+ 97b:	movaps 0x80(%rsp),%xmm0
+ 983:	xor    %r10d,%r10d
+ 986:	movups %xmm0,(%r14)
+ 98a:	movaps 0x90(%rsp),%xmm0
+ 992:	movups %xmm0,0x10(%r14)
+ 997:	lea    0x780(%rsp),%r14
+ 99f:	mov    %r14,%rcx
+ 9a2:	cmp    %ebx,%r10d
+ 9a5:	jge    9c2 <mlkem_encaps_internal+0xb6>
+ 9a7:	mov    %rbp,%rdx
+ 9aa:	inc    %r10d
+ 9ad:	add    $0x180,%rbp
+ 9b4:	call   64d <kem_decode12_raw>
+ 9b9:	add    $0x200,%rcx
+ 9c0:	jmp    9a2 <mlkem_encaps_internal+0x96>
+ 9c2:	mov    %r14,%r9
+ 9c5:	xor    %r10d,%r10d
+ 9c8:	cmp    %ebx,%r10d
+ 9cb:	jge    9f7 <mlkem_encaps_internal+0xeb>
+ 9cd:	xor    %r8d,%r8d
+ 9d0:	movzwl (%r9,%r8,2),%ecx
+ 9d5:	call   288 <kem_modq>
+ 9da:	mov    %ax,(%r9,%r8,2)
+ 9df:	inc    %r8
+ 9e2:	cmp    $0x100,%r8
+ 9e9:	jne    9d0 <mlkem_encaps_internal+0xc4>
+ 9eb:	inc    %r10d
+ 9ee:	add    $0x200,%r9
+ 9f5:	jmp    9c8 <mlkem_encaps_internal+0xbc>
+ 9f7:	lea    0x1780(%rsp),%rcx
+ 9ff:	mov    %ebx,%r8d
+ a02:	mov    %r13,%rdx
+ a05:	call   512 <kem_expand_matrix>
+ a0a:	mov    %eax,0x20(%rsp)
+ a0e:	test   %eax,%eax
+ a10:	jne    c77 <mlkem_encaps_internal+0x36b>
+ a16:	lea    0xf80(%rsp),%r13
+ a1e:	xor    %r15d,%r15d
+ a21:	mov    %r13,%rbp
+ a24:	cmp    %ebx,%r15d
+ a27:	jge    a6d <mlkem_encaps_internal+0x161>
+ a29:	mov    0xc(%rsi),%edx
+ a2c:	movzbl %r15b,%r9d
+ a30:	lea    0xa0(%rsp),%r8
+ a38:	lea    0xc0(%rsp),%rcx
+ a40:	inc    %r15d
+ a43:	call   c9 <prf>
+ a48:	mov    0xc(%rsi),%r8d
+ a4c:	mov    %rbp,%rcx
+ a4f:	lea    0xc0(%rsp),%rdx
+ a57:	call   580 <kem_cbd>
+ a5c:	mov    %rbp,%rcx
+ a5f:	add    $0x200,%rbp
+ a66:	call   2b0 <kem_ntt>
+ a6b:	jmp    a24 <mlkem_encaps_internal+0x118>
+ a6d:	xor    %eax,%eax
+ a6f:	test   %ebx,%ebx
+ a71:	lea    0x180(%rsp),%r15
+ a79:	cmovns %ebx,%eax
+ a7c:	xor    %ebp,%ebp
+ a7e:	mov    %eax,0x24(%rsp)
+ a82:	cmp    %ebp,%ebx
+ a84:	jle    b83 <mlkem_encaps_internal+0x277>
+ a8a:	mov    0x24(%rsp),%al
+ a8e:	mov    $0x80,%ecx
+ a93:	mov    %r15,%rdi
+ a96:	mov    %ebp,0x2c(%rsp)
+ a9a:	mov    %r13,%r8
+ a9d:	add    %ebp,%eax
+ a9f:	mov    %al,0x2b(%rsp)
+ aa3:	xor    %eax,%eax
+ aa5:	rep stos %eax,(%rdi)
+ aa7:	mov    %rbp,%rax
+ aaa:	xor    %edi,%edi
+ aac:	shl    $0x9,%rax
+ ab0:	lea    0x1780(%rsp,%rax,1),%rax
+ ab8:	mov    %rax,%rdx
+ abb:	mov    %r15,%rcx
+ abe:	mov    %r8,0x38(%rsp)
+ ac3:	inc    %edi
+ ac5:	mov    %rax,0x30(%rsp)
+ aca:	call   459 <kem_basemul_acc>
+ acf:	mov    0x30(%rsp),%rax
+ ad4:	mov    0x38(%rsp),%r8
+ ad9:	add    $0x800,%rax
+ adf:	add    $0x200,%r8
+ ae6:	cmp    %edi,%ebx
+ ae8:	jne    ab8 <mlkem_encaps_internal+0x1ac>
+ aea:	mov    %r15,%rcx
+ aed:	call   36a <kem_invntt>
+ af2:	movzbl 0x2b(%rsp),%r9d
+ af8:	mov    0x10(%rsi),%edx
+ afb:	lea    0xa0(%rsp),%r8
+ b03:	lea    0xc0(%rsp),%rcx
+ b0b:	call   c9 <prf>
+ b10:	mov    0x10(%rsi),%r8d
+ b14:	lea    0xc0(%rsp),%rdx
+ b1c:	lea    0x580(%rsp),%rcx
+ b24:	call   580 <kem_cbd>
+ b29:	mov    %r15,%r9
+ b2c:	xor    %r8d,%r8d
+ b2f:	movzwl (%r9),%ecx
+ b33:	add    $0x2,%r9
+ b37:	movzwl 0x580(%rsp,%r8,1),%eax
+ b40:	add    $0x2,%r8
+ b44:	add    %eax,%ecx
+ b46:	call   288 <kem_modq>
+ b4b:	mov    %ax,-0x2(%r9)
+ b50:	cmp    $0x200,%r8
+ b57:	jne    b2f <mlkem_encaps_internal+0x223>
+ b59:	mov    0x14(%rsi),%r8d
+ b5d:	mov    0x2c(%rsp),%ecx
+ b61:	mov    %r15,%rdx
+ b64:	inc    %rbp
+ b67:	imul   %r8d,%ecx
+ b6b:	shl    $0x5,%ecx
+ b6e:	movslq %ecx,%rcx
+ b71:	add    0x37f0(%rsp),%rcx
+ b79:	call   102 <pack_d>
+ b7e:	jmp    a82 <mlkem_encaps_internal+0x176>
+ b83:	mov    0x24(%rsp),%r15b
+ b88:	lea    0x380(%rsp),%rbp
+ b90:	mov    $0x80,%ecx
+ b95:	xor    %eax,%eax
+ b97:	mov    %rbp,%rdi
+ b9a:	rep stos %eax,(%rdi)
+ b9c:	add    %r15d,%r15d
+ b9f:	xor    %edi,%edi
+ ba1:	cmp    %ebx,%edi
+ ba3:	jge    bc5 <mlkem_encaps_internal+0x2b9>
+ ba5:	mov    %r13,%r8
+ ba8:	mov    %r14,%rdx
+ bab:	mov    %rbp,%rcx
+ bae:	inc    %edi
+ bb0:	call   459 <kem_basemul_acc>
+ bb5:	add    $0x200,%r14
+ bbc:	add    $0x200,%r13
+ bc3:	jmp    ba1 <mlkem_encaps_internal+0x295>
+ bc5:	mov    %rbp,%rcx
+ bc8:	lea    0x580(%rsp),%r13
+ bd0:	call   36a <kem_invntt>
+ bd5:	mov    0x10(%rsi),%edx
+ bd8:	movzbl %r15b,%r9d
+ bdc:	lea    0xa0(%rsp),%r8
+ be4:	lea    0xc0(%rsp),%rcx
+ bec:	call   c9 <prf>
+ bf1:	mov    0x10(%rsi),%r8d
+ bf5:	lea    0xc0(%rsp),%rdx
+ bfd:	mov    %r13,%rcx
+ c00:	call   580 <kem_cbd>
+ c05:	mov    %rbp,%r9
+ c08:	xor    %r8d,%r8d
+ c0b:	mov    %r8d,%eax
+ c0e:	mov    %r8d,%ecx
+ c11:	movzwl 0x0(%r13,%r8,2),%edx
+ c17:	inc    %r8
+ c1a:	sar    $0x3,%eax
+ c1d:	and    $0x7,%ecx
+ c20:	add    $0x2,%r9
+ c24:	movzbl (%r12,%rax,1),%eax
+ c29:	sar    %cl,%eax
+ c2b:	mov    %eax,%ecx
+ c2d:	movzwl -0x2(%r9),%eax
+ c32:	and    $0x1,%ecx
+ c35:	neg    %ecx
+ c37:	add    %edx,%eax
+ c39:	and    $0x681,%ecx
+ c3f:	add    %eax,%ecx
+ c41:	call   288 <kem_modq>
+ c46:	mov    %ax,-0x2(%r9)
+ c4b:	cmp    $0x100,%r8
+ c52:	jne    c0b <mlkem_encaps_internal+0x2ff>
+ c54:	imul   0x14(%rsi),%ebx
+ c58:	mov    0x18(%rsi),%r8d
+ c5c:	mov    %rbp,%rdx
+ c5f:	shl    $0x5,%ebx
+ c62:	movslq %ebx,%rbx
+ c65:	add    0x37f0(%rsp),%rbx
+ c6d:	mov    %rbx,%rcx
+ c70:	call   102 <pack_d>
+ c75:	jmp    c7f <mlkem_encaps_internal+0x373>
+ c77:	movl   $0xffffffff,0x20(%rsp)
+ c7f:	mov    0x20(%rsp),%eax
+ c83:	add    $0x3788,%rsp
+ c8a:	pop    %rbx
+ c8b:	pop    %rsi
+ c8c:	pop    %rdi
+ c8d:	pop    %rbp
+ c8e:	pop    %r12
+ c90:	pop    %r13
+ c92:	pop    %r14
+ c94:	pop    %r15
+ c96:	ret
+ c97:	nop
+ c98:	nop
+ c99:	nop
+ c9a:	nop
+ c9b:	nop
+ c9c:	nop
+ c9d:	nop
+ c9e:	nop
+ c9f:	nop

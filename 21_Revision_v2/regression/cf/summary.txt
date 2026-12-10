@@ -1,0 +1,18 @@
+== 768_396
+sel=0 cls=0 len=396 valid=1;sel=1 cls=0 len=396 valid=1;sel=2 cls=0 len=396 valid=1;sel=3 cls=0 len=396 valid=1;sel=4 cls=0 len=396 valid=1;sel=5 cls=0 len=396 valid=1;sel=6 cls=0 len=396 valid=1;sel=7 cls=0 len=396 valid=1;sel=8 cls=0 len=396 valid=1;sel=9 cls=0 len=396 valid=1;sel=10 cls=0 len=396 valid=1;sel=11 cls=0 len=396 valid=1;sel=12 cls=0 len=396 valid=1;sel=13 cls=0 len=396 valid=1;sel=14 cls=0 len=396 valid=0;sel=15 cls=0 len=396 valid=0;sel=20 cls=1 len=446 valid=1;sel=21 cls=1 len=446 valid=1;sel=22 cls=1 len=446 valid=1;sel=23 cls=1 len=446 valid=1;sel=24 cls=1 len=446 valid=1;sel=25 cls=1 len=446 valid=1;sel=26 cls=1 len=446 valid=0;sel=27 cls=1 len=446 valid=0;sel=28 cls=1 len=446 valid=0;
+  differs: sel 14 vs 0
+  differs: sel 15 vs 0
+  group starting 0: identical=14 different=2
+  differs: sel 26 vs 20
+  differs: sel 27 vs 20
+  differs: sel 28 vs 20
+  group starting 20: identical=6 different=3
+== 1024_527
+sel=0 cls=0 len=527 valid=1;sel=1 cls=0 len=527 valid=1;sel=2 cls=0 len=527 valid=1;sel=3 cls=0 len=527 valid=1;sel=4 cls=0 len=527 valid=1;sel=5 cls=0 len=527 valid=1;sel=6 cls=0 len=527 valid=1;sel=7 cls=0 len=527 valid=1;sel=8 cls=0 len=527 valid=1;sel=9 cls=0 len=527 valid=1;sel=10 cls=0 len=527 valid=1;sel=11 cls=0 len=527 valid=1;sel=12 cls=0 len=527 valid=1;sel=13 cls=0 len=527 valid=1;sel=14 cls=0 len=527 valid=0;sel=15 cls=0 len=527 valid=0;sel=20 cls=1 len=595 valid=1;sel=21 cls=1 len=595 valid=1;sel=22 cls=1 len=595 valid=1;sel=23 cls=1 len=595 valid=1;sel=24 cls=1 len=595 valid=1;sel=25 cls=1 len=595 valid=1;sel=26 cls=1 len=595 valid=0;sel=27 cls=1 len=595 valid=0;sel=28 cls=1 len=595 valid=0;
+  differs: sel 14 vs 0
+  differs: sel 15 vs 0
+  group starting 0: identical=14 different=2
+  differs: sel 26 vs 20
+  differs: sel 27 vs 20
+  differs: sel 28 vs 20
+  group starting 20: identical=6 different=3

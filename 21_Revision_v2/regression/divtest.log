@@ -1,0 +1,10 @@
+(a) floor(u/5) identity for all u < 2^32: mismatches = 0
+(b) ct_divmod_p13: 101370040 operands checked, failures so far = 0
+(c) v_divexact_pub: 240000 exact divisions checked, failures so far = 0
+(d) v_shift_var: 16384 shifts checked, failures so far = 0
+TOTAL checks = 101626427, failures = 0
+
+real	0m2.944s
+user	0m0.015s
+sys	0m0.000s
+exit=0

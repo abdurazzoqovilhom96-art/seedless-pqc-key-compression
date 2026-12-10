@@ -1,0 +1,2202 @@
+{
+ "cbd.H": {
+  "value": 2.0306390622295662,
+  "text": "2.0306",
+  "source": "exact: CBD eta=2 distribution"
+ },
+ "cbd.V": {
+  "value": 0.6273791705844235,
+  "text": "0.6274",
+  "source": "t6_rate_leakage.json V_cbd2"
+ },
+ "k768.std": {
+  "value": 2400,
+  "text": "2400",
+  "source": "FIPS 203 Table 3"
+ },
+ "k768.N": {
+  "value": 1536,
+  "text": "1536",
+  "source": "2 k 256 coefficients of (s, e)"
+ },
+ "k768.keys": {
+  "value": 100000,
+  "text": "100\\,000",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.entropy": {
+  "value": 454.8826999480767,
+  "text": "454.9",
+  "source": "exact entropy of (s, e) + 65-byte header/rho/z (E8 protocol Sec. 1)"
+ },
+ "k768.b4.mean": {
+  "value": 462.696,
+  "text": "462.70",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/B4_m2"
+ },
+ "k768.b4.cilo": {
+  "value": 462.63990104978956,
+  "text": "462.64",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.cihi": {
+  "value": 462.7520989502105,
+  "text": "462.75",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.Lshort": {
+  "value": 461,
+  "text": "461",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.Llong": {
+  "value": 511,
+  "text": "511",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.nlong": {
+  "value": 3392,
+  "text": "3392",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.plong.model": {
+  "value": 0.03446296703776297,
+  "text": "0.0345",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.plong.obs": {
+  "value": 0.03392,
+  "text": "0.0339",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.b4.red": {
+  "value": 80.721,
+  "text": "80.7",
+  "source": "derived: 1 - mean/std"
+ },
+ "k768.b4.ratio": {
+  "value": 5.186991026505524,
+  "text": "5.19",
+  "source": "derived: std/mean"
+ },
+ "k768.b4.excess": {
+  "value": 1.717651617178495,
+  "text": "1.72",
+  "source": "derived: mean/entropy - 1"
+ },
+ "k768.b4.excessB": {
+  "value": 7.8133000519233065,
+  "text": "7.81",
+  "source": "derived: mean - entropy"
+ },
+ "k768.RPADm2.mean": {
+  "value": 466.56584,
+  "text": "466.57",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/RPAD_m2"
+ },
+ "k768.B4m4.mean": {
+  "value": 457.17559,
+  "text": "457.18",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/B4_m4"
+ },
+ "k768.RPADm4.mean": {
+  "value": 461.00786,
+  "text": "461.01",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/RPAD_m4"
+ },
+ "k768.RPADm3.mean": {
+  "value": 462.45861,
+  "text": "462.46",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/RPAD_m3"
+ },
+ "k768.B3R.mean": {
+  "value": 494.0,
+  "text": "494.00",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/B3R"
+ },
+ "k768.B1.mean": {
+  "value": 513.0,
+  "text": "513.00",
+  "source": "E8_results.json sets/ML-KEM-768/codecs/B1"
+ },
+ "k768.d.ownm2": {
+  "value": -3.86984,
+  "text": "\\ensuremath{-}3.87",
+  "source": "E8_results.json sets/ML-KEM-768/pairs/own_m2"
+ },
+ "k768.d.ownm2.lo": {
+  "value": -3.8753128503998475,
+  "text": "\\ensuremath{-}3.88",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.ownm2.hi": {
+  "value": -3.8643671496001524,
+  "text": "\\ensuremath{-}3.86",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.sameB4lengthsm2": {
+  "value": -8.7885,
+  "text": "\\ensuremath{-}8.79",
+  "source": "E8_results.json sets/ML-KEM-768/pairs/same_B4lengths_m2"
+ },
+ "k768.d.sameB4lengthsm2.lo": {
+  "value": -8.906455135024094,
+  "text": "\\ensuremath{-}8.91",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.sameB4lengthsm2.hi": {
+  "value": -8.670544864975907,
+  "text": "\\ensuremath{-}8.67",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.interpretiveB4m2vsRPADm3": {
+  "value": 0.23739,
+  "text": "0.24",
+  "source": "E8_results.json sets/ML-KEM-768/pairs/interpretive_B4m2_vs_RPADm3"
+ },
+ "k768.d.interpretiveB4m2vsRPADm3.lo": {
+  "value": 0.19059271435365302,
+  "text": "0.19",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.interpretiveB4m2vsRPADm3.hi": {
+  "value": 0.284187285646347,
+  "text": "0.28",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.ownm4": {
+  "value": -3.83227,
+  "text": "\\ensuremath{-}3.83",
+  "source": "E8_results.json sets/ML-KEM-768/pairs/own_m4"
+ },
+ "k768.d.ownm4.lo": {
+  "value": -3.844302158614318,
+  "text": "\\ensuremath{-}3.84",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.d.ownm4.hi": {
+  "value": -3.8202378413856817,
+  "text": "\\ensuremath{-}3.82",
+  "source": "E8_results.json sets/ML-KEM-768"
+ },
+ "k768.time.B4m2": {
+  "value": 0.5253722468463914,
+  "text": "0.525",
+  "source": "E8_results.json sets/ML-KEM-768/timing"
+ },
+ "k768.time.RPADm2": {
+  "value": 0.08413992818495089,
+  "text": "0.084",
+  "source": "E8_results.json sets/ML-KEM-768/timing"
+ },
+ "k768.time.B1": {
+  "value": 0.07230137181969201,
+  "text": "0.072",
+  "source": "E8_results.json sets/ML-KEM-768/timing"
+ },
+ "k768.generic.name": {
+  "value": "lzma2-raw-9e",
+  "text": "lzma2-raw-9e",
+  "source": "e2_baselines.json"
+ },
+ "k768.generic.mean": {
+  "value": 2404,
+  "text": "2404",
+  "source": "e2_baselines.json"
+ },
+ "k768.generic.saving": {
+  "value": -0.167,
+  "text": "\\ensuremath{-}0.17",
+  "source": "e2_baselines.json"
+ },
+ "k768.trbrotli.mean": {
+  "value": 482.59,
+  "text": "482.6",
+  "source": "e2_baselines.json"
+ },
+ "k768.rans.mean": {
+  "value": 458.3,
+  "text": "458.3",
+  "source": "e5b_rans.json"
+ },
+ "k768.HJ": {
+  "value": 0.21630177879930845,
+  "text": "0.2163",
+  "source": "E8_results.json exact class probabilities of the evaluated B4_m2 code"
+ },
+ "k768.t6.product": {
+  "value": 2.33925279755775,
+  "text": "2.34",
+  "source": "derived: (mean - entropy) 2^H(J) / sqrt(N V)"
+ },
+ "k768.t6.excessbits": {
+  "value": 62.50640041538645,
+  "text": "62.5",
+  "source": "derived"
+ },
+ "k768.e9.refdec": {
+  "value": 0.4621409100009963,
+  "text": "0.462",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.refdec.p99": {
+  "value": 0.505437176265385,
+  "text": "0.505",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctdec": {
+  "value": 2.1035395446520893,
+  "text": "2.104",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctdec.p99": {
+  "value": 2.2694080876872897,
+  "text": "2.269",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctfulldec": {
+  "value": 2.181622143156865,
+  "text": "2.182",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctfulldec.p99": {
+  "value": 2.348317711193962,
+  "text": "2.348",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctenc": {
+  "value": 1.800769267186345,
+  "text": "1.801",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.ctenc.p99": {
+  "value": 1.9483623305199407,
+  "text": "1.948",
+  "source": "E9_results.json C/768/cttime"
+ },
+ "k768.e9.t.ct": {
+  "value": 1.1015103501573298,
+  "text": "1.10",
+  "source": "E9_results.json C/768/dudect/ct"
+ },
+ "k768.e9.n.ct": {
+  "value": 200000,
+  "text": "200\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k768.e9.t.ref": {
+  "value": 47.733633306528446,
+  "text": "47.73",
+  "source": "E9_results.json C/768/dudect/ref"
+ },
+ "k768.e9.n.ref": {
+  "value": 50000,
+  "text": "50\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k768.e9.t.rpad": {
+  "value": 816.5800435351945,
+  "text": "816.58",
+  "source": "E9_results.json C/768/dudect/rpad"
+ },
+ "k768.e9.n.rpad": {
+  "value": 50000,
+  "text": "50\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k768.e9.bodylen": {
+  "value": 396,
+  "text": "396",
+  "source": "E9 dudect meta"
+ },
+ "k1024.std": {
+  "value": 3168,
+  "text": "3168",
+  "source": "FIPS 203 Table 3"
+ },
+ "k1024.N": {
+  "value": 2048,
+  "text": "2048",
+  "source": "2 k 256 coefficients of (s, e)"
+ },
+ "k1024.keys": {
+  "value": 100000,
+  "text": "100\\,000",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.entropy": {
+  "value": 584.843599930769,
+  "text": "584.8",
+  "source": "exact entropy of (s, e) + 65-byte header/rho/z (E8 protocol Sec. 1)"
+ },
+ "k1024.b4.mean": {
+  "value": 594.38476,
+  "text": "594.38",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/B4_m2"
+ },
+ "k1024.b4.cilo": {
+  "value": 594.3072290755017,
+  "text": "594.31",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.cihi": {
+  "value": 594.4622909244983,
+  "text": "594.46",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.Lshort": {
+  "value": 592,
+  "text": "592",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.Llong": {
+  "value": 660,
+  "text": "660",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.nlong": {
+  "value": 3507,
+  "text": "3507",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.plong.model": {
+  "value": 0.03494173048976146,
+  "text": "0.0349",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.plong.obs": {
+  "value": 0.03507,
+  "text": "0.0351",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.b4.red": {
+  "value": 81.23785479797981,
+  "text": "81.2",
+  "source": "derived: 1 - mean/std"
+ },
+ "k1024.b4.ratio": {
+  "value": 5.329880934363121,
+  "text": "5.33",
+  "source": "derived: std/mean"
+ },
+ "k1024.b4.excess": {
+  "value": 1.6314036898686268,
+  "text": "1.63",
+  "source": "derived: mean/entropy - 1"
+ },
+ "k1024.b4.excessB": {
+  "value": 9.541160069231069,
+  "text": "9.54",
+  "source": "derived: mean - entropy"
+ },
+ "k1024.RPADm2.mean": {
+  "value": 598.27392,
+  "text": "598.27",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/RPAD_m2"
+ },
+ "k1024.B4m4.mean": {
+  "value": 587.68927,
+  "text": "587.69",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/B4_m4"
+ },
+ "k1024.RPADm4.mean": {
+  "value": 591.55012,
+  "text": "591.55",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/RPAD_m4"
+ },
+ "k1024.RPADm3.mean": {
+  "value": 593.26988,
+  "text": "593.27",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/RPAD_m3"
+ },
+ "k1024.B3R.mean": {
+  "value": 632.0,
+  "text": "632.00",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/B3R"
+ },
+ "k1024.B1.mean": {
+  "value": 663.0,
+  "text": "663.00",
+  "source": "E8_results.json sets/ML-KEM-1024/codecs/B1"
+ },
+ "k1024.d.ownm2": {
+  "value": -3.88916,
+  "text": "\\ensuremath{-}3.89",
+  "source": "E8_results.json sets/ML-KEM-1024/pairs/own_m2"
+ },
+ "k1024.d.ownm2.lo": {
+  "value": -3.8988276479169595,
+  "text": "\\ensuremath{-}3.90",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.ownm2.hi": {
+  "value": -3.8794923520830404,
+  "text": "\\ensuremath{-}3.88",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.sameB4lengthsm2": {
+  "value": -9.72264,
+  "text": "\\ensuremath{-}9.72",
+  "source": "E8_results.json sets/ML-KEM-1024/pairs/same_B4lengths_m2"
+ },
+ "k1024.d.sameB4lengthsm2.lo": {
+  "value": -9.870174062083352,
+  "text": "\\ensuremath{-}9.87",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.sameB4lengthsm2.hi": {
+  "value": -9.575105937916648,
+  "text": "\\ensuremath{-}9.58",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.interpretiveB4m2vsRPADm3": {
+  "value": 1.11488,
+  "text": "1.11",
+  "source": "E8_results.json sets/ML-KEM-1024/pairs/interpretive_B4m2_vs_RPADm3"
+ },
+ "k1024.d.interpretiveB4m2vsRPADm3.lo": {
+  "value": 1.047091830154492,
+  "text": "1.05",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.interpretiveB4m2vsRPADm3.hi": {
+  "value": 1.1826681698455082,
+  "text": "1.18",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.ownm4": {
+  "value": -3.86085,
+  "text": "\\ensuremath{-}3.86",
+  "source": "E8_results.json sets/ML-KEM-1024/pairs/own_m4"
+ },
+ "k1024.d.ownm4.lo": {
+  "value": -3.874910605602185,
+  "text": "\\ensuremath{-}3.87",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.d.ownm4.hi": {
+  "value": -3.846789394397815,
+  "text": "\\ensuremath{-}3.85",
+  "source": "E8_results.json sets/ML-KEM-1024"
+ },
+ "k1024.time.B4m2": {
+  "value": 0.9127453728150793,
+  "text": "0.913",
+  "source": "E8_results.json sets/ML-KEM-1024/timing"
+ },
+ "k1024.time.RPADm2": {
+  "value": 0.13609611923264317,
+  "text": "0.136",
+  "source": "E8_results.json sets/ML-KEM-1024/timing"
+ },
+ "k1024.time.B1": {
+  "value": 0.11975063457696082,
+  "text": "0.120",
+  "source": "E8_results.json sets/ML-KEM-1024/timing"
+ },
+ "k1024.generic.name": {
+  "value": "lzma2-raw-9e",
+  "text": "lzma2-raw-9e",
+  "source": "e2_baselines.json"
+ },
+ "k1024.generic.mean": {
+  "value": 3172,
+  "text": "3172",
+  "source": "e2_baselines.json"
+ },
+ "k1024.generic.saving": {
+  "value": -0.126,
+  "text": "\\ensuremath{-}0.13",
+  "source": "e2_baselines.json"
+ },
+ "k1024.trbrotli.mean": {
+  "value": 618.28,
+  "text": "618.3",
+  "source": "e2_baselines.json"
+ },
+ "k1024.rans.mean": {
+  "value": 588.23,
+  "text": "588.2",
+  "source": "e5b_rans.json"
+ },
+ "k1024.HJ": {
+  "value": 0.21859882842782147,
+  "text": "0.2186",
+  "source": "E8_results.json exact class probabilities of the evaluated B4_m2 code"
+ },
+ "k1024.t6.product": {
+  "value": 2.47779829228218,
+  "text": "2.48",
+  "source": "derived: (mean - entropy) 2^H(J) / sqrt(N V)"
+ },
+ "k1024.t6.excessbits": {
+  "value": 76.32928055384855,
+  "text": "76.3",
+  "source": "derived"
+ },
+ "k1024.e9.refdec": {
+  "value": 0.7870819298441982,
+  "text": "0.787",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.refdec.p99": {
+  "value": 0.8772174641420377,
+  "text": "0.877",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctdec": {
+  "value": 4.024895943168042,
+  "text": "4.025",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctdec.p99": {
+  "value": 4.3505429639922335,
+  "text": "4.351",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctfulldec": {
+  "value": 4.113467170801485,
+  "text": "4.113",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctfulldec.p99": {
+  "value": 4.447215673540756,
+  "text": "4.447",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctenc": {
+  "value": 3.357499098187925,
+  "text": "3.357",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.ctenc.p99": {
+  "value": 3.6296323679137865,
+  "text": "3.630",
+  "source": "E9_results.json C/1024/cttime"
+ },
+ "k1024.e9.t.ct": {
+  "value": 1.321147735185619,
+  "text": "1.32",
+  "source": "E9_results.json C/1024/dudect/ct"
+ },
+ "k1024.e9.n.ct": {
+  "value": 200000,
+  "text": "200\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k1024.e9.t.ref": {
+  "value": 53.55138141094055,
+  "text": "53.55",
+  "source": "E9_results.json C/1024/dudect/ref"
+ },
+ "k1024.e9.n.ref": {
+  "value": 50000,
+  "text": "50\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k1024.e9.t.rpad": {
+  "value": 1426.9785794403517,
+  "text": "1426.98",
+  "source": "E9_results.json C/1024/dudect/rpad"
+ },
+ "k1024.e9.n.rpad": {
+  "value": 50000,
+  "text": "50\\,000",
+  "source": "E9 dudect meta"
+ },
+ "k1024.e9.bodylen": {
+  "value": 527,
+  "text": "527",
+  "source": "E9 dudect meta"
+ },
+ "k768.B1.int": {
+  "value": 513,
+  "text": "513",
+  "source": "E8 B1 fixed length"
+ },
+ "k1024.B1.int": {
+  "value": 663,
+  "text": "663",
+  "source": "E8 B1 fixed length"
+ },
+ "k768.d.own.abs": {
+  "value": 3.86984,
+  "text": "3.87",
+  "source": "derived"
+ },
+ "k768.b4.vsB1": {
+  "value": 50.303999999999974,
+  "text": "50.3",
+  "source": "derived"
+ },
+ "k768.B3R.int": {
+  "value": 494,
+  "text": "494",
+  "source": "E8 B3R (optimal fixed length)"
+ },
+ "k1024.B3R.int": {
+  "value": 632,
+  "text": "632",
+  "source": "E8 B3R (optimal fixed length)"
+ },
+ "tsc.ghz": {
+  "value": 2.495996901,
+  "text": "2.496",
+  "source": "E8_results.json timing tsc_hz"
+ },
+ "k768.D": {
+  "value": 2.013556563351412,
+  "text": "2.01",
+  "source": "derived"
+ },
+ "k1024.D": {
+  "value": 2.1294190986639308,
+  "text": "2.13",
+  "source": "derived"
+ },
+ "d44.std": {
+  "value": 2560,
+  "text": "2560",
+  "source": "e2_baselines.json"
+ },
+ "d44.B1": {
+  "value": 663,
+  "text": "663",
+  "source": "e2_baselines.json"
+ },
+ "d44.generic.saving": {
+  "value": -0.155,
+  "text": "\\ensuremath{-}0.15",
+  "source": "e2_baselines.json"
+ },
+ "d44.B1.red": {
+  "value": 74.1015625,
+  "text": "74.1",
+  "source": "derived"
+ },
+ "d65.std": {
+  "value": 4032,
+  "text": "4032",
+  "source": "e2_baselines.json"
+ },
+ "d65.B1": {
+  "value": 1184,
+  "text": "1184",
+  "source": "e2_baselines.json"
+ },
+ "d65.generic.saving": {
+  "value": 5.511,
+  "text": "5.51",
+  "source": "e2_baselines.json"
+ },
+ "d65.B1.red": {
+  "value": 70.63492063492063,
+  "text": "70.6",
+  "source": "derived"
+ },
+ "d87.std": {
+  "value": 4896,
+  "text": "4896",
+  "source": "e2_baselines.json"
+ },
+ "d87.B1": {
+  "value": 1185,
+  "text": "1185",
+  "source": "e2_baselines.json"
+ },
+ "d87.generic.saving": {
+  "value": 0.582,
+  "text": "0.58",
+  "source": "e2_baselines.json"
+ },
+ "d87.B1.red": {
+  "value": 75.79656862745098,
+  "text": "75.8",
+  "source": "derived"
+ },
+ "k512.std": {
+  "value": 1632,
+  "text": "1632",
+  "source": "e2_baselines.json"
+ },
+ "k512.B1": {
+  "value": 425,
+  "text": "425",
+  "source": "e2_baselines.json"
+ },
+ "k512.generic.saving": {
+  "value": -0.245,
+  "text": "\\ensuremath{-}0.24",
+  "source": "e2_baselines.json"
+ },
+ "k512.B1.red": {
+  "value": 73.95833333333333,
+  "text": "74.0",
+  "source": "derived"
+ },
+ "k.HJ.min": {
+  "value": 0.21630177879930845,
+  "text": "0.2163",
+  "source": "derived"
+ },
+ "k.HJ.max": {
+  "value": 0.21859882842782147,
+  "text": "0.2186",
+  "source": "derived"
+ },
+ "t6.const": {
+  "value": 1.520346901066281,
+  "text": "1.5203",
+  "source": "t6_rate_leakage.json constants"
+ },
+ "t6.uniform": {
+  "value": 2.0663656770612464,
+  "text": "2.0664",
+  "source": "t6_rate_leakage.json constants"
+ },
+ "k768.ctcheck": {
+  "value": 39250,
+  "text": "39\\,250",
+  "source": "E9 gate"
+ },
+ "k1024.ctcheck": {
+  "value": 39250,
+  "text": "39\\,250",
+  "source": "E9 gate"
+ },
+ "f640.std": {
+  "value": 19888,
+  "text": "19\\,888",
+  "source": "E9_results.json F/640"
+ },
+ "f640.keys": {
+  "value": 20000,
+  "text": "20\\,000",
+  "source": "E9_results.json F/640"
+ },
+ "f640.entropy": {
+  "value": 4564.19045610017,
+  "text": "4564.2",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.mean": {
+  "value": 4610.31185,
+  "text": "4610.31",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.cilo": {
+  "value": 4608.549340654898,
+  "text": "4608.55",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.cihi": {
+  "value": 4612.0743593451025,
+  "text": "4612.07",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.min": {
+  "value": 4599,
+  "text": "4599",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.max": {
+  "value": 6040,
+  "text": "6040",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.nlong": {
+  "value": 157,
+  "text": "157",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.red": {
+  "value": 76.81862505028157,
+  "text": "76.82",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rpad.ratio": {
+  "value": 4.313807969411006,
+  "text": "4.31",
+  "source": "derived"
+ },
+ "f640.rpad.excess": {
+  "value": 1.0105054629827581,
+  "text": "1.01",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rans.mean": {
+  "value": 4567.67365,
+  "text": "4567.67",
+  "source": "E9_results.json F/640"
+ },
+ "f640.rans.excess": {
+  "value": 0.07631570008597155,
+  "text": "0.08",
+  "source": "E9_results.json F/640"
+ },
+ "f640.b1.size": {
+  "value": 6040,
+  "text": "6040",
+  "source": "E9_results.json F/640"
+ },
+ "f640.b0.size": {
+  "value": 6433,
+  "text": "6433",
+  "source": "E9_results.json F/640"
+ },
+ "f640.generic.mean": {
+  "value": 12516.854,
+  "text": "12\\,517",
+  "source": "E9_results.json F/640/generic"
+ },
+ "f640.generic.wins": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/640"
+ },
+ "f640.generic.keys": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/640"
+ },
+ "f640.header": {
+  "value": 33,
+  "text": "33",
+  "source": "E9_results.json F/640"
+ },
+ "f640.l1": {
+  "value": 4566,
+  "text": "4566",
+  "source": "E9_results.json F/640"
+ },
+ "f640.time.enc": {
+  "value": 5.617848024086743,
+  "text": "5.62",
+  "source": "E9_results.json F/640/timing_ms"
+ },
+ "f640.time.dec": {
+  "value": 6.000293030828391,
+  "text": "6.00",
+  "source": "E9_results.json F/640/timing_ms"
+ },
+ "f640.chiS.p": {
+  "value": 0.7828987884806791,
+  "text": "0.783",
+  "source": "E9_results.json F/640"
+ },
+ "f640.chiE.p": {
+  "value": 0.961804861246495,
+  "text": "0.962",
+  "source": "E9_results.json F/640"
+ },
+ "f640.HJ": {
+  "value": 0.06617635736129773,
+  "text": "0.066",
+  "source": "t6_rate_leakage.json"
+ },
+ "f976.std": {
+  "value": 31296,
+  "text": "31\\,296",
+  "source": "E9_results.json F/976"
+ },
+ "f976.keys": {
+  "value": 20000,
+  "text": "20\\,000",
+  "source": "E9_results.json F/976"
+ },
+ "f976.entropy": {
+  "value": 6404.215073569067,
+  "text": "6404.2",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.mean": {
+  "value": 6458.7927,
+  "text": "6458.79",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.cilo": {
+  "value": 6457.518907998938,
+  "text": "6457.52",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.cihi": {
+  "value": 6460.066492001062,
+  "text": "6460.07",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.min": {
+  "value": 6455,
+  "text": "6455",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.max": {
+  "value": 8686,
+  "text": "8686",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.nlong": {
+  "value": 34,
+  "text": "34",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.red": {
+  "value": 79.36224213957055,
+  "text": "79.36",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rpad.ratio": {
+  "value": 4.845487609472278,
+  "text": "4.85",
+  "source": "derived"
+ },
+ "f976.rpad.excess": {
+  "value": 0.8522141402805383,
+  "text": "0.85",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rans.mean": {
+  "value": 6407.7865,
+  "text": "6407.79",
+  "source": "E9_results.json F/976"
+ },
+ "f976.rans.excess": {
+  "value": 0.05576680966998815,
+  "text": "0.06",
+  "source": "E9_results.json F/976"
+ },
+ "f976.b1.size": {
+  "value": 8686,
+  "text": "8686",
+  "source": "E9_results.json F/976"
+ },
+ "f976.b0.size": {
+  "value": 9801,
+  "text": "9801",
+  "source": "E9_results.json F/976"
+ },
+ "f976.generic.mean": {
+  "value": 19748.844,
+  "text": "19\\,749",
+  "source": "E9_results.json F/976/generic"
+ },
+ "f976.generic.wins": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/976"
+ },
+ "f976.generic.keys": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/976"
+ },
+ "f976.header": {
+  "value": 41,
+  "text": "41",
+  "source": "E9_results.json F/976"
+ },
+ "f976.l1": {
+  "value": 6414,
+  "text": "6414",
+  "source": "E9_results.json F/976"
+ },
+ "f976.time.enc": {
+  "value": 13.19891319658142,
+  "text": "13.20",
+  "source": "E9_results.json F/976/timing_ms"
+ },
+ "f976.time.dec": {
+  "value": 13.776878330454986,
+  "text": "13.78",
+  "source": "E9_results.json F/976/timing_ms"
+ },
+ "f976.chiS.p": {
+  "value": 0.692617614082696,
+  "text": "0.693",
+  "source": "E9_results.json F/976"
+ },
+ "f976.chiE.p": {
+  "value": 0.6172216112590443,
+  "text": "0.617",
+  "source": "E9_results.json F/976"
+ },
+ "f976.HJ": {
+  "value": 0.018090919907953747,
+  "text": "0.018",
+  "source": "t6_rate_leakage.json"
+ },
+ "f1344.std": {
+  "value": 43088,
+  "text": "43\\,088",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.keys": {
+  "value": 20000,
+  "text": "20\\,000",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.entropy": {
+  "value": 6936.290349317708,
+  "text": "6936.3",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.mean": {
+  "value": 6998.1668,
+  "text": "6998.17",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.cilo": {
+  "value": 6996.813039577755,
+  "text": "6996.81",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.cihi": {
+  "value": 6999.520560422245,
+  "text": "6999.52",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.min": {
+  "value": 6995,
+  "text": "6995",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.max": {
+  "value": 10011,
+  "text": "10\\,011",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.nlong": {
+  "value": 21,
+  "text": "21",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.red": {
+  "value": 83.7584320460453,
+  "text": "83.76",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rpad.ratio": {
+  "value": 6.157041012512019,
+  "text": "6.16",
+  "source": "derived"
+ },
+ "f1344.rpad.excess": {
+  "value": 0.8920683472885216,
+  "text": "0.89",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rans.mean": {
+  "value": 6939.7129,
+  "text": "6939.71",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.rans.excess": {
+  "value": 0.049342667476848234,
+  "text": "0.05",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.b1.size": {
+  "value": 10011,
+  "text": "10\\,011",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.b0.size": {
+  "value": 10801,
+  "text": "10\\,801",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.generic.mean": {
+  "value": 26156.995,
+  "text": "26\\,157",
+  "source": "E9_results.json F/1344/generic"
+ },
+ "f1344.generic.wins": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.generic.keys": {
+  "value": 1000,
+  "text": "1000",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.header": {
+  "value": 49,
+  "text": "49",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.l1": {
+  "value": 6946,
+  "text": "6946",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.time.enc": {
+  "value": 22.445131720680127,
+  "text": "22.45",
+  "source": "E9_results.json F/1344/timing_ms"
+ },
+ "f1344.time.dec": {
+  "value": 23.17326742602637,
+  "text": "23.17",
+  "source": "E9_results.json F/1344/timing_ms"
+ },
+ "f1344.chiS.p": {
+  "value": 0.14618057229213693,
+  "text": "0.146",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.chiE.p": {
+  "value": 0.6145679940282978,
+  "text": "0.615",
+  "source": "E9_results.json F/1344"
+ },
+ "f1344.HJ": {
+  "value": 0.011904198933405136,
+  "text": "0.012",
+  "source": "t6_rate_leakage.json"
+ },
+ "e10.O2P.768.ct": {
+  "value": 3.21732489373665,
+  "text": "3.22",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.768.ref": {
+  "value": 73.89500148706229,
+  "text": "73.90",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.768.rpad": {
+  "value": 1007.3705758144933,
+  "text": "1007.37",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.768.full": {
+  "value": 2.114474320117921,
+  "text": "2.114",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.768.fullp99": {
+  "value": 2.2269560601382468,
+  "text": "2.227",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.768.refdec": {
+  "value": 0.4505298261099677,
+  "text": "0.451",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.ct": {
+  "value": 1.8724502525140463,
+  "text": "1.87",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.ref": {
+  "value": 64.5749804866211,
+  "text": "64.57",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.rpad": {
+  "value": 1347.4000318997066,
+  "text": "1347.40",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.full": {
+  "value": 4.0188083612319705,
+  "text": "4.019",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.fullp99": {
+  "value": 4.346078221994525,
+  "text": "4.346",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2P.1024.refdec": {
+  "value": 0.7768636000729237,
+  "text": "0.777",
+  "source": "E10_results.json configs/O2/P"
+ },
+ "e10.O2E.768.ct": {
+  "value": 0.9216696167543528,
+  "text": "0.92",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.768.ref": {
+  "value": 148.49075456173225,
+  "text": "148.49",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.768.rpad": {
+  "value": 514.7515648273802,
+  "text": "514.75",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.768.full": {
+  "value": 4.36108493054448,
+  "text": "4.361",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.768.fullp99": {
+  "value": 4.385476999213542,
+  "text": "4.385",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.768.refdec": {
+  "value": 0.9590887682601317,
+  "text": "0.959",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.ct": {
+  "value": 1.047651824276918,
+  "text": "1.05",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.ref": {
+  "value": 118.6338890632517,
+  "text": "118.63",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.rpad": {
+  "value": 418.548926685989,
+  "text": "418.55",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.full": {
+  "value": 7.76163268755041,
+  "text": "7.762",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.fullp99": {
+  "value": 7.799046097089387,
+  "text": "7.799",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O2E.1024.refdec": {
+  "value": 1.6236843817699995,
+  "text": "1.624",
+  "source": "E10_results.json configs/O2/E"
+ },
+ "e10.O3P.768.ct": {
+  "value": 2.3594922148463997,
+  "text": "2.36",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.768.ref": {
+  "value": 23.097725116572942,
+  "text": "23.10",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.768.full": {
+  "value": 1.8100795972790678,
+  "text": "1.810",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.768.fullp99": {
+  "value": 1.8383173114731501,
+  "text": "1.838",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.768.refdec": {
+  "value": 0.46228070330739895,
+  "text": "0.462",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.1024.ct": {
+  "value": 1.2156584594904274,
+  "text": "1.22",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.1024.ref": {
+  "value": 86.86075747611595,
+  "text": "86.86",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.1024.full": {
+  "value": 3.3736207607236164,
+  "text": "3.374",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.1024.fullp99": {
+  "value": 3.594413496361333,
+  "text": "3.594",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3P.1024.refdec": {
+  "value": 0.7923036213806731,
+  "text": "0.792",
+  "source": "E10_results.json configs/O3/P"
+ },
+ "e10.O3E.768.ct": {
+  "value": 1.8119913587251457,
+  "text": "1.81",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.768.ref": {
+  "value": 144.8626958830268,
+  "text": "144.86",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.768.full": {
+  "value": 3.702271058105798,
+  "text": "3.702",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.768.fullp99": {
+  "value": 3.715138466201758,
+  "text": "3.715",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.768.refdec": {
+  "value": 0.9811961574697465,
+  "text": "0.981",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.1024.ct": {
+  "value": 2.4702192068480424,
+  "text": "2.47",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.1024.ref": {
+  "value": 139.67915611796155,
+  "text": "139.68",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.1024.full": {
+  "value": 6.630281645041855,
+  "text": "6.630",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.1024.fullp99": {
+  "value": 6.6670967074125285,
+  "text": "6.667",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.O3E.1024.refdec": {
+  "value": 1.6505252528559398,
+  "text": "1.651",
+  "source": "E10_results.json configs/O3/E"
+ },
+ "e10.OsP.768.ct": {
+  "value": 1.573398064474134,
+  "text": "1.57",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.768.ref": {
+  "value": 71.35552440955725,
+  "text": "71.36",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.768.full": {
+  "value": 2.551506891434256,
+  "text": "2.552",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.768.fullp99": {
+  "value": 2.6646350863299486,
+  "text": "2.665",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.768.refdec": {
+  "value": 0.5176121477825912,
+  "text": "0.518",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.1024.ct": {
+  "value": 0.951452804593011,
+  "text": "0.95",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.1024.ref": {
+  "value": 72.76212790152445,
+  "text": "72.76",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.1024.full": {
+  "value": 4.666083492818721,
+  "text": "4.666",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.1024.fullp99": {
+  "value": 4.89513908411818,
+  "text": "4.895",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsP.1024.refdec": {
+  "value": 0.8716693215179331,
+  "text": "0.872",
+  "source": "E10_results.json configs/Os/P"
+ },
+ "e10.OsE.768.ct": {
+  "value": 0.9093529882439126,
+  "text": "0.91",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.768.ref": {
+  "value": 137.01887393606128,
+  "text": "137.02",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.768.full": {
+  "value": 4.889423256899906,
+  "text": "4.889",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.768.fullp99": {
+  "value": 4.924178142762859,
+  "text": "4.924",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.768.refdec": {
+  "value": 1.094790923940804,
+  "text": "1.095",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.1024.ct": {
+  "value": 1.9249018781446496,
+  "text": "1.92",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.1024.ref": {
+  "value": 129.1050940223917,
+  "text": "129.11",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.1024.full": {
+  "value": 8.664931430951778,
+  "text": "8.665",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.1024.fullp99": {
+  "value": 8.689911832288267,
+  "text": "8.690",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.OsE.1024.refdec": {
+  "value": 1.8161428054564341,
+  "text": "1.816",
+  "source": "E10_results.json configs/Os/E"
+ },
+ "e10.verdict": {
+  "value": "P-SUCCESS",
+  "text": "P-SUCCESS",
+  "source": "E10_results.json"
+ },
+ "e10.ct.max": {
+  "value": 3.21732489373665,
+  "text": "3.22",
+  "source": "E10 derived"
+ },
+ "e10.ct.min": {
+  "value": 0.9093529882439126,
+  "text": "0.91",
+  "source": "E10 derived"
+ },
+ "e10.ref.min": {
+  "value": 23.097725116572942,
+  "text": "23.10",
+  "source": "E10 derived"
+ },
+ "e10.ref.max": {
+  "value": 148.49075456173225,
+  "text": "148.49",
+  "source": "E10 derived"
+ },
+ "e10.rpad.min": {
+  "value": 418.548926685989,
+  "text": "418.55",
+  "source": "E10 derived"
+ },
+ "e10.rpad.max": {
+  "value": 1347.4000318997066,
+  "text": "1347.40",
+  "source": "E10 derived"
+ },
+ "e10.full768.min": {
+  "value": 1.8100795972790678,
+  "text": "1.81",
+  "source": "E10 derived"
+ },
+ "e10.full768.max": {
+  "value": 4.889423256899906,
+  "text": "4.89",
+  "source": "E10 derived"
+ },
+ "e10.full1024.min": {
+  "value": 3.3736207607236164,
+  "text": "3.37",
+  "source": "E10 derived"
+ },
+ "e10.full1024.max": {
+  "value": 8.664931430951778,
+  "text": "8.66",
+  "source": "E10 derived"
+ },
+ "e10.ratio.min": {
+  "value": 1.8570030828396953,
+  "text": "1.86",
+  "source": "E10 derived"
+ },
+ "e10.ratio.max": {
+  "value": 2.0624913194979206,
+  "text": "2.06",
+  "source": "E10 derived"
+ },
+ "e10.configs": {
+  "value": 12,
+  "text": "12",
+  "source": "E10 derived"
+ },
+ "e10.cpuP": {
+  "value": 2,
+  "text": "2",
+  "source": "E10_results.json cpus"
+ },
+ "e10.cpuE": {
+  "value": 12,
+  "text": "12",
+  "source": "E10_results.json cpus"
+ },
+ "e11.verdict": {
+  "value": "A-SUCCESS",
+  "text": "A-SUCCESS",
+  "source": "E11_results.json"
+ },
+ "e11.768.raw.bpk": {
+  "value": 4108.3,
+  "text": "4108.3",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.rec": {
+  "value": 2400.0,
+  "text": "2400.0",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.red": {
+  "value": 0.0,
+  "text": "0.0",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.rd": {
+  "value": 0.024,
+  "text": "0.02",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.full": {
+  "value": 0.1248,
+  "text": "0.12",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.kpm": {
+  "value": 255,
+  "text": "255",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.raw.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/768/raw"
+ },
+ "e11.768.seed.bpk": {
+  "value": 77.0,
+  "text": "77.0",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.rec": {
+  "value": 64.0,
+  "text": "64.0",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.red": {
+  "value": 98.13,
+  "text": "98.1",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.rd": {
+  "value": 0.106,
+  "text": "0.11",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.full": {
+  "value": 0.2057,
+  "text": "0.21",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.kpm": {
+  "value": 13617,
+  "text": "13\\,617",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.seed.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/768/seed"
+ },
+ "e11.768.B1.bpk": {
+  "value": 587.8,
+  "text": "587.8",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.rec": {
+  "value": 513.0,
+  "text": "513.0",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.red": {
+  "value": 85.69,
+  "text": "85.7",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.rd": {
+  "value": 0.1057,
+  "text": "0.11",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.full": {
+  "value": 0.2054,
+  "text": "0.21",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.kpm": {
+  "value": 1784,
+  "text": "1784",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B1.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/768/B1"
+ },
+ "e11.768.B4.bpk": {
+  "value": 514.5,
+  "text": "514.5",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.rec": {
+  "value": 462.6,
+  "text": "462.6",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.red": {
+  "value": 87.48,
+  "text": "87.5",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.rd": {
+  "value": 2.1577,
+  "text": "2.16",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.full": {
+  "value": 2.26,
+  "text": "2.26",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.kpm": {
+  "value": 2038,
+  "text": "2038",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.B4.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/768/B4"
+ },
+ "e11.768.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.1024.raw.bpk": {
+  "value": 4108.3,
+  "text": "4108.3",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.rec": {
+  "value": 3168.0,
+  "text": "3168.0",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.red": {
+  "value": 0.0,
+  "text": "0.0",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.rd": {
+  "value": 0.0244,
+  "text": "0.02",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.full": {
+  "value": 0.1768,
+  "text": "0.18",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.kpm": {
+  "value": 255,
+  "text": "255",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.raw.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1024/raw"
+ },
+ "e11.1024.seed.bpk": {
+  "value": 77.0,
+  "text": "77.0",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.rec": {
+  "value": 64.0,
+  "text": "64.0",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.red": {
+  "value": 98.13,
+  "text": "98.1",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.rd": {
+  "value": 0.1558,
+  "text": "0.16",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.full": {
+  "value": 0.3071,
+  "text": "0.31",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.kpm": {
+  "value": 13617,
+  "text": "13\\,617",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.seed.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1024/seed"
+ },
+ "e11.1024.B1.bpk": {
+  "value": 685.7,
+  "text": "685.7",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.rec": {
+  "value": 663.0,
+  "text": "663.0",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.red": {
+  "value": 83.31,
+  "text": "83.3",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.rd": {
+  "value": 0.1557,
+  "text": "0.16",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.full": {
+  "value": 0.3067,
+  "text": "0.31",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.kpm": {
+  "value": 1529,
+  "text": "1529",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B1.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1024/B1"
+ },
+ "e11.1024.B4.bpk": {
+  "value": 685.7,
+  "text": "685.7",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.rec": {
+  "value": 594.3,
+  "text": "594.3",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.red": {
+  "value": 83.31,
+  "text": "83.3",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.rd": {
+  "value": 4.0499,
+  "text": "4.05",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.full": {
+  "value": 4.2099,
+  "text": "4.21",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.kpm": {
+  "value": 1529,
+  "text": "1529",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.B4.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1024/B4"
+ },
+ "e11.1024.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.640.raw.bpk": {
+  "value": 20492.3,
+  "text": "20\\,492.3",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.rec": {
+  "value": 19888.0,
+  "text": "19\\,888.0",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.red": {
+  "value": 0.0,
+  "text": "0.0",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.rd": {
+  "value": 0.0456,
+  "text": "0.05",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.full": {
+  "value": 5.6985,
+  "text": "5.70",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.kpm": {
+  "value": 51,
+  "text": "51",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.raw.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/640/raw"
+ },
+ "e11.640.FRPAD.bpk": {
+  "value": 4693.6,
+  "text": "4693.6",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.rec": {
+  "value": 4609.7,
+  "text": "4609.7",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.red": {
+  "value": 77.10000000000001,
+  "text": "77.1",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.rd": {
+  "value": 5.9099,
+  "text": "5.91",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.full": {
+  "value": 11.8879,
+  "text": "11.89",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.kpm": {
+  "value": 223,
+  "text": "223",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.FRPAD.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/640/F_RPAD_m2"
+ },
+ "e11.640.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.976.raw.bpk": {
+  "value": 32780.3,
+  "text": "32\\,780.3",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.rec": {
+  "value": 31296.0,
+  "text": "31\\,296.0",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.red": {
+  "value": 0.0,
+  "text": "0.0",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.rd": {
+  "value": 0.0626,
+  "text": "0.06",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.full": {
+  "value": 13.1198,
+  "text": "13.12",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.kpm": {
+  "value": 32,
+  "text": "32",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.raw.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/976/raw"
+ },
+ "e11.976.FRPAD.bpk": {
+  "value": 8204.3,
+  "text": "8204.3",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.rec": {
+  "value": 6460.1,
+  "text": "6460.1",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.red": {
+  "value": 74.97,
+  "text": "75.0",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.rd": {
+  "value": 13.4352,
+  "text": "13.44",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.full": {
+  "value": 26.4819,
+  "text": "26.48",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.kpm": {
+  "value": 128,
+  "text": "128",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.FRPAD.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/976/F_RPAD_m2"
+ },
+ "e11.976.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.1344.raw.bpk": {
+  "value": 45068.3,
+  "text": "45\\,068.3",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.rec": {
+  "value": 43088.0,
+  "text": "43\\,088.0",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.red": {
+  "value": 0.0,
+  "text": "0.0",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.rd": {
+  "value": 0.0914,
+  "text": "0.09",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.full": {
+  "value": 24.1758,
+  "text": "24.18",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.kpm": {
+  "value": 23,
+  "text": "23",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.raw.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1344/raw"
+ },
+ "e11.1344.FRPAD.bpk": {
+  "value": 8207.2,
+  "text": "8207.2",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.rec": {
+  "value": 6997.1,
+  "text": "6997.1",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.red": {
+  "value": 81.78999999999999,
+  "text": "81.8",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.rd": {
+  "value": 23.9851,
+  "text": "23.99",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.full": {
+  "value": 47.8098,
+  "text": "47.81",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.kpm": {
+  "value": 128,
+  "text": "128",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.FRPAD.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11_results.json results/1344/F_RPAD_m2"
+ },
+ "e11.1344.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.keys": {
+  "value": 10000,
+  "text": "10\\,000",
+  "source": "E11_results.json"
+ },
+ "e11.loads": {
+  "value": 140000,
+  "text": "140\\,000",
+  "source": "E11 derived: keys x variants"
+ },
+ "e11.fail": {
+  "value": 0,
+  "text": "0",
+  "source": "E11 derived"
+ },
+ "e11.page": {
+  "value": 4096,
+  "text": "4096",
+  "source": "E11_results.json page_size"
+ },
+ "e11.red.kem.min": {
+  "value": 83.31,
+  "text": "83.3",
+  "source": "E11 derived"
+ },
+ "e11.red.kem.max": {
+  "value": 87.48,
+  "text": "87.5",
+  "source": "E11 derived"
+ },
+ "e11.red.fr.min": {
+  "value": 74.97,
+  "text": "75.0",
+  "source": "E11 derived"
+ },
+ "e11.red.fr.max": {
+  "value": 81.78999999999999,
+  "text": "81.8",
+  "source": "E11 derived"
+ },
+ "e11.red.min": {
+  "value": 74.97,
+  "text": "75.0",
+  "source": "E11 derived"
+ },
+ "e11.red.max": {
+  "value": 87.48,
+  "text": "87.5",
+  "source": "E11 derived"
+ },
+ "e11.768.b4vsb1": {
+  "value": 73.29999999999995,
+  "text": "73.3",
+  "source": "E11 derived"
+ },
+ "e11.768.B4.recred": {
+  "value": 80.72500000000001,
+  "text": "80.7",
+  "source": "E11 derived: record-level reduction"
+ },
+ "e11.768.raw.slack": {
+  "value": 1708.3000000000002,
+  "text": "1708",
+  "source": "E11 derived: page slack of a raw key"
+ },
+ "e11.1024.B4.recred": {
+  "value": 81.2405303030303,
+  "text": "81.2",
+  "source": "E11 derived: record-level reduction"
+ },
+ "e11.1024.raw.slack": {
+  "value": 940.3000000000002,
+  "text": "940",
+  "source": "E11 derived: page slack of a raw key"
+ },
+ "all.red.min": {
+  "value": 76.81862505028157,
+  "text": "76.8",
+  "source": "derived"
+ },
+ "all.red.max": {
+  "value": 83.7584320460453,
+  "text": "83.8",
+  "source": "derived"
+ },
+ "all.excess.min": {
+  "value": 0.8522141402805383,
+  "text": "0.85",
+  "source": "derived"
+ },
+ "all.excess.max": {
+  "value": 1.717651617178495,
+  "text": "1.72",
+  "source": "derived"
+ },
+ "all.keys": {
+  "value": 260000,
+  "text": "260\\,000",
+  "source": "derived"
+ }
+}

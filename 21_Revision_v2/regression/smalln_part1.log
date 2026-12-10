@@ -1,0 +1,9 @@
+tables/b4_N6_1.bin: N=6 m=1 R=2 vectors=15625 classes=[233,15392] compact_bodies_tested=256 radix_bodies_tested=65536 (exhaustive) mismatches=0
+tables/b4_N8_2.bin: N=8 m=1 R=3 vectors=390625 classes=[49729,340896] compact_bodies_tested=65536 radix_bodies_tested=16777216 (exhaustive) mismatches=0
+tables/b4_N8_1_2.bin: N=8 m=2 R=3 vectors=390625 classes=[129,49600,340896] compact_bodies_tested=256,65536 radix_bodies_tested=16777216 (exhaustive) mismatches=0
+tables/b4_N10_2.bin: N=10 m=1 R=3 vectors=9765625 classes=[58085,9707540] compact_bodies_tested=65536 radix_bodies_tested=16777216 (exhaustive) mismatches=0
+
+real	0m9.624s
+user	0m0.015s
+sys	0m0.000s
+exit=0

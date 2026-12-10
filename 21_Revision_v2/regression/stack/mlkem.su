@@ -1,0 +1,15 @@
+mlkem.c:74:12:sample_ntt	944	static
+mlkem.c:19:13:init_tables.part.0	48	static
+mlkem.c:10:8:mlkem_ek_bytes	8	static
+mlkem.c:11:8:mlkem_dk_bytes	8	static
+mlkem.c:12:8:mlkem_ct_bytes	8	static
+mlkem.c:25:10:kem_modq	8	static
+mlkem.c:33:6:kem_ntt	128	static
+mlkem.c:47:6:kem_invntt	192	static
+mlkem.c:62:6:kem_basemul_acc	208	static
+mlkem.c:90:5:kem_expand_matrix	96	static
+mlkem.c:97:6:kem_cbd	56	static
+mlkem.c:116:6:kem_encode12	16	static
+mlkem.c:125:6:kem_decode12_raw	8	static
+mlkem.c:132:5:mlkem_keygen_internal	13232	static
+mlkem.c:165:5:mlkem_encaps_internal	15472	static

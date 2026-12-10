@@ -1,0 +1,6 @@
+tables/b4_N11_2_3.bin: N=11 m=2 R=4 vectors=48828125 classes=[55617,16412508,32360000] compact_bodies_tested=65536,16777216 radix_bodies_tested=50925277 (prefix+random) mismatches=0
+
+real	1m54.832s
+user	0m0.015s
+sys	0m0.015s
+exit=0

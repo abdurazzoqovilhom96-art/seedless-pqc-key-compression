@@ -1,0 +1,22 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+fuzz.c:11:10: fatal error: rrc.h: No such file or directory
+   11 | #include "rrc.h"
+      |          ^~~~~~~
+compilation terminated.
+cc1: fatal error: /keccak.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /mlkem.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /mldsa.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /rrc.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /bignum.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /b4.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /b4ct.c: No such file or directory
+compilation terminated.
+cc1: fatal error: /frodo.c: No such file or directory
+compilation terminated.
+build_exit=True

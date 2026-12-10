@@ -1,0 +1,229 @@
+
+divscan/keccak_Os.o:     file format pe-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <keccakf>:
+   0:	push   %r14
+   2:	push   %r13
+   4:	push   %r12
+   6:	push   %rbp
+   7:	push   %rdi
+   8:	push   %rsi
+   9:	push   %rbx
+   a:	sub    $0x30,%rsp
+   e:	xor    %r10d,%r10d
+  11:	mov    $0x5,%r9d
+  17:	lea    0x0(%rip),%rbx        # 1e <keccakf+0x1e>
+  1e:	lea    0x60(%rip),%rbp        # 85 <keccakf+0x85>
+  25:	lea    0xc0(%rip),%r12        # ec <keccakf+0xec>
+  2c:	mov    %rcx,%r8
+  2f:	xor    %eax,%eax
+  31:	mov    (%r8,%rax,1),%rdx
+  35:	xor    0x28(%r8,%rax,1),%rdx
+  3a:	xor    0x50(%r8,%rax,1),%rdx
+  3f:	xor    0x78(%r8,%rax,1),%rdx
+  44:	xor    0xa0(%r8,%rax,1),%rdx
+  4c:	mov    %rdx,0x8(%rsp,%rax,1)
+  51:	add    $0x8,%rax
+  55:	cmp    $0x28,%rax
+  59:	jne    31 <keccakf+0x31>
+  5b:	mov    %r8,%r13
+  5e:	mov    %r8,%rsi
+  61:	xor    %ecx,%ecx
+  63:	lea    0x4(%rcx),%eax
+  66:	inc    %ecx
+  68:	cltd
+  69:	idiv   %r9d
+  6c:	mov    %ecx,%eax
+  6e:	mov    %rdx,%r14
+  71:	cltd
+  72:	idiv   %r9d
+  75:	xor    %eax,%eax
+  77:	mov    0x8(%rsp,%rdx,8),%rdx
+  7c:	rol    $1,%rdx
+  7f:	xor    0x8(%rsp,%r14,8),%rdx
+  84:	xor    %rdx,(%rsi,%rax,8)
+  88:	add    $0x5,%rax
+  8c:	cmp    $0x19,%rax
+  90:	jne    84 <keccakf+0x84>
+  92:	add    $0x8,%rsi
+  96:	cmp    $0x5,%ecx
+  99:	jne    63 <keccakf+0x63>
+  9b:	mov    0x8(%r8),%r14
+  9f:	xor    %eax,%eax
+  a1:	mov    (%rbx,%rax,1),%edx
+  a4:	mov    0x0(%rbp,%rax,1),%ecx
+  a8:	add    $0x4,%rax
+  ac:	lea    (%r8,%rdx,8),%rsi
+  b0:	mov    %r14,%rdx
+  b3:	rol    %cl,%rdx
+  b6:	mov    (%rsi),%r14
+  b9:	mov    %rdx,(%rsi)
+  bc:	cmp    $0x60,%rax
+  c0:	jne    a1 <keccakf+0xa1>
+  c2:	xor    %r14d,%r14d
+  c5:	mov    $0xa,%ecx
+  ca:	lea    0x8(%rsp),%rdi
+  cf:	mov    %r13,%rsi
+  d2:	rep movsl (%rsi),(%rdi)
+  d4:	mov    $0x1,%ecx
+  d9:	mov    %ecx,%eax
+  db:	cltd
+  dc:	idiv   %r9d
+  df:	lea    0x1(%rcx),%eax
+  e2:	mov    0x8(%rsp,%rdx,8),%rsi
+  e7:	cltd
+  e8:	idiv   %r9d
+  eb:	not    %rsi
+  ee:	and    0x8(%rsp,%rdx,8),%rsi
+  f3:	xor    %rsi,-0x8(%r13,%rcx,8)
+  f8:	inc    %rcx
+  fb:	cmp    $0x6,%rcx
+  ff:	jne    d9 <keccakf+0xd9>
+ 101:	add    $0x5,%r14d
+ 105:	add    $0x28,%r13
+ 109:	cmp    $0x19,%r14d
+ 10d:	jne    c5 <keccakf+0xc5>
+ 10f:	mov    (%r12,%r10,8),%rax
+ 113:	inc    %r10
+ 116:	xor    %rax,(%r8)
+ 119:	cmp    $0x18,%r10
+ 11d:	jne    2f <keccakf+0x2f>
+ 123:	add    $0x30,%rsp
+ 127:	pop    %rbx
+ 128:	pop    %rsi
+ 129:	pop    %rdi
+ 12a:	pop    %rbp
+ 12b:	pop    %r12
+ 12d:	pop    %r13
+ 12f:	pop    %r14
+ 131:	ret
+
+0000000000000132 <xor_byte>:
+ 132:	mov    %rdx,%rax
+ 135:	and    $0x7,%edx
+ 138:	mov    %rcx,%r9
+ 13b:	movzbl %r8b,%r8d
+ 13f:	and    $0xfffffffffffffff8,%rax
+ 143:	lea    0x0(,%rdx,8),%ecx
+ 14a:	shl    %cl,%r8
+ 14d:	xor    %r8,(%r9,%rax,1)
+ 151:	ret
+
+0000000000000152 <sponge>:
+ 152:	push   %rbp
+ 153:	push   %rdi
+ 154:	push   %rsi
+ 155:	push   %rbx
+ 156:	sub    $0xf8,%rsp
+ 15d:	xor    %eax,%eax
+ 15f:	mov    %rcx,%rsi
+ 162:	lea    0x28(%rsp),%rdi
+ 167:	mov    $0x32,%ecx
+ 16c:	mov    %edx,%ebp
+ 16e:	rep stos %eax,(%rdi)
+ 170:	mov    %r8,%rbx
+ 173:	lea    (%r8,%r9,1),%rdi
+ 177:	xor    %edx,%edx
+ 179:	cmp    %rdi,%rbx
+ 17c:	je     1aa <sponge+0x58>
+ 17e:	movzbl (%rbx),%r8d
+ 182:	lea    0x1(%rdx),%r10
+ 186:	lea    0x28(%rsp),%rcx
+ 18b:	call   132 <xor_byte>
+ 190:	cmp    %r10,%rsi
+ 193:	jne    1a2 <sponge+0x50>
+ 195:	lea    0x28(%rsp),%rcx
+ 19a:	call   0 <keccakf>
+ 19f:	xor    %r10d,%r10d
+ 1a2:	inc    %rbx
+ 1a5:	mov    %r10,%rdx
+ 1a8:	jmp    179 <sponge+0x27>
+ 1aa:	movzbl %bpl,%r8d
+ 1ae:	lea    0x28(%rsp),%rcx
+ 1b3:	call   132 <xor_byte>
+ 1b8:	lea    -0x1(%rsi),%rdx
+ 1bc:	mov    $0x80,%r8d
+ 1c2:	lea    0x28(%rsp),%rcx
+ 1c7:	call   132 <xor_byte>
+ 1cc:	lea    0x28(%rsp),%rcx
+ 1d1:	call   0 <keccakf>
+ 1d6:	mov    0x140(%rsp),%rbx
+ 1de:	mov    0x148(%rsp),%rdi
+ 1e6:	xor    %eax,%eax
+ 1e8:	add    %rbx,%rdi
+ 1eb:	cmp    %rbx,%rdi
+ 1ee:	je     223 <sponge+0xd1>
+ 1f0:	cmp    %rsi,%rax
+ 1f3:	jne    201 <sponge+0xaf>
+ 1f5:	lea    0x28(%rsp),%rcx
+ 1fa:	call   0 <keccakf>
+ 1ff:	xor    %eax,%eax
+ 201:	mov    %rax,%rdx
+ 204:	mov    %eax,%ecx
+ 206:	inc    %rbx
+ 209:	inc    %rax
+ 20c:	shr    $0x3,%rdx
+ 210:	and    $0x7,%ecx
+ 213:	mov    0x28(%rsp,%rdx,8),%rdx
+ 218:	shl    $0x3,%ecx
+ 21b:	shr    %cl,%rdx
+ 21e:	mov    %dl,-0x1(%rbx)
+ 221:	jmp    1eb <sponge+0x99>
+ 223:	add    $0xf8,%rsp
+ 22a:	pop    %rbx
+ 22b:	pop    %rsi
+ 22c:	pop    %rdi
+ 22d:	pop    %rbp
+ 22e:	ret
+
+000000000000022f <sha3_256>:
+ 22f:	sub    $0x38,%rsp
+ 233:	mov    %rcx,0x20(%rsp)
+ 238:	mov    %r8,%r9
+ 23b:	mov    $0x88,%ecx
+ 240:	mov    %rdx,%r8
+ 243:	movq   $0x20,0x28(%rsp)
+ 24c:	mov    $0x6,%edx
+ 251:	call   152 <sponge>
+ 256:	nop
+ 257:	add    $0x38,%rsp
+ 25b:	ret
+
+000000000000025c <sha3_512>:
+ 25c:	sub    $0x38,%rsp
+ 260:	mov    %rcx,0x20(%rsp)
+ 265:	mov    %r8,%r9
+ 268:	mov    $0x48,%ecx
+ 26d:	mov    %rdx,%r8
+ 270:	movq   $0x40,0x28(%rsp)
+ 279:	mov    $0x6,%edx
+ 27e:	call   152 <sponge>
+ 283:	nop
+ 284:	add    $0x38,%rsp
+ 288:	ret
+
+0000000000000289 <shake128>:
+ 289:	sub    $0x38,%rsp
+ 28d:	mov    %rdx,0x28(%rsp)
+ 292:	mov    $0x1f,%edx
+ 297:	mov    %rcx,0x20(%rsp)
+ 29c:	mov    $0xa8,%ecx
+ 2a1:	call   152 <sponge>
+ 2a6:	nop
+ 2a7:	add    $0x38,%rsp
+ 2ab:	ret
+
+00000000000002ac <shake256>:
+ 2ac:	sub    $0x38,%rsp
+ 2b0:	mov    %rdx,0x28(%rsp)
+ 2b5:	mov    $0x1f,%edx
+ 2ba:	mov    %rcx,0x20(%rsp)
+ 2bf:	mov    $0x88,%ecx
+ 2c4:	call   152 <sponge>
+ 2c9:	nop
+ 2ca:	add    $0x38,%rsp
+ 2ce:	ret
+ 2cf:	nop

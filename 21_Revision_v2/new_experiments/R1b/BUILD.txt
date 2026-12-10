@@ -1,0 +1,1 @@
+build-cmd: gcc -O2 -std=gnu11 -Wall -Wextra -Wno-unused-parameter -march=x86-64-v2 -I$S -o r1b.exe r1b.c $S/{keccak,mlkem,mldsa,rrc,bignum,b4,b4ct}.c (S = 12_Optimized_Implementation/src)

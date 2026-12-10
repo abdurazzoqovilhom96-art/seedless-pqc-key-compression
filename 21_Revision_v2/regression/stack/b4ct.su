@@ -1,0 +1,12 @@
+b4ct.c:52:13:v_shr_pub	56	static
+b4ct.c:59:13:v_shl_pub	32	static
+b4ct.c:96:13:v_from_bytes	64	static
+b4ct.c:126:13:ct_counts	320	static
+b4ct.c:77:13:v_divexact_pub	704	static
+b4ct.c:153:13:ct_row_step.isra	24	static
+b4ct.c:67:13:v_shift_var	1392	static
+b4ct.c:142:13:ct_row_start.isra	1392	static
+b4ct.c:107:5:b4ct_init	144	static
+b4ct.c:123:6:b4ct_free	64	static
+b4ct.c:170:8:b4ct_encode	7920	static
+b4ct.c:277:5:b4ct_decode	13296	static

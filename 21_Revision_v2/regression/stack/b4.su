@@ -1,0 +1,12 @@
+b4.c:16:13:multinomial3	96	static
+b4.c:9:6:digits_class	80	static
+b4.c:88:5:b4_load	176	static
+b4.c:128:6:b4_free	64	static
+b4.c:134:8:radix5_body_bytes	1360	static
+b4.c:143:8:radix5_pack	752	static
+b4.c:156:5:radix5_unpack	1408	static
+b4.c:180:8:b4_encode	4144	static
+b4.c:200:5:b4_decode	8848	static
+b4.c:232:8:rans_stream	4128	static
+b4.c:260:8:rpad_encode	4304	static
+b4.c:269:5:rpad_decode	4304	static

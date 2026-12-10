@@ -1,0 +1,6 @@
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+r1c_O2.exe flags: -O2 -std=gnu11 -Wall -Wextra -Wno-unused-parameter -march=x86-64-v2; b4ct_O2.o instructions = 3323, DIV/IDIV = 0; sha256 = 850036662bf99b1d9bd9bec7d7f33485d36496202ad43505508a64f4d21c45f5
+r1c_O3.exe flags: -O3 -std=gnu11 -Wall -Wextra -Wno-unused-parameter -march=x86-64-v2; b4ct_O3.o instructions = 4698, DIV/IDIV = 0; sha256 = 46757d30c568553795fb0dabbddd50d746555d0e3ac9e528969ba617a2adbc49
+r1c_Os.exe flags: -Os -std=gnu11 -Wall -Wextra -Wno-unused-parameter -march=x86-64-v2; b4ct_Os.o instructions = 1589, DIV/IDIV = 0; sha256 = deb08b4b0f4ec64f6ae0b2f667b1be576378424b84809f7710f4b160107e0be3
+sources: S = 25_GitHub_Repository/seedless-pqc-key-compression/12_Optimized_Implementation/src (identical to 12_Optimized_Implementation/src; b4ct.c SHA-256 b63ffefa936e7bfc35d67cc8338eaa40ae94b6d1d976f82e5c9a04582064bf7d)
+note: instruction counts here are lines with an address in objdump -d output; E10 BUILD_INFO used a different count, so the two counts are not comparable. The DIV/IDIV regex was checked on mlkem.c at -Os (finds 5, as in regression/divscan).

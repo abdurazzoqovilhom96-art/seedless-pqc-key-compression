@@ -1,0 +1,598 @@
+        -:    0:Source:../../25_GitHub_Repository/seedless-pqc-key-compression/12_Optimized_Implementation/src/b4ct.c
+        -:    0:Graph:cf/g_26/b4ct.gcno
+        -:    0:Data:cf/g_26/b4ct.gcda
+        -:    0:Runs:1
+        -:    1:/* Constant-time B4 encoder / decoder (T2). Bit-exact with b4.c. See b4ct.h for the threat model. */
+        -:    2:#include "b4ct.h"
+        -:    3:#include <stdlib.h>
+        -:    4:#include <string.h>
+        -:    5:
+        -:    6:typedef uint64_t u64;
+        -:    7:typedef unsigned __int128 u128;
+        -:    8:#define P13 1220703125ULL /* 5^13 < 2^31 */
+        -:    9:
+        -:   10:/* ---- constant-time scalar helpers (operands are small: |x| < 2^62) ---- */
+    #####:   11:static inline u64 msk(u64 bit) { return (u64)0 - (bit & 1); }
+       1*:   12:static inline u64 lt_i(int64_t x, int64_t y) { return (u64)(x - y) >> 63; }                 /* 1 iff x < y */
+    3073*:   13:static inline u64 eq_i(int64_t x, int64_t y) { u64 d = (u64)(x ^ y); return 1 ^ ((d | ((u64)0 - d)) >> 63); }
+    1537*:   14:static inline u64 sel_u(u64 m, u64 a, u64 b) { return (a & m) | (b & ~m); }
+        -:   15:
+        -:   16:/* floor(cur / 5^13) and cur mod 5^13 for cur < 2^63, without a DIV instruction at any optimisation level (hardening 2026-12-06:
+        -:   17: * gcc -Os compiled the former "cur / P13" into DIV on secret data). M = floor(2^64 / 5^13); the estimate mulhi(cur, M) is q or q - 1
+        -:   18: * because cur (2^64/d - M) / 2^64 < cur / 2^64 < 1/2; one masked correction step fixes it. */
+        -:   19:#define P13_RECIP 15111572745ULL
+function ct_divmod_p13 called 13566 returned 100% blocks executed 100%
+    13566:   20:static inline u64 ct_divmod_p13(u64 cur, u64 *rem) {
+    13566:   21:    u64 q = (u64)(((u128)cur * P13_RECIP) >> 64);
+    13566:   22:    u64 r = cur - q * P13;                               /* r < 2 * 5^13 < 2^32 */
+    13566:   23:    u64 ge = ((r - P13) >> 63) ^ 1;                      /* 1 iff r >= 5^13 */
+    13566:   24:    *rem = r - (P13 & msk(ge));
+    13566:   25:    return q + ge;
+        -:   26:}
+        -:   27:
+        -:   28:/* ---- fixed-width big integers (n limbs, little endian) ---- */
+      58*:   29:static void v_zero(u64 *r, int n) { for (int i = 0; i < n; i++) r[i] = 0; }
+branch  0 never executed
+branch  1 never executed
+branch  2 never executed
+branch  3 never executed
+branch  4 never executed
+branch  5 never executed
+branch  6 never executed
+branch  7 never executed
+branch  8 never executed
+branch  9 never executed (fallthrough)
+branch 10 never executed
+branch 11 never executed
+branch 12 never executed
+branch 13 never executed
+branch 14 never executed
+branch 15 never executed
+branch 16 never executed
+branch 17 never executed (fallthrough)
+branch 18 never executed
+branch 19 never executed (fallthrough)
+branch 20 never executed
+branch 21 never executed (fallthrough)
+branch 22 never executed
+branch 23 never executed (fallthrough)
+branch 24 taken 57
+branch 25 taken 1 (fallthrough)
+function v_sel called 0 returned 0% blocks executed 0%
+    #####:   30:static void v_sel(u64 *r, u64 m, const u64 *a, const u64 *b, int n) { for (int i = 0; i < n; i++) r[i] = (a[i] & m) | (b[i] & ~m); }
+branch  0 never executed
+branch  1 never executed (fallthrough)
+function v_add_m called 0 returned 0% blocks executed 0%
+    #####:   31:static void v_add_m(u64 *r, const u64 *a, const u64 *b, u64 m, int n) {     /* r = a + (b & m) */
+        -:   32:    u64 c = 0;
+    #####:   33:    for (int i = 0; i < n; i++) { u128 s = (u128)a[i] + (b[i] & m) + c; r[i] = (u64)s; c = (u64)(s >> 64); }
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   34:}
+function v_sub_m called 0 returned 0% blocks executed 0%
+    #####:   35:static u64 v_sub_m(u64 *r, const u64 *a, const u64 *b, u64 m, int n) {     /* r = a - (b & m), returns borrow */
+        -:   36:    u64 br = 0;
+    #####:   37:    for (int i = 0; i < n; i++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   38:        u64 ai = a[i], bi = b[i] & m, d = ai - bi, b1 = ai < bi, d2 = d - br, b2 = d < br;
+    #####:   39:        r[i] = d2; br = b1 | b2;
+        -:   40:    }
+    #####:   41:    return br;
+        -:   42:}
+function v_lt called 1 returned 100% blocks executed 100%
+        1:   43:static u64 v_lt(const u64 *a, const u64 *b, int n) {                        /* 1 iff a < b */
+        -:   44:    u64 br = 0;
+       58:   45:    for (int i = 0; i < n; i++) { u64 ai = a[i], bi = b[i], d = ai - bi, b1 = ai < bi, b2 = d < br; br = b1 | b2; }
+branch  0 taken 57
+branch  1 taken 1 (fallthrough)
+        1:   46:    return br;
+        -:   47:}
+        -:   48:static void v_mul_small(u64 *r, const u64 *a, u64 m, u64 add, int n) {     /* r = a * m + add (m may be secret) */
+        -:   49:    u64 c = add;
+    #####:   50:    for (int i = 0; i < n; i++) { u128 p = (u128)a[i] * m + c; r[i] = (u64)p; c = (u64)(p >> 64); }
+branch  0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+branch  3 never executed (fallthrough)
+branch  4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed
+branch  9 never executed (fallthrough)
+branch 10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed
+branch 15 never executed (fallthrough)
+        -:   51:}
+function v_shr_pub called 0 returned 0% blocks executed 0%
+    #####:   52:static void v_shr_pub(u64 *r, const u64 *a, int s, int n) {                /* public shift amount */
+    #####:   53:    int L = s >> 6, b = s & 63;
+    #####:   54:    for (int i = 0; i < n; i++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   55:        u64 lo = (i + L < n) ? a[i + L] : 0, hi = (i + L + 1 < n) ? a[i + L + 1] : 0;
+branch  0 never executed (fallthrough)
+branch  1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    #####:   56:        r[i] = b ? (lo >> b) | (hi << (64 - b)) : lo;
+branch  0 never executed (fallthrough)
+branch  1 never executed
+        -:   57:    }
+    #####:   58:}
+function v_shl_pub called 0 returned 0% blocks executed 0%
+    #####:   59:static void v_shl_pub(u64 *r, const u64 *a, int s, int n) {
+    #####:   60:    int L = s >> 6, b = s & 63;
+    #####:   61:    for (int i = n - 1; i >= 0; i--) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   62:        u64 hi = (i - L >= 0) ? a[i - L] : 0, lo = (i - L - 1 >= 0) ? a[i - L - 1] : 0;
+branch  0 never executed (fallthrough)
+branch  1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    #####:   63:        r[i] = b ? (hi << b) | (lo >> (64 - b)) : hi;
+branch  0 never executed (fallthrough)
+branch  1 never executed
+        -:   64:    }
+    #####:   65:}
+        -:   66:/* secret shift amount s in [0, 8191]: fixed barrel shifter (13 stages, every stage always computed) */
+function v_shift_var called 0 returned 0% blocks executed 0%
+    #####:   67:static void v_shift_var(u64 *r, const u64 *a, u64 s, int left, int n) {
+        -:   68:    u64 x[B4CT_MAXL], t[B4CT_MAXL];
+    #####:   69:    memcpy(x, a, 8 * (size_t)n);
+    #####:   70:    for (int k = 0; k < 13; k++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   71:        if (left) v_shl_pub(t, x, 1 << k, n); else v_shr_pub(t, x, 1 << k, n);
+branch  0 never executed (fallthrough)
+branch  1 never executed
+call    2 never executed
+call    3 never executed
+    #####:   72:        v_sel(x, msk(s >> k), t, x, n);
+call    0 never executed
+        -:   73:    }
+    #####:   74:    memcpy(r, x, 8 * (size_t)n);
+    #####:   75:}
+        -:   76:/* exact division by a PUBLIC d >= 1 (requires d | a): shift out the power of two, then 2-adic inverse of the odd part */
+function v_divexact_pub called 0 returned 0% blocks executed 0%
+    #####:   77:static void v_divexact_pub(u64 *r, const u64 *a, u64 d, int n) {
+    #####:   78:    int t = __builtin_ctzll(d);
+    #####:   79:    u64 u = d >> t;
+        -:   80:    u64 x[B4CT_MAXL];
+    #####:   81:    v_shr_pub(x, a, t, n);
+call    0 never executed
+    #####:   82:    if (u != 1) {
+branch  0 never executed
+branch  1 never executed
+        -:   83:        u64 inv = u;                                  /* Newton iteration: inv = u^-1 mod 2^64 */
+    #####:   84:        for (int i = 0; i < 6; i++) inv *= 2 - u * inv;
+branch  0 never executed
+branch  1 never executed
+        -:   85:        u64 br = 0;
+    #####:   86:        for (int i = 0; i < n; i++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   87:            u64 s = x[i], c = s < br;
+    #####:   88:            s -= br;
+    #####:   89:            u64 q = s * inv;
+    #####:   90:            x[i] = q;
+    #####:   91:            br = (u64)(((u128)q * u) >> 64) + c;
+        -:   92:        }
+        -:   93:    }
+    #####:   94:    memcpy(r, x, 8 * (size_t)n);
+    #####:   95:}
+function v_from_bytes called 1 returned 100% blocks executed 100%
+        1:   96:static void v_from_bytes(u64 *r, const uint8_t *b, size_t len, int n) {
+        -:   97:    v_zero(r, n);
+      447:   98:    for (size_t i = 0; i < len; i++) r[i >> 3] |= (u64)b[i] << (8 * (i & 7));
+branch  0 taken 446
+branch  1 taken 1 (fallthrough)
+        1:   99:}
+function v_to_bytes called 0 returned 0% blocks executed 0%
+    #####:  100:static void v_to_bytes(const u64 *a, uint8_t *b, size_t len) {
+    #####:  101:    for (size_t i = 0; i < len; i++) b[i] = (uint8_t)(a[i >> 3] >> (8 * (i & 7)));
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  102:}
+        -:  103:
+        -:  104:/* ---- init ---- */
+    #####:  105:static void from_bn(u64 *r, const bn *x, int n) { for (int i = 0; i < n; i++) r[i] = i < x->n ? x->v[i] : 0; }
+branch  0 never executed (fallthrough)
+branch  1 never executed
+branch  2 never executed
+branch  3 never executed (fallthrough)
+branch  4 never executed (fallthrough)
+branch  5 never executed
+branch  6 never executed
+branch  7 never executed (fallthrough)
+        -:  106:
+function b4ct_init called 0 returned 0% blocks executed 0%
+    #####:  107:int b4ct_init(b4ct *c, const b4_table *t) {
+    #####:  108:    memset(c, 0, sizeof *c);
+    #####:  109:    c->t = t; c->N = t->N; c->m = t->m; c->R = t->R;
+    #####:  110:    c->NL = ((8 * t->R + 63) >> 6) + 1;                 /* public; shift instead of division so the object has no DIV at any -O level */
+    #####:  111:    if (c->NL > B4CT_MAXL || c->NL > BN_LIMBS) return -1;
+branch  0 never executed
+branch  1 never executed
+    #####:  112:    for (int j = 0; j < t->m; j++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  113:        c->prefix[j] = malloc(8 * (size_t)c->NL * (size_t)(t->N + 1));
+    #####:  114:        if (!c->prefix[j]) return -1;
+branch  0 never executed
+branch  1 never executed
+    #####:  115:        for (int b = 0; b <= t->N; b++) from_bn(c->prefix[j] + (size_t)b * c->NL, &t->prefix[j][b], c->NL);
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  116:        from_bn(c->size[j], &t->size[j], c->NL);
+        -:  117:    }
+    #####:  118:    v_zero(c->pow5N, c->NL);
+    #####:  119:    c->pow5N[0] = 1;
+    #####:  120:    for (int i = 0; i < t->N; i++) v_mul_small(c->pow5N, c->pow5N, 5, 0, c->NL);
+branch  0 never executed
+branch  1 never executed (fallthrough)
+        -:  121:    return 0;
+        -:  122:}
+function b4ct_free called 0 returned 0% blocks executed 0%
+    #####:  123:void b4ct_free(b4ct *c) { for (int j = 0; j < c->m; j++) free(c->prefix[j]); }
+branch  0 never executed
+branch  1 never executed (fallthrough)
+        -:  124:
+        -:  125:/* digit classes: x = 2 - d; |x| = 1 <=> d in {1,3}; x = 0 <=> d = 2; |x| = 2 <=> d in {0,4} */
+function ct_counts called 1 returned 100% blocks executed 100%
+        1:  126:static void ct_counts(const uint8_t *dg, int N, u64 *b, u64 *c) {
+        -:  127:    u64 bb = 0, cc = 0;
+     1537:  128:    for (int i = 0; i < N; i++) { int64_t d = dg[i]; bb += eq_i(d, 1) | eq_i(d, 3); cc += eq_i(d, 2); }
+branch  0 taken 1536
+branch  1 taken 1 (fallthrough)
+        1:  129:    *b = bb; *c = cc;
+        1:  130:}
+        -:  131:/* lo/hi of layer j at secret row b, by full scan */
+function ct_row called 1 returned 100% blocks executed 100%
+        1:  132:static void ct_row(const b4ct *c, int j, u64 b, int64_t *lo, int64_t *hi) {
+        -:  133:    u64 l = 0, h = 0;
+     1538:  134:    for (int bb = 0; bb <= c->N; bb++) {
+branch  0 taken 1537
+branch  1 taken 1 (fallthrough)
+        -:  135:        u64 e = msk(eq_i(bb, (int64_t)b));
+     1537:  136:        l = sel_u(e, (u64)(int64_t)c->t->lo[j][bb], l);
+     1537:  137:        h = sel_u(e, (u64)(int64_t)c->t->hi[j][bb], h);
+        -:  138:    }
+        1:  139:    *lo = (int64_t)l; *hi = (int64_t)h;
+        1:  140:}
+        -:  141:/* T = |T(b, 0)| = C(N, b) * 2^N for secret b */
+function ct_row_start called 0 returned 0% blocks executed 0%
+    #####:  142:static void ct_row_start(const b4ct *c, u64 b, u64 *T) {
+    #####:  143:    int N = c->N, n = c->NL;
+        -:  144:    u64 C[B4CT_MAXL], S[B4CT_MAXL];
+    #####:  145:    v_zero(C, n); C[0] = 1; v_zero(S, n);
+    #####:  146:    for (int k = 0; k <= N; k++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  147:        v_sel(S, msk(eq_i(k, (int64_t)b)), C, S, n);
+call    0 never executed
+    #####:  148:        if (k < N) { v_mul_small(C, C, (u64)(N - k), 0, n); v_divexact_pub(C, C, (u64)(k + 1), n); }
+branch  0 never executed (fallthrough)
+branch  1 never executed
+call    2 never executed
+        -:  149:    }
+    #####:  150:    v_shl_pub(T, S, N, n);
+call    0 never executed
+    #####:  151:}
+        -:  152:/* T(b, k+1) = T(b, k) * (N - b - k) / (2 (k + 1)); factor clamped at 0 beyond the row */
+function ct_row_step called 0 returned 0% blocks executed 0%
+    #####:  153:static void ct_row_step(const b4ct *c, u64 *T, u64 b, int k) {
+    #####:  154:    int64_t f = (int64_t)c->N - (int64_t)b - k;
+    #####:  155:    u64 fm = (u64)f & msk(1 ^ lt_i(f, 0));
+    #####:  156:    v_mul_small(T, T, fm, 0, c->NL);
+    #####:  157:    v_divexact_pub(T, T, (u64)(2 * (k + 1)), c->NL);
+call    0 never executed
+    #####:  158:}
+function ct_in_any_layer called 1 returned 100% blocks executed 100%
+        1:  159:static u64 ct_in_any_layer(const b4ct *c, u64 b, u64 cc) {
+        -:  160:    u64 any = 0;
+        2:  161:    for (int j = 0; j < c->m; j++) {
+branch  0 taken 1
+branch  1 taken 1 (fallthrough)
+        -:  162:        int64_t lo, hi;
+        1:  163:        ct_row(c, j, b, &lo, &hi);
+call    0 returned 1
+        1:  164:        any |= (1 ^ lt_i((int64_t)cc, lo)) & (1 ^ lt_i(hi, (int64_t)cc));
+        -:  165:    }
+        1:  166:    return any;
+        -:  167:}
+        -:  168:
+        -:  169:/* ---- encode ---- */
+function b4ct_encode called 0 returned 0% blocks executed 0%
+    #####:  170:size_t b4ct_encode(const b4ct *c, const uint8_t *dg, uint8_t *body, int *cls) {
+    #####:  171:    int N = c->N, n = c->NL, m = c->m;
+        -:  172:    u64 b, cc;
+    #####:  173:    ct_counts(dg, N, &b, &cc);
+call    0 never executed
+    #####:  174:    u64 a = (u64)N - b - cc;
+    #####:  175:    u64 P[B4CT_MAXL], Pj[B4CT_MAXL], found = 0, jsel = (u64)m;
+        -:  176:    int64_t losel = 0;
+        -:  177:    v_zero(P, n);
+    #####:  178:    for (int j = 0; j < m; j++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+        -:  179:        u64 l = 0, h = 0;
+        -:  180:        v_zero(Pj, n);
+    #####:  181:        for (int bb = 0; bb <= N; bb++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+        -:  182:            u64 e = msk(eq_i(bb, (int64_t)b));
+    #####:  183:            l = sel_u(e, (u64)(int64_t)c->t->lo[j][bb], l);
+    #####:  184:            h = sel_u(e, (u64)(int64_t)c->t->hi[j][bb], h);
+    #####:  185:            v_sel(Pj, e, c->prefix[j] + (size_t)bb * n, Pj, n);
+call    0 never executed
+        -:  186:        }
+    #####:  187:        u64 in = (1 ^ lt_i((int64_t)cc, (int64_t)l)) & (1 ^ lt_i((int64_t)h, (int64_t)cc));
+    #####:  188:        u64 take = in & (1 ^ found);
+    #####:  189:        jsel = sel_u(msk(take), (u64)j, jsel);
+    #####:  190:        losel = (int64_t)sel_u(msk(take), l, (u64)losel);
+    #####:  191:        v_sel(P, msk(take), Pj, P, n);
+call    0 never executed
+    #####:  192:        found |= take;
+        -:  193:    }
+    #####:  194:    int j = (int)jsel;   /* declassified: the class is revealed by the record length by design */
+    #####:  195:    *cls = j;
+    #####:  196:    if (j == m) {
+branch  0 never executed
+branch  1 never executed
+        -:  197:        u64 v[B4CT_MAXL];
+        -:  198:        v_zero(v, n);
+    #####:  199:        for (int i = N - 1; i >= 0; i--) v_mul_small(v, v, 5, dg[i], n);
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  200:        v_to_bytes(v, body, (size_t)c->R);
+call    0 never executed
+    #####:  201:        return (size_t)c->R;
+        -:  202:    }
+        -:  203:    u64 T[B4CT_MAXL], Tc[B4CT_MAXL], rin[B4CT_MAXL], M[B4CT_MAXL];
+    #####:  204:    ct_row_start(c, b, T);
+call    0 never executed
+        -:  205:    v_zero(rin, n); v_zero(Tc, n);
+    #####:  206:    for (int k = 0; k <= N; k++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  207:        u64 add = (1 ^ lt_i(k, losel)) & lt_i(k, (int64_t)cc);
+    #####:  208:        v_add_m(rin, rin, T, msk(add), n);
+call    0 never executed
+    #####:  209:        v_sel(Tc, msk(eq_i(k, (int64_t)cc)), T, Tc, n);
+call    0 never executed
+    #####:  210:        if (k < N) ct_row_step(c, T, b, k);
+branch  0 never executed (fallthrough)
+branch  1 never executed
+call    2 never executed
+        -:  211:    }
+    #####:  212:    u64 s = a + b;
+    #####:  213:    v_shift_var(M, Tc, s, 0, n);                       /* multinomial N!/(a! b! c!) */
+call    0 never executed
+        -:  214:    u64 r[B4CT_MAXL], t0[B4CT_MAXL], t1[B4CT_MAXL], t2[B4CT_MAXL];
+        -:  215:    v_zero(r, n);
+        -:  216:    u64 cnt0 = cc, cnt1 = b;                           /* count of |x| = 2 is implicit: t2 = M - t0 - t1 */
+    #####:  217:    for (int i = 0; i < N; i++) {
+branch  0 never executed
+branch  1 never executed
+    #####:  218:        u64 nn = (u64)(N - i);
+    #####:  219:        int64_t d = dg[i];
+    #####:  220:        u64 g0 = eq_i(d, 2), g1 = eq_i(d, 1) | eq_i(d, 3), g2 = eq_i(d, 0) | eq_i(d, 4);
+    #####:  221:        v_mul_small(t0, M, cnt0, 0, n); v_divexact_pub(t0, t0, nn, n);
+call    0 never executed
+    #####:  222:        v_mul_small(t1, M, cnt1, 0, n); v_divexact_pub(t1, t1, nn, n);
+call    0 never executed
+    #####:  223:        v_sub_m(t2, M, t0, ~(u64)0, n); v_sub_m(t2, t2, t1, ~(u64)0, n);   /* t0 + t1 + t2 = M */
+call    0 never executed
+call    1 never executed
+    #####:  224:        v_add_m(r, r, t0, msk(g1 | g2), n);
+call    0 never executed
+    #####:  225:        v_add_m(r, r, t1, msk(g2), n);
+call    0 never executed
+    #####:  226:        v_sel(M, msk(g0), t0, M, n);
+call    0 never executed
+    #####:  227:        v_sel(M, msk(g1), t1, M, n);
+call    0 never executed
+    #####:  228:        v_sel(M, msk(g2), t2, M, n);
+call    0 never executed
+    #####:  229:        cnt0 -= g0; cnt1 -= g1;
+        -:  230:    }
+        -:  231:    u64 S[B4CT_MAXL], tmp[B4CT_MAXL];
+        -:  232:    v_zero(S, n);
+    #####:  233:    for (int i = N - 1; i >= 0; i--) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  234:        int64_t d = dg[i];
+    #####:  235:        u64 nz = 1 ^ eq_i(d, 2), neg = eq_i(d, 3) | eq_i(d, 4);
+    #####:  236:        v_shl_pub(tmp, S, 1, n);
+call    0 never executed
+    #####:  237:        tmp[0] |= neg;
+    #####:  238:        v_sel(S, msk(nz), tmp, S, n);
+call    0 never executed
+        -:  239:    }
+    #####:  240:    v_shift_var(r, r, s, 1, n);
+call    0 never executed
+    #####:  241:    v_add_m(r, r, S, ~(u64)0, n);
+call    0 never executed
+    #####:  242:    v_add_m(r, r, rin, ~(u64)0, n);
+call    0 never executed
+    #####:  243:    v_add_m(r, r, P, ~(u64)0, n);
+call    0 never executed
+    #####:  244:    v_to_bytes(r, body, (size_t)c->t->L[j]);
+call    0 never executed
+    #####:  245:    return (size_t)c->t->L[j];
+        -:  246:}
+        -:  247:
+        -:  248:/* ---- decode ---- */
+function ct_radix_decode called 1 returned 100% blocks executed 100%
+        1:  249:static int ct_radix_decode(const b4ct *c, const uint8_t *body, size_t len, uint8_t *dg) {
+        1:  250:    int N = c->N, n = c->NL;
+        1:  251:    if (len != (size_t)c->R) return -1;
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        -:  252:    u64 v[B4CT_MAXL];
+        1:  253:    v_from_bytes(v, body, len, n);
+call    0 returned 1
+        1:  254:    u64 valid = v_lt(v, c->pow5N, n);
+        -:  255:    int chunks = 0;                                     /* public: ceil(N / 13), computed without a DIV instruction */
+      120:  256:    while (13 * chunks < N) chunks++;
+branch  0 taken 119
+branch  1 taken 1
+      120:  257:    for (int k = 0; k < chunks; k++) {
+branch  0 taken 119
+branch  1 taken 1 (fallthrough)
+      119:  258:        u64 rem = 0;
+     6902:  259:        for (int i = n - 1; i >= 0; i--) {
+branch  0 taken 6783
+branch  1 taken 119 (fallthrough)
+     6783:  260:            u64 q1 = ct_divmod_p13((rem << 32) | (v[i] >> 32), &rem);
+call    0 returned 6783
+     6783:  261:            u64 q0 = ct_divmod_p13((rem << 32) | (v[i] & 0xffffffffULL), &rem);
+call    0 returned 6783
+     6783:  262:            v[i] = (q1 << 32) | q0;
+        -:  263:        }
+      119:  264:        u64 u = rem;
+     1655:  265:        for (int t = 0; t < 13 && 13 * k + t < N; t++) {
+branch  0 taken 1537 (fallthrough)
+branch  1 taken 118
+branch  2 taken 1536
+branch  3 taken 1 (fallthrough)
+     1536:  266:            u64 q = (u * 0xCCCCCCCDULL) >> 34;             /* u < 2^31: exact floor(u / 5) without a DIV instruction */
+     1536:  267:            dg[13 * k + t] = (uint8_t)(u - 5 * q);
+        -:  268:            u = q;
+        -:  269:        }
+        -:  270:    }
+        -:  271:    u64 b, cc;
+        1:  272:    ct_counts(dg, N, &b, &cc);
+call    0 returned 1
+        1:  273:    valid &= 1 ^ ct_in_any_layer(c, b, cc);            /* canonical: a vector of a compact layer must not use the radix record */
+        1:  274:    return valid ? 0 : -1;
+branch  0 taken 1
+branch  1 taken 0 (fallthrough)
+        -:  275:}
+        -:  276:
+function b4ct_decode called 1 returned 100% blocks executed 6%
+        1:  277:int b4ct_decode(const b4ct *c, int cls, const uint8_t *body, size_t len, uint8_t *dg) {
+        1:  278:    int N = c->N, n = c->NL;
+        1:  279:    if (cls == c->m) return ct_radix_decode(c, body, len, dg);
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+call    2 returned 1
+    #####:  280:    if (cls < 0 || cls > c->m || len != (size_t)c->t->L[cls]) return -1;
+branch  0 never executed (fallthrough)
+branch  1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed
+        -:  281:    u64 r[B4CT_MAXL], P[B4CT_MAXL];
+    #####:  282:    v_from_bytes(r, body, len, n);
+call    0 never executed
+    #####:  283:    u64 valid = v_lt(r, c->size[cls], n);
+        -:  284:    u64 b = 0, lo = 0, hi = 0;
+        -:  285:    v_zero(P, n);
+    #####:  286:    for (int bb = 0; bb <= N; bb++) {                  /* largest b with prefix[b] <= r (prefixes are non-decreasing) */
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  287:        const u64 *pb = c->prefix[cls] + (size_t)bb * n;
+    #####:  288:        u64 e = msk(1 ^ v_lt(r, pb, n));
+    #####:  289:        v_sel(P, e, pb, P, n);
+call    0 never executed
+        -:  290:        b = sel_u(e, (u64)bb, b);
+    #####:  291:        lo = sel_u(e, (u64)(int64_t)c->t->lo[cls][bb], lo);
+    #####:  292:        hi = sel_u(e, (u64)(int64_t)c->t->hi[cls][bb], hi);
+        -:  293:    }
+    #####:  294:    valid &= 1 ^ lt_i((int64_t)hi, (int64_t)lo);
+        -:  295:    u64 rem[B4CT_MAXL], T[B4CT_MAXL], Tc[B4CT_MAXL];
+    #####:  296:    v_sub_m(rem, r, P, ~(u64)0, n);
+call    0 never executed
+    #####:  297:    ct_row_start(c, b, T);
+call    0 never executed
+        -:  298:    v_zero(Tc, n);
+        -:  299:    u64 found = 0, csel = 0;
+    #####:  300:    for (int k = 0; k <= N; k++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  301:        u64 inr = (1 ^ lt_i(k, (int64_t)lo)) & (1 ^ lt_i((int64_t)hi, k)) & (1 ^ found);
+    #####:  302:        u64 ge = 1 ^ v_lt(rem, T, n);
+    #####:  303:        u64 take = inr & ge, nf = inr & (1 ^ ge);
+    #####:  304:        v_sub_m(rem, rem, T, msk(take), n);
+call    0 never executed
+    #####:  305:        csel = sel_u(msk(nf), (u64)k, csel);
+    #####:  306:        v_sel(Tc, msk(nf), T, Tc, n);
+call    0 never executed
+    #####:  307:        found |= nf;
+    #####:  308:        if (k < N) ct_row_step(c, T, b, k);
+branch  0 never executed (fallthrough)
+branch  1 never executed
+call    2 never executed
+        -:  309:    }
+    #####:  310:    valid &= found;
+    #####:  311:    u64 a = (u64)N - b - csel, s = a + b;
+        -:  312:    u64 q[B4CT_MAXL], S[B4CT_MAXL], M[B4CT_MAXL], tmp[B4CT_MAXL];
+    #####:  313:    v_shift_var(q, rem, s, 0, n);
+call    0 never executed
+    #####:  314:    v_shift_var(tmp, q, s, 1, n);
+call    0 never executed
+    #####:  315:    v_sub_m(S, rem, tmp, ~(u64)0, n);                 /* sign bits = rem mod 2^(a+b) */
+call    0 never executed
+    #####:  316:    v_shift_var(M, Tc, s, 0, n);
+call    0 never executed
+    #####:  317:    valid &= v_lt(q, M, n);
+        -:  318:    u64 t0[B4CT_MAXL], t1[B4CT_MAXL], t2[B4CT_MAXL], q1[B4CT_MAXL], q2[B4CT_MAXL];
+        -:  319:    u64 cnt0 = csel, cnt1 = b;                         /* count of |x| = 2 is implicit: t2 = M - t0 - t1 */
+        -:  320:    uint8_t mags[4096];
+    #####:  321:    for (int i = 0; i < N; i++) {
+branch  0 never executed
+branch  1 never executed
+    #####:  322:        u64 nn = (u64)(N - i);
+    #####:  323:        v_mul_small(t0, M, cnt0, 0, n); v_divexact_pub(t0, t0, nn, n);
+call    0 never executed
+    #####:  324:        v_mul_small(t1, M, cnt1, 0, n); v_divexact_pub(t1, t1, nn, n);
+call    0 never executed
+    #####:  325:        v_sub_m(t2, M, t0, ~(u64)0, n); v_sub_m(t2, t2, t1, ~(u64)0, n);
+call    0 never executed
+call    1 never executed
+    #####:  326:        u64 l0 = v_lt(q, t0, n);
+    #####:  327:        v_sub_m(q1, q, t0, ~(u64)0, n);
+call    0 never executed
+    #####:  328:        u64 l1 = v_lt(q1, t1, n);
+    #####:  329:        v_sub_m(q2, q1, t1, ~(u64)0, n);
+call    0 never executed
+    #####:  330:        u64 l2 = v_lt(q2, t2, n);
+    #####:  331:        u64 ch0 = l0, ch1 = (1 ^ l0) & l1, ch2 = (1 ^ l0) & (1 ^ l1);
+    #####:  332:        valid &= 1 ^ (ch2 & (1 ^ l2));
+    #####:  333:        v_sel(q, msk(ch1), q1, q, n);
+call    0 never executed
+    #####:  334:        v_sel(q, msk(ch2), q2, q, n);
+call    0 never executed
+    #####:  335:        v_sel(M, msk(ch0), t0, M, n);
+call    0 never executed
+    #####:  336:        v_sel(M, msk(ch1), t1, M, n);
+call    0 never executed
+    #####:  337:        v_sel(M, msk(ch2), t2, M, n);
+call    0 never executed
+    #####:  338:        cnt0 -= ch0; cnt1 -= ch1;
+    #####:  339:        mags[i] = (uint8_t)(ch1 | (ch2 << 1));
+        -:  340:    }
+    #####:  341:    for (int i = 0; i < N; i++) {
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  342:        u64 mag = mags[i], nz = 1 ^ eq_i((int64_t)mag, 0);
+    #####:  343:        u64 neg = S[0] & 1 & nz;
+    #####:  344:        v_shr_pub(tmp, S, 1, n);
+call    0 never executed
+    #####:  345:        v_sel(S, msk(nz), tmp, S, n);
+call    0 never executed
+    #####:  346:        int64_t x = (int64_t)mag - 2 * (int64_t)(neg * mag);
+    #####:  347:        dg[i] = (uint8_t)(2 - x);
+        -:  348:    }
+    #####:  349:    return valid ? 0 : -1;
+branch  0 never executed
+branch  1 never executed (fallthrough)
+        -:  350:}

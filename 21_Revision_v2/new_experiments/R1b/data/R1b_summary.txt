@@ -1,0 +1,6 @@
+r1_staged_1024_radix_ct: n=200000 max|t|=2.03 flag=False by-fraction={'0.25': 1.36, '0.5': 1.91, '1.0': 2.03} median fixed/random us=79.5/79.5 unexpected=0
+r1_staged_1024_radix_ref: n=50000 max|t|=4.68 flag=True by-fraction={'0.25': 8.02, '0.5': 6.31, '1.0': 4.68} median fixed/random us=25.3/25.3 unexpected=0
+r1_staged_768_radix_ct: n=200000 max|t|=2.40 flag=False by-fraction={'0.25': 1.79, '0.5': 1.47, '1.0': 2.4} median fixed/random us=45.2/45.2 unexpected=0
+r1_staged_768_radix_ref: n=50000 max|t|=2.83 flag=False by-fraction={'0.25': 0.84, '0.5': 2.36, '1.0': 2.83} median fixed/random us=14.9/15.0 unexpected=0
+r1_unstaged_1024_radix_ct: n=200000 max|t|=17.82 flag=True by-fraction={'0.25': 4.33, '0.5': 5.3, '1.0': 17.82} median fixed/random us=79.5/79.5 unexpected=0
+r1_unstaged_768_radix_ct: n=200000 max|t|=8.05 flag=True by-fraction={'0.25': 4.56, '0.5': 6.22, '1.0': 8.05} median fixed/random us=46.2/46.2 unexpected=0

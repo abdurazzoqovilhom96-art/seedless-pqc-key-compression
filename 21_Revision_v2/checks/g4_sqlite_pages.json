@@ -1,0 +1,429 @@
+{
+ "1024_B1": {
+  "page_size": 4096,
+  "pages": 1674,
+  "leaf": 1667,
+  "interior": 6,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "4": 1,
+   "6": 1666
+  },
+  "by_payload_length": {
+   "667": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 667
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 6856704,
+  "file_bytes_archived": 6856704,
+  "size_match": true,
+  "bytes_per_key": 685.6704,
+  "record_lengths": {
+   "663": 10000
+  }
+ },
+ "1024_B4": {
+  "page_size": 4096,
+  "pages": 1674,
+  "leaf": 1667,
+  "interior": 6,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "4": 1,
+   "6": 1666
+  },
+  "by_payload_length": {
+   "596": {
+    "records": 9669,
+    "overflow_pages_per_record": {
+     "0": 9669
+    },
+    "local_bytes": 596
+   },
+   "664": {
+    "records": 331,
+    "overflow_pages_per_record": {
+     "0": 331
+    },
+    "local_bytes": 664
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 6856704,
+  "file_bytes_archived": 6856704,
+  "size_match": true,
+  "bytes_per_key": 685.6704,
+  "record_lengths": {
+   "592": 9669,
+   "660": 331
+  }
+ },
+ "1024_raw": {
+  "page_size": 4096,
+  "pages": 10030,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "3172": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 3172
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 41082880,
+  "file_bytes_archived": 41082880,
+  "size_match": true,
+  "bytes_per_key": 4108.288,
+  "record_lengths": {
+   "3168": 10000
+  }
+ },
+ "1024_seed": {
+  "page_size": 4096,
+  "pages": 188,
+  "leaf": 186,
+  "interior": 1,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "10": 1,
+   "54": 185
+  },
+  "by_payload_length": {
+   "68": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 68
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 770048,
+  "file_bytes_archived": 770048,
+  "size_match": true,
+  "bytes_per_key": 77.0048,
+  "record_lengths": {
+   "64": 10000
+  }
+ },
+ "1344_F_RPAD_m2": {
+  "page_size": 4096,
+  "pages": 20037,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 10007,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "6999": {
+    "records": 9993,
+    "overflow_pages_per_record": {
+     "1": 9993
+    },
+    "local_bytes": 2907
+   },
+   "10016": {
+    "records": 7,
+    "overflow_pages_per_record": {
+     "2": 7
+    },
+    "local_bytes": 1832
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 82071552,
+  "file_bytes_archived": 82071552,
+  "size_match": true,
+  "bytes_per_key": 8207.1552,
+  "record_lengths": {
+   "6995": 9993,
+   "10011": 7
+  }
+ },
+ "1344_raw": {
+  "page_size": 4096,
+  "pages": 110030,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 100000,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "43093": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "10": 10000
+    },
+    "local_bytes": 2173
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 450682880,
+  "file_bytes_archived": 450682880,
+  "size_match": true,
+  "bytes_per_key": 45068.288,
+  "record_lengths": {
+   "43088": 10000
+  }
+ },
+ "640_F_RPAD_m2": {
+  "page_size": 4096,
+  "pages": 11459,
+  "leaf": 1453,
+  "interior": 5,
+  "overflow": 10000,
+  "cells_per_leaf": {
+   "2": 1,
+   "5": 81,
+   "6": 4,
+   "7": 1367
+  },
+  "by_payload_length": {
+   "4603": {
+    "records": 9926,
+    "overflow_pages_per_record": {
+     "1": 9926
+    },
+    "local_bytes": 511
+   },
+   "6044": {
+    "records": 74,
+    "overflow_pages_per_record": {
+     "1": 74
+    },
+    "local_bytes": 1952
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 46936064,
+  "file_bytes_archived": 46936064,
+  "size_match": true,
+  "bytes_per_key": 4693.6064,
+  "record_lengths": {
+   "4599": 9926,
+   "6040": 74
+  }
+ },
+ "640_raw": {
+  "page_size": 4096,
+  "pages": 50030,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 40000,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "19893": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "4": 10000
+    },
+    "local_bytes": 3525
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 204922880,
+  "file_bytes_archived": 204922880,
+  "size_match": true,
+  "bytes_per_key": 20492.288,
+  "record_lengths": {
+   "19888": 10000
+  }
+ },
+ "768_B1": {
+  "page_size": 4096,
+  "pages": 1435,
+  "leaf": 1429,
+  "interior": 5,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "4": 1,
+   "7": 1428
+  },
+  "by_payload_length": {
+   "517": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 517
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 5877760,
+  "file_bytes_archived": 5877760,
+  "size_match": true,
+  "bytes_per_key": 587.776,
+  "record_lengths": {
+   "513": 10000
+  }
+ },
+ "768_B4": {
+  "page_size": 4096,
+  "pages": 1256,
+  "leaf": 1250,
+  "interior": 5,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "8": 1250
+  },
+  "by_payload_length": {
+   "465": {
+    "records": 9675,
+    "overflow_pages_per_record": {
+     "0": 9675
+    },
+    "local_bytes": 465
+   },
+   "515": {
+    "records": 325,
+    "overflow_pages_per_record": {
+     "0": 325
+    },
+    "local_bytes": 515
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 5144576,
+  "file_bytes_archived": 5144576,
+  "size_match": true,
+  "bytes_per_key": 514.4576,
+  "record_lengths": {
+   "461": 9675,
+   "511": 325
+  }
+ },
+ "768_raw": {
+  "page_size": 4096,
+  "pages": 10030,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "2404": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 2404
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 41082880,
+  "file_bytes_archived": 41082880,
+  "size_match": true,
+  "bytes_per_key": 4108.288,
+  "record_lengths": {
+   "2400": 10000
+  }
+ },
+ "768_seed": {
+  "page_size": 4096,
+  "pages": 188,
+  "leaf": 186,
+  "interior": 1,
+  "overflow": 0,
+  "cells_per_leaf": {
+   "10": 1,
+   "54": 185
+  },
+  "by_payload_length": {
+   "68": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "0": 10000
+    },
+    "local_bytes": 68
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 770048,
+  "file_bytes_archived": 770048,
+  "size_match": true,
+  "bytes_per_key": 77.0048,
+  "record_lengths": {
+   "64": 10000
+  }
+ },
+ "976_F_RPAD_m2": {
+  "page_size": 4096,
+  "pages": 20030,
+  "leaf": 9977,
+  "interior": 29,
+  "overflow": 10023,
+  "cells_per_leaf": {
+   "1": 9954,
+   "2": 23
+  },
+  "by_payload_length": {
+   "6459": {
+    "records": 9977,
+    "overflow_pages_per_record": {
+     "1": 9977
+    },
+    "local_bytes": 2367
+   },
+   "8691": {
+    "records": 23,
+    "overflow_pages_per_record": {
+     "2": 23
+    },
+    "local_bytes": 507
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 82042880,
+  "file_bytes_archived": 82042880,
+  "size_match": true,
+  "bytes_per_key": 8204.288,
+  "record_lengths": {
+   "6455": 9977,
+   "8686": 23
+  }
+ },
+ "976_raw": {
+  "page_size": 4096,
+  "pages": 80030,
+  "leaf": 10000,
+  "interior": 29,
+  "overflow": 70000,
+  "cells_per_leaf": {
+   "1": 10000
+  },
+  "by_payload_length": {
+   "31301": {
+    "records": 10000,
+    "overflow_pages_per_record": {
+     "7": 10000
+    },
+    "local_bytes": 2657
+   }
+  },
+  "other_pages": 1,
+  "file_bytes_rebuilt": 327802880,
+  "file_bytes_archived": 327802880,
+  "size_match": true,
+  "bytes_per_key": 32780.288,
+  "record_lengths": {
+   "31296": 10000
+  }
+ }
+}

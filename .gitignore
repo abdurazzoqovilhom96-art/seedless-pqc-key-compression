@@ -20,3 +20,7 @@ analysis/src/
 Thumbs.db
 .DS_Store
 16_Raw_Results/E11/work/
+
+# Outputs of 21_Revision_v2/tools/make_figures_rev.py (regenerated)
+21_Revision_v2/figures/
+21_Revision_v2/build_figwork/

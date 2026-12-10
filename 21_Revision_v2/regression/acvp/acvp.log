@@ -1,0 +1,57 @@
+gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+ML-KEM-768 tc 26 class=0 body=396 B1record=513
+ML-KEM-768 tc 27 class=0 body=396 B1record=513
+ML-KEM-768 tc 28 class=0 body=396 B1record=513
+ML-KEM-768 tc 29 class=0 body=396 B1record=513
+ML-KEM-768 tc 30 class=0 body=396 B1record=513
+ML-KEM-768 tc 31 class=0 body=396 B1record=513
+ML-KEM-768 tc 32 class=0 body=396 B1record=513
+ML-KEM-768 tc 33 class=0 body=396 B1record=513
+ML-KEM-768 tc 34 class=0 body=396 B1record=513
+ML-KEM-768 tc 35 class=0 body=396 B1record=513
+ML-KEM-768 tc 36 class=0 body=396 B1record=513
+ML-KEM-768 tc 37 class=0 body=396 B1record=513
+ML-KEM-768 tc 38 class=0 body=396 B1record=513
+ML-KEM-768 tc 39 class=0 body=396 B1record=513
+ML-KEM-768 tc 40 class=1 body=446 B1record=513
+ML-KEM-768 tc 41 class=0 body=396 B1record=513
+ML-KEM-768 tc 42 class=0 body=396 B1record=513
+ML-KEM-768 tc 43 class=0 body=396 B1record=513
+ML-KEM-768 tc 44 class=0 body=396 B1record=513
+ML-KEM-768 tc 45 class=0 body=396 B1record=513
+ML-KEM-768 tc 46 class=0 body=396 B1record=513
+ML-KEM-768 tc 47 class=0 body=396 B1record=513
+ML-KEM-768 tc 48 class=0 body=396 B1record=513
+ML-KEM-768 tc 49 class=0 body=396 B1record=513
+ML-KEM-768 tc 50 class=0 body=396 B1record=513
+ML-KEM-1024 tc 51 class=0 body=527 B1record=663
+ML-KEM-1024 tc 52 class=0 body=527 B1record=663
+ML-KEM-1024 tc 53 class=0 body=527 B1record=663
+ML-KEM-1024 tc 54 class=0 body=527 B1record=663
+ML-KEM-1024 tc 55 class=0 body=527 B1record=663
+ML-KEM-1024 tc 56 class=0 body=527 B1record=663
+ML-KEM-1024 tc 57 class=0 body=527 B1record=663
+ML-KEM-1024 tc 58 class=0 body=527 B1record=663
+ML-KEM-1024 tc 59 class=0 body=527 B1record=663
+ML-KEM-1024 tc 60 class=0 body=527 B1record=663
+ML-KEM-1024 tc 61 class=0 body=527 B1record=663
+ML-KEM-1024 tc 62 class=0 body=527 B1record=663
+ML-KEM-1024 tc 63 class=0 body=527 B1record=663
+ML-KEM-1024 tc 64 class=0 body=527 B1record=663
+ML-KEM-1024 tc 65 class=0 body=527 B1record=663
+ML-KEM-1024 tc 66 class=0 body=527 B1record=663
+ML-KEM-1024 tc 67 class=0 body=527 B1record=663
+ML-KEM-1024 tc 68 class=0 body=527 B1record=663
+ML-KEM-1024 tc 69 class=0 body=527 B1record=663
+ML-KEM-1024 tc 70 class=0 body=527 B1record=663
+ML-KEM-1024 tc 71 class=0 body=527 B1record=663
+ML-KEM-1024 tc 72 class=0 body=527 B1record=663
+ML-KEM-1024 tc 73 class=0 body=527 B1record=663
+ML-KEM-1024 tc 74 class=0 body=527 B1record=663
+ML-KEM-1024 tc 75 class=0 body=527 B1record=663
+ACVP keyGen vectors=75  codec-path vectors=50  checks=450  failures=0
+
+real	0m0.438s
+user	0m0.015s
+sys	0m0.015s
+exit=0

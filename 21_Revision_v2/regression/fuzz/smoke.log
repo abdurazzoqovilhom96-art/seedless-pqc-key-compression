@@ -1,0 +1,35 @@
+2026-12-09T15:02:01+05:00
+Linux 6.18.33.2-microsoft-standard-WSL2
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+build_exit=0
+ML-KEM-768: iterations=100  B4 accepted=65/100  R-PAD accepted=32  B1 accepted=80
+ML-KEM-1024: iterations=100  B4 accepted=64/100  R-PAD accepted=31  B1 accepted=72
+FrodoKEM-640: iterations=10  accepted structured=2  accepted escape=0
+FrodoKEM-976: iterations=10  accepted structured=3  accepted escape=1
+FrodoKEM-1344: iterations=10  accepted structured=2  accepted escape=0
+TOTAL failures=0
+	Command being timed: "./fuzz ../../../16_Raw_Results/E8/tables/b4_768_396.bin ../../../16_Raw_Results/E8/tables/b4_1024_527.bin 100 10"
+	User time (seconds): 12.73
+	System time (seconds): 0.02
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 32528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 10228
+	Voluntary context switches: 115
+	Involuntary context switches: 47
+	Swaps: 0
+	File system inputs: 28646
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+fuzz_exit=0
+2026-12-09T15:02:16+05:00

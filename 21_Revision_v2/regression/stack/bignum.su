@@ -1,0 +1,16 @@
+bignum.c:8:6:bn_zero	8	static
+bignum.c:9:6:bn_from_u64	8	static
+bignum.c:11:5:bn_cmp	8	static
+bignum.c:18:6:bn_add	64	static
+bignum.c:31:6:bn_sub	48	static
+bignum.c:43:6:bn_mul_u64_add	32	static
+bignum.c:55:6:bn_mul_u64	8	static
+bignum.c:81:10:bn_divmod_u64	160	static
+bignum.c:94:6:bn_shl	752	static
+bignum.c:107:6:bn_shr	752	static
+bignum.c:63:6:bn_divexact_u32	736	static
+bignum.c:120:6:bn_low_bits	736	static
+bignum.c:131:5:bn_bitlen	8	static
+bignum.c:132:10:bn_get_bit	8	static
+bignum.c:134:5:bn_from_bytes_le	64	static
+bignum.c:143:5:bn_to_bytes_le	8	static
