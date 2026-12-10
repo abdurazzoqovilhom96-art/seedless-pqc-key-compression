@@ -15,6 +15,8 @@ ML-DSA (FIPS 204) and FrodoKEM. The repository contains:
 > **Status:** research prototype. The code is not a hardened production library (see [Security notes](#8-security-notes-and-limitations)).
 > A paper describing the work has been written; a citation will be added here when it is published.
 >
+> **Archived version.** Release v2.0.0 (commit `05c54d0`) is archived on Zenodo: [10.5281/zenodo.25037504](https://doi.org/10.5281/zenodo.25037504). The DOI [10.5281/zenodo.24947471](https://doi.org/10.5281/zenodo.24947471) always points to the latest version. Please cite the archived version if you use the code or data.
+>
 > **Update (2026-12-10).** A second verification round re-checked every claim against the data, and some earlier statements were
 > narrowed or corrected. The main changes:
 > - the constant-time claim now covers short (class-1) records only;
